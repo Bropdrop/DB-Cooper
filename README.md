@@ -2,7 +2,11 @@
 
 An independent investigation of the published particle data from D. B. Cooper's tie. The project preserves source evidence, reproduces table-level findings, and develops tests that can distinguish competing material explanations.
 
-**Current milestone — Audit 008 traces two magazine fingerprint findings to their respective flights.**
+**Current milestone — Audit 009 locates the Utah docket for McCoy’s parachute.**
+
+McCoy’s named appeal leads to **District of Utah, office 2, criminal 72-33**. A second Utah case used the same number in office 1. The National Archives identifies the docket series and two accessions. The original Supreme Court card identifies two 1973 filings. The next document is the office-2 docket sheet, which can identify the trial exhibit register and any later release of the Utah gear. Separately, McCoy’s son had reported surrendering the modern parachute by **February 17, 2024**. The precise Richmond intake date and any shared component serial remain unknown. [Audit 009 and unsent request](docs/AUDIT-009.md) · [Original Supreme Court card](results/audit-009/record-run/supreme-court-docket.jpg) · [Reproduction and validation](results/audit-009/VALIDATION.md)
+
+**Audit 008 traced two magazine fingerprint findings to their respective flights.**
 
 On Flight 305, the seat was unknown for three papers bearing 24 fingerprints. Two qualified for automated searches in 1998. The FBI's 1999 completion report records no identification. The print that *did* match McCoy came from a magazine on **United Flight 855 in April 1972**. The Utah records also describe a parachute and harness recovered in the search of his home. The trial exhibit list and disposition could help identify that equipment. No component has an authenticated link to the missing 1971 rig. [Audit 008](docs/AUDIT-008.md) · [Utah parachute evidence](docs/parachute-008.md) · [Source scans and verification](results/audit-008/VALIDATION.md)
 
@@ -71,6 +75,8 @@ See [Audit 004](docs/AUDIT-004.md), the [complete candidate dossier](results/aud
 | [`docs/exhibit-008.md`](docs/exhibit-008.md) | Seattle 1B index, similarly numbered exhibits and unsent request addendum |
 | [`docs/parachute-008.md`](docs/parachute-008.md) | Utah home-search parachute, appellate ruling, trial record and custody questions |
 | [`results/audit-008/`](results/audit-008/) | Four FBI reading copies, 16-row fingerprint table, source locks, searches and verification |
+| [`docs/AUDIT-009.md`](docs/AUDIT-009.md) | Utah trial, appellate and Supreme Court case numbers, exhibit search and dated handover reporting |
+| [`results/audit-009/`](results/audit-009/) | Court data, original docket image, nine source pages, archive search and validation |
 | [`docs/RESEARCH-LOG.md`](docs/RESEARCH-LOG.md) | Completed work and next evidence milestone |
 
 ## Reproduce the analysis
@@ -221,6 +227,17 @@ diff -r results/audit-008/record-run runs/records-008
 ```
 
 The [validation record](results/audit-008/VALIDATION.md) includes the fingerprint table calculation, independent page comparison and search limits.
+
+### Audit 009 court records
+
+The same pinned PDF dependencies used for Audits 007 and 008 are required. The first run downloads approximately 168 MB from the FJC, Supreme Court, GovInfo and National Archives.
+
+```bash
+PYTHONPATH=src python research/audit009_dockets.py --cache runs/court-009 --output runs/records-009
+diff -r results/audit-009/record-run runs/records-009
+```
+
+The [verification record](results/audit-009/VALIDATION.md) includes the court identifiers, data-row checks and original image hash.
 
 ## Interpretation rules
 

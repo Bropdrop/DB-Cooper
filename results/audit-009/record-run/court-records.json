@@ -1,0 +1,66 @@
+{
+  "appeal": {
+    "APPDATE": "07/14/1972",
+    "APPELLAN": "",
+    "APPELLEE": "",
+    "CIRCUIT": "10",
+    "DCIRC": "10",
+    "DDIST": "88",
+    "DDKTDATE": "04/17/1972",
+    "DDOCKET": "7200033",
+    "DKTDATE": "09/28/1972",
+    "DOCKET": "7201646",
+    "DOFFICE": "2",
+    "HEARDATE": "02/21/1973",
+    "JUDGDATE": "05/07/1973",
+    "OFFENSE": "9993",
+    "tsv_line": 39008
+  },
+  "appeal_data_rows_scanned": 1414913,
+  "appeal_docket_matches_by_circuit": {
+    "0": 1,
+    "10": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "8": 1,
+    "9": 1
+  },
+  "criminal_data_rows_scanned": 1420711,
+  "linked_defendant_tsv_line": 234152,
+  "utah_matches_by_office": [
+    {
+      "CIRCUIT": "10",
+      "DEFNO": "1",
+      "DISTRICT": "88",
+      "DOCKET": "7200033",
+      "FOFFCODE": "5800",
+      "NAME": "",
+      "OFFICE": "1",
+      "PRISONMO": "0",
+      "SENTTYPE": "5",
+      "TOFFCODE": "5800",
+      "filedate": "07/01/1972",
+      "termdate": "04/01/1973",
+      "tsv_line": 234088
+    },
+    {
+      "CIRCUIT": "10",
+      "DEFNO": "1",
+      "DISTRICT": "88",
+      "DOCKET": "7200033",
+      "FOFFCODE": "9993",
+      "NAME": "",
+      "OFFICE": "2",
+      "PRISONMO": "540",
+      "SENTTYPE": "4",
+      "TOFFCODE": "9993",
+      "filedate": "04/01/1972",
+      "termdate": "07/01/1972",
+      "tsv_line": 234152
+    }
+  ]
+}

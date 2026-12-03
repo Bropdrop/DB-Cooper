@@ -1,0 +1,310 @@
+{
+  "review_utc": "2026-12-03",
+  "baseline_commit": "0a462ad5ae9c2b7323e6ded47d20b25bffa39434",
+  "convention": "Source PDF and extract pages count from 1. TSV lines count the header as line 1. Each part label is a key in inputs.",
+  "inputs": {
+    "appeals": {
+      "name": "ap71to07.zip",
+      "url": "https://www.fjc.gov/sites/default/files/idb/textfiles/ap71to07.zip",
+      "retrieved_utc": "2026-12-03T14:54:53.058393+00:00",
+      "http_status": 200,
+      "final_url": "https://www.fjc.gov/sites/default/files/idb/textfiles/ap71to07.zip",
+      "bytes": 48017714,
+      "sha256": "53af858b0884e5b7b683410f24a331dc78a86655fb2fa052842670f1cc444bc0",
+      "content_type": "application/zip"
+    },
+    "criminal": {
+      "name": "cr70to95.zip",
+      "url": "https://www.fjc.gov/sites/default/files/idb/textfiles/cr70to95.zip",
+      "retrieved_utc": "2026-12-03T14:56:39.272222+00:00",
+      "bytes": 15673434,
+      "sha256": "ec7a25822dbaca8a608f5a3ea532b88182ca1c917d0a9ce2fc0834b0fbfe12c7",
+      "method": "Contiguous HTTP byte ranges, each with the same total length. ZIP CRC checked.",
+      "parts": [
+        {
+          "start": 0,
+          "end": 4194303,
+          "bytes": 4194304,
+          "sha256": "70e017fca1c1b3c6e68121d821fe7f520a6e8d54932d31202052f2e39727761d",
+          "http_status": 206
+        },
+        {
+          "start": 4194304,
+          "end": 8388607,
+          "bytes": 4194304,
+          "sha256": "2798211d4f1747c6f6e11d3157e59997b2175b2bf484a2df446cbc19ac62a2fc",
+          "http_status": 206
+        },
+        {
+          "start": 8388608,
+          "end": 12582911,
+          "bytes": 4194304,
+          "sha256": "2a1f3551541b0324d5be149c0fa40aacbba89ba6ec474afc07dbbc8fa6d76157",
+          "http_status": 206
+        },
+        {
+          "start": 12582912,
+          "end": 15673433,
+          "bytes": 3090522,
+          "sha256": "3aa8f123dce2bde7dea03b2a09b0ca5bb345cc63329ce54238657f4cc593a8d8",
+          "http_status": 206
+        }
+      ],
+      "content_type": "application/zip",
+      "range_bytes": 4194304
+    },
+    "appeal_code": {
+      "name": "appeals-codebook.pdf",
+      "url": "https://www.fjc.gov/sites/default/files/idb/codebooks/Appeals%20Codebook%201971-2007.pdf",
+      "retrieved_utc": "2026-12-03T14:55:07.303291+00:00",
+      "http_status": 200,
+      "final_url": "https://www.fjc.gov/sites/default/files/idb/codebooks/Appeals%20Codebook%201971-2007.pdf",
+      "bytes": 603581,
+      "sha256": "f453ac597a368c7aded7c4b2afbd7e60c0b793e222149a83dcaa3b2751bb6e72",
+      "content_type": "application/pdf"
+    },
+    "criminal_code": {
+      "name": "criminal-codebook.pdf",
+      "url": "https://www.fjc.gov/sites/default/files/idb/codebooks/Criminal%20Code%20Book%201970-1995.pdf",
+      "retrieved_utc": "2026-12-03T14:55:07.302446+00:00",
+      "http_status": 200,
+      "final_url": "https://www.fjc.gov/sites/default/files/idb/codebooks/Criminal%20Code%20Book%201970-1995.pdf",
+      "bytes": 223186,
+      "sha256": "dd9ef72aca6ec12c49d11d05f59371ae9f7a0959b736a8391ec920e1b821ad68",
+      "content_type": "application/pdf"
+    },
+    "journal": {
+      "name": "1973-journal.pdf",
+      "url": "https://www.supremecourt.gov/pdfs/journals/scannedjournals/1973_journal.pdf",
+      "retrieved_utc": "2026-12-03T14:54:34.169699+00:00",
+      "http_status": 200,
+      "final_url": "https://www.supremecourt.gov/pdfs/journals/scannedjournals/1973_journal.pdf",
+      "bytes": 23731477,
+      "sha256": "187107191cd6fdcc05dcf79740f6044a66b0e94e5c126bf829c29e46e7a60847",
+      "content_type": "application/pdf"
+    },
+    "orders": {
+      "name": "us-reports-414-orders.pdf",
+      "url": "https://www.govinfo.gov/content/pkg/USREPORTS-414/pdf/USREPORTS-414-BackMatter-4.pdf",
+      "retrieved_utc": "2026-12-03T14:57:59.903214+00:00",
+      "http_status": 200,
+      "final_url": "https://www.govinfo.gov/content/pkg/USREPORTS-414/pdf/USREPORTS-414-BackMatter-4.pdf",
+      "bytes": 75591536,
+      "sha256": "d9c23526cec328289f0a278d1a9ff43f9cc0215455e3a2a78ec3fb56bfbdcdae",
+      "content_type": "application/pdf"
+    },
+    "film_guide": {
+      "name": "m2116.pdf",
+      "url": "https://www.archives.gov/files/dc-metro/washington/m2116.pdf",
+      "retrieved_utc": "2026-12-03T14:59:14.426657+00:00",
+      "http_status": 200,
+      "final_url": "https://www.archives.gov/files/dc-metro/washington/m2116.pdf",
+      "bytes": 26278,
+      "sha256": "20229c528ebc746396549020946c14a411cb38badfcdafd48a25885ba8d001af",
+      "content_type": "application/pdf"
+    },
+    "docket_card": {
+      "name": "supreme-court-docket.jpg",
+      "url": "https://catalog.archives.gov/medialz/dc-metro/rg-267/1524561/1524561-M2116-057/1524561-M2116-057-0745.jpg",
+      "retrieved_utc": "2026-12-03T15:03:40.499401+00:00",
+      "http_status": 200,
+      "final_url": "https://catalog.archives.gov/medialz/dc-metro/rg-267/1524561/1524561-M2116-057/1524561-M2116-057-0745.jpg",
+      "bytes": 4099139,
+      "sha256": "99496715d8cf7d6a5e41cbb934f537ac3a9bd0383d7951d7a059dc48df403a5f",
+      "content_type": "image/jpeg"
+    }
+  },
+  "reading_pages": [
+    {
+      "part": "journal",
+      "page": 127,
+      "record": "October 9, 1973, printed p. 53, names Richard Floyd McCoy, Jr. and the Tenth Circuit."
+    },
+    {
+      "part": "orders",
+      "page": 28,
+      "record": "414 U.S. 828, identifies McCoy petition 72-1636 and the decision below, 478 F.2d 176."
+    },
+    {
+      "part": "appeal_code",
+      "page": 22,
+      "record": "District court office and docket definitions including YYNNNNN."
+    },
+    {
+      "part": "criminal_code",
+      "page": 16,
+      "record": "District 88 and the definition of the docket number."
+    },
+    {
+      "part": "criminal_code",
+      "page": 17,
+      "record": "Filing dates and the first-day convention."
+    },
+    {
+      "part": "criminal_code",
+      "page": 18,
+      "record": "Termination dates and the first-day convention."
+    },
+    {
+      "part": "criminal_code",
+      "page": 22,
+      "record": "Sentence-type coding, including its historical change."
+    },
+    {
+      "part": "criminal_code",
+      "page": 23,
+      "record": "Prison term coding before and after statistical year 1991."
+    },
+    {
+      "part": "film_guide",
+      "page": 6,
+      "record": "M2116 roll guide, including the two terms on roll 57."
+    }
+  ],
+  "context_retrievals": {
+    "appeals_fjc": {
+      "url": "https://www.fjc.gov/research/idb/appellate-cases-filed-and-terminated-sy-1971-through-fy-2007",
+      "retrieved_utc": "2026-12-03T14:54:42.858175+00:00",
+      "http_status": 200,
+      "final_url": "https://www.fjc.gov/research/idb/appellate-cases-filed-and-terminated-sy-1971-through-fy-2007",
+      "bytes": 56767,
+      "sha256": "13a2c76d1ccd4a952b1b5c154de9c7ef8e6fc9e0e877c04d77e8beab7cbd4ed3",
+      "content_type": "text/html"
+    },
+    "criminal_fjc": {
+      "url": "https://www.fjc.gov/research/idb/criminal-defendants-filed-and-terminated-sy-1970-through-fy-1995",
+      "retrieved_utc": "2026-12-03T14:54:42.857470+00:00",
+      "http_status": 200,
+      "final_url": "https://www.fjc.gov/research/idb/criminal-defendants-filed-and-terminated-sy-1970-through-fy-1995",
+      "bytes": 54185,
+      "sha256": "7eb3b8834eaa9db419247eb1dfe0eb139710980b042c1d859cda84cf807f1a4e",
+      "content_type": "text/html"
+    },
+    "fjc_research_guide": {
+      "url": "https://www.fjc.gov/sites/default/files/IDB-Research-Guide.pdf",
+      "retrieved_utc": "2026-12-03T14:53:07.063430+00:00",
+      "http_status": 200,
+      "final_url": "https://www.fjc.gov/sites/default/files/IDB-Research-Guide.pdf",
+      "bytes": 137566,
+      "sha256": "b07e7199917feb338c403910b452984528ca911aae55ebcb0c14c5bb95ffdb50",
+      "content_type": "application/pdf"
+    },
+    "tenth_circuit_opinion": {
+      "url": "https://law.resource.org/pub/us/case/reporter/F2/478/478.F2d.176.72-1646.html",
+      "retrieved_utc": "2026-12-03T15:08:32.270186+00:00",
+      "http_status": 200,
+      "final_url": "https://law.resource.org/pub/us/case/reporter/F2/478/478.F2d.176.72-1646.html",
+      "bytes": 17691,
+      "sha256": "06208238ea366ef97faef3da0c3e6bc9ac71e134235891cd9f6608e0c6654293",
+      "content_type": "text/html"
+    },
+    "district_utah_copies": {
+      "url": "https://www.utd.uscourts.gov/how-obtain-copies-court-documents",
+      "retrieved_utc": "2026-12-03T14:58:21.176986+00:00",
+      "http_status": 200,
+      "final_url": "https://www.utd.uscourts.gov/how-obtain-copies-court-documents",
+      "bytes": 34486,
+      "sha256": "5c1d655d2d533a3e2dc01eb5003b91183854d35d6c7cc190ffc9a9e53ff6a427",
+      "content_type": "text/html"
+    },
+    "nara_utah_dockets": {
+      "url": "https://catalog.archives.gov/proxy/records/search?naId_is=659965653&limit=1",
+      "retrieved_utc": "2026-12-03T15:06:01.856729+00:00",
+      "http_status": 200,
+      "final_url": "https://catalog.archives.gov/proxy/records/search?naId_is=659965653&limit=1",
+      "bytes": 4410,
+      "sha256": "8981a1eefde7980348c3f5e9624b3ed136a8c8d5b06eacf79e087ec1ccc2e239",
+      "content_type": "application/json"
+    },
+    "nara_roll": {
+      "url": "https://catalog.archives.gov/proxy/records/search?naId_is=82659990&limit=1",
+      "retrieved_utc": "2026-12-03T15:03:10.534141+00:00",
+      "http_status": 200,
+      "final_url": "https://catalog.archives.gov/proxy/records/search?naId_is=82659990&limit=1",
+      "bytes": 249297,
+      "sha256": "a5c7d0fe7279d06eafde664a96668e5739cc622161637cbe82e16f5c48518ddb",
+      "content_type": "application/json"
+    },
+    "nara_rg267": {
+      "url": "https://www.archives.gov/research/court-records/appellate-case-files",
+      "retrieved_utc": "2026-12-03T14:57:59.900882+00:00",
+      "http_status": 200,
+      "final_url": "https://www.archives.gov/research/court-records/appellate-case-files",
+      "bytes": 52840,
+      "sha256": "0cd931738cd0fbda27d6b775e1de1921e52acf28c3ff5baa8aae5a6d95b1eed3",
+      "content_type": "text/html"
+    },
+    "cornell_briefs": {
+      "url": "https://guides.library.cornell.edu/c.php?g=32358&p=7578200",
+      "retrieved_utc": "2026-12-03T14:57:59.902263+00:00",
+      "http_status": 200,
+      "final_url": "https://guides.library.cornell.edu/c.php?g=32358&p=7578200",
+      "bytes": 23247,
+      "sha256": "058930ef00fe70cf58a8ffd10a2c0a7d300a452d2121ecf4fcacb9852dff586c",
+      "content_type": "text/html"
+    },
+    "report_of_1992_hearing": {
+      "url": "https://www.deseret.com/1992/2/21/18969058/mccoy-s-widow-admits-helping-in-72-hijacking/",
+      "retrieved_utc": "2026-12-03T14:53:07.064515+00:00",
+      "http_status": 200,
+      "final_url": "https://www.deseret.com/1992/2/21/18969058/mccoy-s-widow-admits-helping-in-72-hijacking/",
+      "bytes": 175417,
+      "sha256": "db0e4f3aa736109a6cd1797ee5ea9c029072b60a8cfc668f838e6aad1f29e9b0",
+      "content_type": "text/html"
+    },
+    "first_claimant_interview": {
+      "url": "https://www.the-sun.com/news/10410179/db-cooper-fbi-investigating-dna-richard-mccoy/",
+      "retrieved_utc": "2026-12-03T14:58:55.015898+00:00",
+      "http_status": 200,
+      "final_url": "https://www.the-sun.com/news/10410179/db-cooper-fbi-investigating-dna-richard-mccoy/",
+      "bytes": 755303,
+      "sha256": "795b8e8d35fe5aefbb06b3f811ca3c4c8528f0c113cb5998f89d6f36be7b4a9b",
+      "content_type": "text/html"
+    },
+    "second_claimant_interview": {
+      "url": "https://www.the-sun.com/news/10437362/db-cooper-dad-dna-copycat-skyjacker-update-evidence/",
+      "retrieved_utc": "2026-12-03T14:54:53.058874+00:00",
+      "http_status": 200,
+      "final_url": "https://www.the-sun.com/news/10437362/db-cooper-dad-dna-copycat-skyjacker-update-evidence/",
+      "bytes": 681661,
+      "sha256": "ed28572e1ad77b6a31f67567144756caaaa5a55a7404604c670592e0a57bdba3",
+      "content_type": "text/html"
+    },
+    "february_2024_syndication": {
+      "url": "https://www.stripes.com/history/2024-02-20/richard-mccoy-db-cooper-skyjacking-13064153.html",
+      "retrieved_utc": "2026-12-03T14:53:07.064092+00:00",
+      "http_status": 200,
+      "final_url": "https://www.stripes.com/history/2024-02-20/richard-mccoy-db-cooper-skyjacking-13064153.html",
+      "bytes": 130389,
+      "sha256": "0c1c1cfc70120fd31f54aa7e58ea4d0b276d6df58cd2b76cb5b4d250e373cc47",
+      "content_type": "text/html"
+    },
+    "november_2024_reporting": {
+      "url": "https://cowboystatedaily.com/2024/11/23/who-is-d-b-cooper-new-evidence-may-crack-one-of-americas-greatest-mysteries/",
+      "retrieved_utc": "2026-12-03T14:58:55.017107+00:00",
+      "http_status": 200,
+      "final_url": "https://cowboystatedaily.com/2024/11/23/who-is-d-b-cooper-new-evidence-may-crack-one-of-americas-greatest-mysteries/",
+      "bytes": 213941,
+      "sha256": "2da79d4b651d8603d06452bfc457947c178f76d87eed6fba06619fe70d19bf1e",
+      "content_type": "text/html"
+    },
+    "february_2026_reporting": {
+      "url": "https://cowboystatedaily.com/2026/02/22/fbis-one-in-a-billion-parachute-returns-and-revives-d-b-cooper-mystery/",
+      "retrieved_utc": "2026-12-03T14:58:55.016673+00:00",
+      "http_status": 200,
+      "final_url": "https://cowboystatedaily.com/2026/02/22/fbis-one-in-a-billion-parachute-returns-and-revives-d-b-cooper-mystery/",
+      "bytes": 279222,
+      "sha256": "8f7a57f567f4a042758cfb58e4680fd662bc80e97a88a96be5703aecc4f75063",
+      "content_type": "text/html"
+    },
+    "fbi_case_history": {
+      "url": "https://www.fbi.gov/history/cases-and-criminals/db-cooper-hijacking",
+      "retrieved_utc": "2026-12-03T15:08:32.271654+00:00",
+      "http_status": 200,
+      "final_url": "https://www.fbi.gov/history/cases-and-criminals/db-cooper-hijacking",
+      "bytes": 52030,
+      "sha256": "c442101484c96547a643f920769f2bcbdb70df8998ddf83ab3c2212357a1c4f3",
+      "content_type": "text/html"
+    }
+  }
+}

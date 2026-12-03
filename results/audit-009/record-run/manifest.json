@@ -1,0 +1,105 @@
+{
+  "court_pages": {
+    "bytes": 653474,
+    "pages": [
+      {
+        "extract_page": 1,
+        "grayscale_144dpi": {
+          "height": 1222,
+          "sha256": "4d48b990fbcbca84580e3bcc39c7c269faae2a2dd9065d1a5714ce8f01f5489a",
+          "width": 724
+        },
+        "part": "journal",
+        "source_page": 127
+      },
+      {
+        "extract_page": 2,
+        "grayscale_144dpi": {
+          "height": 1273,
+          "sha256": "c72cc5b003fac603aa3ea003d7f48912e1f72ed6696d7f7d58f2c7f55d9d82e9",
+          "width": 796
+        },
+        "part": "orders",
+        "source_page": 28
+      },
+      {
+        "extract_page": 3,
+        "grayscale_144dpi": {
+          "height": 1584,
+          "sha256": "6ab3813ae9ad00ec2a9894c1b6978923ccfdab3e69d9b8444dcd84c9a10e04bf",
+          "width": 1224
+        },
+        "part": "appeal_code",
+        "source_page": 22
+      },
+      {
+        "extract_page": 4,
+        "grayscale_144dpi": {
+          "height": 1584,
+          "sha256": "a9a6bc8d1b89b93f7ea81ae8c21c5b1f1156e9cf1e1deaa47842da4eb3f5d905",
+          "width": 1224
+        },
+        "part": "criminal_code",
+        "source_page": 16
+      },
+      {
+        "extract_page": 5,
+        "grayscale_144dpi": {
+          "height": 1584,
+          "sha256": "1741b0636227235450f7aee95ec608daa567835309f6b94babdf2065de7ba940",
+          "width": 1224
+        },
+        "part": "criminal_code",
+        "source_page": 17
+      },
+      {
+        "extract_page": 6,
+        "grayscale_144dpi": {
+          "height": 1584,
+          "sha256": "6cc655675997ac7175804d79b04f7b6d72eb41cf01f6ddd1c947a51d86137fa9",
+          "width": 1224
+        },
+        "part": "criminal_code",
+        "source_page": 18
+      },
+      {
+        "extract_page": 7,
+        "grayscale_144dpi": {
+          "height": 1584,
+          "sha256": "4294186031e2958f06402f00e08baa1444e74f8a81d3236c42590829b16fc09d",
+          "width": 1224
+        },
+        "part": "criminal_code",
+        "source_page": 22
+      },
+      {
+        "extract_page": 8,
+        "grayscale_144dpi": {
+          "height": 1584,
+          "sha256": "b8d080528b13b752cef3ce61753609117938c2e32c6fa9c751cbfecdd217db65",
+          "width": 1224
+        },
+        "part": "criminal_code",
+        "source_page": 23
+      },
+      {
+        "extract_page": 9,
+        "grayscale_144dpi": {
+          "height": 1584,
+          "sha256": "d8951c05d3700cbced4951a0cfb6e45ca8184ed244a497da4642dcc31410d17f",
+          "width": 1224
+        },
+        "part": "film_guide",
+        "source_page": 6
+      }
+    ],
+    "sha256": "dcd0c1bafd67037069090b534a65c4ca8cca8c3c13479bfc7d7f71c86eb8244b"
+  },
+  "output_sha256": {
+    "court-pages.pdf": "dcd0c1bafd67037069090b534a65c4ca8cca8c3c13479bfc7d7f71c86eb8244b",
+    "court-records.json": "f7fcd57121b80f0cffdf49d66d0cab714381db33792d16584a7318717122d7b5",
+    "supreme-court-docket.jpg": "99496715d8cf7d6a5e41cbb934f537ac3a9bd0383d7951d7a059dc48df403a5f"
+  },
+  "source_register_sha256": "12474c705f933acb078bc1a054867bcbb83a407f9611dd6abe226f24984fd5ab",
+  "status": "complete"
+}
