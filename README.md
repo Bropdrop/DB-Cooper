@@ -4,7 +4,11 @@ An independent investigation of the published particle data from D. B. Cooper's 
 
 **[Start here for the plain-language summary](docs/WHAT-THE-RECORDS-SHOW.md)** of the tie measurements, conflicting parachute accounts, witness statements, fingerprints, DNA and the seat-hair trail. It links each finding to the public claim or original record it tests.
 
-**Current milestone — Audit 012 verifies the Oakland loft named in an account of McCoy’s 1972 flight.**
+**Current milestone — Audit 013 finds the FBI’s typewriter comparison and a trial date for the Utah parachute.**
+
+On April 21, 1972 the FBI Laboratory identified the Smith-Corona Electra 120 that produced three documents in McCoy’s United Airlines case. Its comparison with documents from the Cooper case “disclosed nothing of significance.” A contemporary trial report places a parachute recovered near Springville in court on June 27. That points to a specific session in Utah criminal case 72-33. The FBI communications and the federal docket for a later records lawsuit give additional places to look for exhibit paperwork. Cooper’s identity remains open. [Audit 013](docs/AUDIT-013.md) · [Original laboratory report and transmittal](results/audit-013/record-run/laboratory.pdf) · [Verification](results/audit-013/VALIDATION.md)
+
+**Audit 012 verifies the Oakland loft named in an account of McCoy’s 1972 flight.**
 
 A Port of Oakland agreement authorized in February 1972 names Perry D. Stevens and his parachute business in airport Building L-727. A 2011 article says he supplied gear for United 855 and separately describes a borrowed sport rig. The contemporary FBI records establish a request and delivery. The connection to Stevens still needs a transaction record. The Utah harness, the modern North Carolina find and Cooper’s missing 1971 rig lack a shared serial. The investigation also identified two collections that could hold a copy of the Utah exhibit paperwork. [Audit 012](docs/AUDIT-012.md) · [Port and FAA pages](results/audit-012/record-run/oakland-loft.pdf) · [Verification](results/audit-012/VALIDATION.md)
 
@@ -93,7 +97,9 @@ See [Audit 004](docs/AUDIT-004.md), the [complete candidate dossier](results/aud
 | [`results/audit-009/`](results/audit-009/) | Court data, original docket image, nine source pages, archive search and validation |
 | [`docs/AUDIT-010.md`](docs/AUDIT-010.md) | Patterson’s parachute claim, McCoy’s named criminal filing and the records needed to identify the gear |
 | [`results/audit-010/`](results/audit-010/) | Federal court records, historical field definitions, FBI teletype, press sources and verification |
-| [`docs/WHAT-THE-RECORDS-SHOW.md`](docs/WHAT-THE-RECORDS-SHOW.md) | Plain-language guide to the public claims and project findings through Audit 012 |
+| [`docs/WHAT-THE-RECORDS-SHOW.md`](docs/WHAT-THE-RECORDS-SHOW.md) | Plain-language guide to the public claims and project findings through Audit 013 |
+| [`docs/AUDIT-013.md`](docs/AUDIT-013.md) | McCoy typewriter examination, June 27 parachute exhibit lead and records requests |
+| [`results/audit-013/`](results/audit-013/) | FBI laboratory and case-review pages, civil court row, sources, searches and verification |
 | [`docs/AUDIT-012.md`](docs/AUDIT-012.md) | Oakland supply lead, period records, appellate locations and unsent request |
 | [`results/audit-012/`](results/audit-012/) | Airport resolutions and FAA reading copy, source and search records, validation |
 | [`docs/AUDIT-011.md`](docs/AUDIT-011.md) | Utah harness manufacturer, photograph of the logbook, component comparisons and unsent records request |
@@ -292,6 +298,17 @@ diff -r results/audit-012/record-run runs/records-012
 ```
 
 The [page map and verification record](results/audit-012/VALIDATION.md) identify each original and the claim it can support.
+
+### Audit 013 United case records
+
+Use the same pinned PDF libraries as Audit 011. The reader also checks the newspaper texts, two Justice Department annual reports and the Federal Judicial Center file.
+
+```bash
+PYTHONPATH=src python research/audit013_casefiles.py --cache runs/case-013 --output runs/records-013
+diff -r results/audit-013/record-run runs/records-013
+```
+
+The [verification record](results/audit-013/VALIDATION.md) gives the eight-page source map and the exact court row.
 
 ## Interpretation rules
 

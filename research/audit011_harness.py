@@ -29,7 +29,7 @@ def extract_ocr(raw, spec):
     return " ".join(spans[0].text_content().split()).encode("utf-8")
 
 
-def cache_ocr(cache, spec):
+def cache_text(cache, spec, extract):
     path = cache / spec["name"]
     if not path.exists() and not path.is_symlink():
         request = Request(spec["url"], headers={"User-Agent": "DB-Cooper public archive research"})
@@ -37,8 +37,8 @@ def cache_ocr(cache, spec):
             limit = 2 * 1024 * 1024
             raw = response.read(limit + 1)
         if len(raw) > limit:
-            raise AuditError(f"Newspaper response exceeded size limit for {path.name}")
-        data = extract_ocr(raw, spec)
+            raise AuditError(f"Text response exceeded size limit for {path.name}")
+        data = extract(raw, spec)
         with tempfile.NamedTemporaryFile(dir=cache) as temporary:
             temporary.write(data)
             temporary.flush()
@@ -49,6 +49,10 @@ def cache_ocr(cache, spec):
                 pass
     verify_file(path, spec)
     return path
+
+
+def cache_ocr(cache, spec):
+    return cache_text(cache, spec, extract_ocr)
 
 
 def inventory_passages(path, passages):

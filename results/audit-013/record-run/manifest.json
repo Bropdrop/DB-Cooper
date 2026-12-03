@@ -1,0 +1,100 @@
+{
+  "press_locators_sha256": "9e3f5521f3f4fe4dccad6226cfe56f9c8b84e39b2d86a7e764e8e86e2326d164",
+  "reading_copies": {
+    "case-review.pdf": {
+      "bytes": 273138,
+      "pages": [
+        {
+          "extract_page": 1,
+          "grayscale_144dpi": {
+            "height": 1608,
+            "sha256": "ad19fd90e12d1df259bb890aa0db36cf0ff85bcb7dc00322862542f73f93ff07",
+            "width": 1244
+          },
+          "part": "48",
+          "source_page": 22
+        },
+        {
+          "extract_page": 2,
+          "grayscale_144dpi": {
+            "height": 1614,
+            "sha256": "a4e2ac9a327a493056be9771e0af78e1a9aaeb2f10bbacdfdbb6c4b8975cd2c2",
+            "width": 1246
+          },
+          "part": "48",
+          "source_page": 23
+        },
+        {
+          "extract_page": 3,
+          "grayscale_144dpi": {
+            "height": 1602,
+            "sha256": "e7ebb0504a9261325a0895ef23de4960d2daf0c5fd5a17ed9a370d273dbc193e",
+            "width": 1230
+          },
+          "part": "50",
+          "source_page": 140
+        },
+        {
+          "extract_page": 4,
+          "grayscale_144dpi": {
+            "height": 1600,
+            "sha256": "bcb53d391386f70a322f7757452bb72f06e5bcad53aa4f43a2eb2a5d48fd87ae",
+            "width": 1230
+          },
+          "part": "50",
+          "source_page": 141
+        }
+      ],
+      "sha256": "747ec6e43950ed8f4454bf82dedf5767fb24582192487062b4cd996607c7f9c6"
+    },
+    "laboratory.pdf": {
+      "bytes": 239803,
+      "pages": [
+        {
+          "extract_page": 1,
+          "grayscale_144dpi": {
+            "height": 1534,
+            "sha256": "c54f5e40bba37dc534bfcb11026a5f2459b4b3d183f59b757373c004882d8a5d",
+            "width": 1182
+          },
+          "part": "25",
+          "source_page": 46
+        },
+        {
+          "extract_page": 2,
+          "grayscale_144dpi": {
+            "height": 1532,
+            "sha256": "94f48762fbe649fb0f45f147cb0240f09db6e20dc3b9d011f8c4049034aa59f2",
+            "width": 1182
+          },
+          "part": "25",
+          "source_page": 47
+        },
+        {
+          "extract_page": 3,
+          "grayscale_144dpi": {
+            "height": 1528,
+            "sha256": "d800af0d0259911c3cb173c6949ebb333b5791f006463a8a6e0349e827dddf12",
+            "width": 1162
+          },
+          "part": "110",
+          "source_page": 474
+        },
+        {
+          "extract_page": 4,
+          "grayscale_144dpi": {
+            "height": 1532,
+            "sha256": "eaa23ae5baf751b83d1e07e436dd98a31f2e6acd414e8443670c93be2ab5bb71",
+            "width": 1166
+          },
+          "part": "110",
+          "source_page": 475
+        }
+      ],
+      "sha256": "0d6b4e9ff3298ca944accf25f4cf6a1093f5cdebe944b7c9c80fcae4c50f201e"
+    }
+  },
+  "rhodes_sha256": "76b94c27d80210238f769c352cec740219f73369122b641e469a3e8613ed562d",
+  "source_register_sha256": "932d72977b4a4933ea0562afc5f028432b534a51dcda4d4cfbb405db0a0e21da",
+  "status": "complete"
+}

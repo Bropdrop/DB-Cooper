@@ -1,0 +1,27 @@
+{
+  "doj_1986_received": [
+    "RHODES, Bernie A. v. UNITED STATES DEPARTMENT OF JUSTICE, et al.",
+    "No. 86-C-OO56G (D. Utah)"
+  ],
+  "doj_1987_decided": [
+    "RHODES, Bernie A. v. UNITED STATES DEPARTMENT OF JUSTICE, et al.",
+    "No. 86-C-OO56G (D. Utah)",
+    "EXEMPTIONS: 7A",
+    "DISPOSITION: Stipulated Dismissal",
+    "FEES AND COSTS: None"
+  ],
+  "fjc_data_rows_scanned": 2820279,
+  "fjc_record": {
+    "CASENAME": "RHODES           v. DEPT OF JUSTICE",
+    "CIRCUIT": "10",
+    "DISP": "3",
+    "DISTRICT": "88",
+    "DOCKET": "8600056",
+    "FILEDATE": "01/21/1986",
+    "JUDGMENT": "4",
+    "NOS": "895",
+    "OFFICE": "2",
+    "TERMDATE": "03/16/1987",
+    "tsv_line_with_header": 2797482
+  }
+}

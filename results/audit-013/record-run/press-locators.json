@@ -1,0 +1,26 @@
+{
+  "inventory": [
+    {
+      "end_character_exclusive": 11542,
+      "start_character": 11531,
+      "subject": "Electra model"
+    },
+    {
+      "end_character_exclusive": 11684,
+      "start_character": 11603,
+      "subject": "agent flags duplicate number"
+    }
+  ],
+  "trial": [
+    {
+      "end_character_exclusive": 17191,
+      "start_character": 17155,
+      "subject": "reporter and trial"
+    },
+    {
+      "end_character_exclusive": 20373,
+      "start_character": 20298,
+      "subject": "outdoor parachute presented"
+    }
+  ]
+}

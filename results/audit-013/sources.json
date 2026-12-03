@@ -1,0 +1,415 @@
+{
+  "checked_utc": "2026-12-03",
+  "baseline_main": "50b5c3769f4638f13bad992ee40efb52ef0c228f",
+  "files": {
+    "25": {
+      "part": 25,
+      "name": "part-025.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2025/at_download/file",
+      "retrieved_utc": "2026-12-03T03:30:21.684148+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2025/at_download/file",
+      "bytes": 18293362,
+      "sha256": "f5f75364d2705468c2f454e32a8d9406417d0359b821077a55776ee4a13032dc",
+      "content_type": "application/pdf",
+      "reused_lock": "../audit-007/sources.json",
+      "reviewed_pdf_pages": [
+        46,
+        47
+      ]
+    },
+    "27": {
+      "part": 27,
+      "name": "part-027.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2027/at_download/file",
+      "retrieved_utc": "2026-12-03T03:27:09.610512+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2027/at_download/file",
+      "bytes": 21103493,
+      "sha256": "f7a01f0a1e2947e44d5755ad5807f269f23c855540788f75a2a1b98d4446ee23",
+      "content_type": "application/pdf",
+      "reused_lock": "../audit-007/sources.json",
+      "reviewed_pdf_pages": [
+        302,
+        311
+      ]
+    },
+    "110": {
+      "part": 110,
+      "name": "part-110.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-part-110/at_download/file",
+      "requested_utc": "2026-12-03T02:34:34.261617+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-part-110/at_download/file",
+      "content_type": "application/pdf",
+      "bytes": 40387001,
+      "sha256": "3b0473ccd839c9a6ff5c79463528d8d2e2717f4e1e88b941b1eb9eac9098c5d5",
+      "reused_lock": "../audit-007/sources.json",
+      "reviewed_pdf_pages": [
+        474,
+        475
+      ]
+    },
+    "48": {
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2048/at_download/file",
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2048/at_download/file",
+      "retrieved_utc": "2026-12-03T21:56:43+00:00",
+      "http_status": 200,
+      "bytes": 7628340,
+      "sha256": "bca222e484e863714fac7eb9862c54d02d574ae03be4bf01e1327293ce79d6d2",
+      "content_type": "application/pdf",
+      "name": "part-048.pdf",
+      "reviewed_pdf_pages": [
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    "50": {
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2050/at_download/file",
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2050/at_download/file",
+      "retrieved_utc": "2026-12-03T21:58:02+00:00",
+      "http_status": 200,
+      "bytes": 26214641,
+      "sha256": "125f71a4cdf53dce1e7165cf06090e675446e195f1f8e36e8e87718d97226d74",
+      "content_type": "application/pdf",
+      "name": "part-050.pdf",
+      "reviewed_pdf_pages": [
+        140,
+        141
+      ]
+    },
+    "byu10": {
+      "url": "https://archive.org/download/dailyuniverse23305asso/dailyuniverse23305asso.pdf",
+      "final_url": "https://dn760000.eu.archive.org/0/items/dailyuniverse23305asso/dailyuniverse23305asso.pdf",
+      "retrieved_utc": "2026-12-03T21:56:42+00:00",
+      "http_status": 200,
+      "bytes": 1157125,
+      "sha256": "dc913ca7acba4a78736a467813a614394bcf2ea38937cfb6a1508fc1d8aa18b8",
+      "content_type": "application/pdf",
+      "name": "universe-1972-04-10.pdf",
+      "reviewed_pdf_pages": [
+        1,
+        2
+      ]
+    },
+    "byu11": {
+      "url": "https://archive.org/download/dailyuniverse23306asso/dailyuniverse23306asso.pdf",
+      "final_url": "https://dn790002.ca.archive.org/0/items/dailyuniverse23306asso/dailyuniverse23306asso.pdf",
+      "retrieved_utc": "2026-12-03T21:56:34+00:00",
+      "http_status": 200,
+      "bytes": 869838,
+      "sha256": "f5009d3f0020f4da9edb48d175f099627865e11c2187f667f149f9d45ab52623",
+      "content_type": "application/pdf",
+      "name": "universe-1972-04-11.pdf",
+      "reviewed_pdf_pages": [
+        1
+      ]
+    },
+    "civil": {
+      "name": "civil.zip",
+      "description": "FJC Civil Cases Cumulative File, statistical years 1970–1987",
+      "member": "Civil 1970 to 1987.txt",
+      "url": "https://www.fjc.gov/sites/default/files/idb/textfiles/Civil%201970%20to%201987.zip",
+      "final_url": "https://www.fjc.gov/sites/default/files/idb/textfiles/Civil%201970%20to%201987.zip",
+      "retrieved_utc": "2026-12-03T15:22:38+00:00",
+      "http_status": 200,
+      "bytes": 65188069,
+      "sha256": "61e37eb20b4b68d33f0f1e9d2797580f47c1d3e019f78ec94b991957a478f931",
+      "content_type": "application/zip",
+      "reused_lock": "../audit-010/sources.json"
+    }
+  },
+  "public_ocr": {
+    "inventory": {
+      "name": "tribune-19720411-p17.ocr.txt",
+      "url": "https://newspaperarchive.com/salt-lake-tribune-apr-11-1972-p-17/",
+      "title": "Salt Lake Tribune Newspaper Archives, Apr 11, 1972, p. 17",
+      "normalization": "Parse the public UTF-8 HTML. Select the single span below #collapseOcr, collapse Unicode whitespace to one ASCII space, trim both ends, preserve case and punctuation, encode UTF-8 without a final newline.",
+      "bytes": 18192,
+      "sha256": "205b91d43b9b9e2e5833386b7a4cf9375f8e5a979a7647d8e3a60b904579d8bd",
+      "html_observation": {
+        "url": "https://newspaperarchive.com/salt-lake-tribune-apr-11-1972-p-17/",
+        "final_url": "https://newspaperarchive.com/salt-lake-tribune-apr-11-1972-p-17/",
+        "retrieved_utc": "2026-12-03T22:04:36+00:00",
+        "http_status": 200,
+        "bytes": 112170,
+        "sha256": "d565ab093832ffed1e41409774f9eb3e089650acd7c754d9d928cd222269de67",
+        "content_type": "text/html; charset=utf-8"
+      },
+      "previous_normalized_lock": "../audit-011/sources.json",
+      "anchors": [
+        {
+          "subject": "Electra model",
+          "phrase": "Electra 120"
+        },
+        {
+          "subject": "agent flags duplicate number",
+          "phrase": "typographical error in the listing of the same serial number for both typewriters"
+        }
+      ]
+    },
+    "trial": {
+      "name": "tribune-19720628-p44.ocr.txt",
+      "url": "https://newspaperarchive.com/salt-lake-tribune-jun-28-1972-p-44/",
+      "title": "Salt Lake Tribune Newspaper Archives, Jun 28, 1972, p. 44",
+      "normalization": "Parse the public UTF-8 HTML. Select the single span below #collapseOcr, collapse Unicode whitespace to one ASCII space, trim both ends, preserve case and punctuation, encode UTF-8 without a final newline.",
+      "bytes": 20373,
+      "sha256": "5fcaf6fd86aaa416cdea954f322b70aab76e12ee33227e71c95fe33fee173a39",
+      "html_observation": {
+        "url": "https://newspaperarchive.com/salt-lake-tribune-jun-28-1972-p-44/",
+        "final_url": "https://newspaperarchive.com/salt-lake-tribune-jun-28-1972-p-44/",
+        "retrieved_utc": "2026-12-03T21:53:55+00:00",
+        "http_status": 200,
+        "bytes": 114340,
+        "sha256": "e4bcb68aeac80a5795685c73419be3552d17449088c5a44b5f352d07f1cf5715",
+        "content_type": "text/html; charset=utf-8"
+      },
+      "previous_normalized_lock": "../audit-012/sources.json",
+      "anchors": [
+        {
+          "subject": "reporter and trial",
+          "phrase": "Robert a Bryson Tribune staff writer"
+        },
+        {
+          "subject": "outdoor parachute presented",
+          "phrase": "a Parachute found near the free Way Foj Springville was introduced evidence"
+        }
+      ]
+    }
+  },
+  "reading_copies": {
+    "laboratory.pdf": [
+      {
+        "part": "25",
+        "page": 46
+      },
+      {
+        "part": "25",
+        "page": 47
+      },
+      {
+        "part": "110",
+        "page": 474
+      },
+      {
+        "part": "110",
+        "page": 475
+      }
+    ],
+    "case-review.pdf": [
+      {
+        "part": "48",
+        "page": 22
+      },
+      {
+        "part": "48",
+        "page": 23
+      },
+      {
+        "part": "50",
+        "page": 140
+      },
+      {
+        "part": "50",
+        "page": 141
+      }
+    ]
+  },
+  "additional_sources": {
+    "fbi305": {
+      "url": "https://www.fbi.gov/history/cases-and-criminals/db-cooper-hijacking",
+      "final_url": "https://www.fbi.gov/history/cases-and-criminals/db-cooper-hijacking",
+      "retrieved_utc": "2026-12-03T21:53:55+00:00",
+      "http_status": 200,
+      "bytes": 52030,
+      "sha256": "3fb392c86f330445807aa4dd31c917c07f5b7886160b0baadaef53a55be8b6a2",
+      "content_type": "text/html;charset=utf-8",
+      "observation": "Current FBI history of the unresolved 1971 case and McCoy exclusion."
+    },
+    "fbi855": {
+      "url": "https://www.fbi.gov/history/cases-and-criminals/richard-floyd-mccoy-jr/",
+      "final_url": "https://www.fbi.gov/history/cases-and-criminals/richard-floyd-mccoy-jr/",
+      "retrieved_utc": "2026-12-03T21:54:15+00:00",
+      "http_status": 200,
+      "bytes": 52353,
+      "sha256": "046098535c2760cb43291ab4db01ed47b71f0f2a7e8e8f84d119d4bae2b5f72c",
+      "content_type": "text/html;charset=utf-8",
+      "observation": "FBI history of the United case, typewriter, Utah outdoor recovery and money."
+    },
+    "appeal": {
+      "url": "https://law.resource.org/pub/us/case/reporter/F2/478/478.F2d.176.72-1646.html",
+      "final_url": "https://law.resource.org/pub/us/case/reporter/F2/478/478.F2d.176.72-1646.html",
+      "retrieved_utc": "2026-12-03T21:53:55+00:00",
+      "http_status": 200,
+      "bytes": 17691,
+      "sha256": "06208238ea366ef97faef3da0c3e6bc9ac71e134235891cd9f6608e0c6654293",
+      "content_type": "text/html",
+      "observation": "Tenth Circuit opinion on evidence seized at the home."
+    },
+    "widow": {
+      "url": "https://www.deseret.com/1992/2/21/18969058/mccoy-s-widow-admits-helping-in-72-hijacking/",
+      "final_url": "https://www.deseret.com/1992/2/21/18969058/mccoy-s-widow-admits-helping-in-72-hijacking/",
+      "retrieved_utc": "2026-12-03T21:54:56+00:00",
+      "http_status": 200,
+      "bytes": 175192,
+      "sha256": "184f908457a0018eea043e303c1a83a463381c82364b3c1a2a721e05baec8cfe",
+      "content_type": "text/html; charset=utf-8",
+      "observation": "1992 Deseret News account of a Utah state hearing, purchase of a parachute and who typed instructions."
+    },
+    "followupnovember": {
+      "url": "https://mynorthwest.com/jake-and-spike/d-b-cooper-highjacking/4305224",
+      "final_url": "https://mynorthwest.com/jake-and-spike/d-b-cooper-highjacking/4305224",
+      "retrieved_utc": "2026-12-03T22:06:16+00:00",
+      "http_status": 200,
+      "bytes": 112589,
+      "sha256": "2c671f35dceb1809075e333f328f2239001b89c767bdb9349bc126b11fa6d197",
+      "content_type": "text/html; charset=UTF-8",
+      "observation": "November 29, 2026 interview attributes the theory to Gryder."
+    },
+    "dn17-z1-w4000.png": {
+      "url": "https://news.google.com/newspapers?id=BmdTAAAAIBAJ&sjid=uoUDAAAAIBAJ&pg=256,6811784&img=1&zoom=1&w=4000",
+      "final_url": "https://news.google.com/newspapers?id=BmdTAAAAIBAJ&sjid=uoUDAAAAIBAJ&pg=256,6811784&img=1&zoom=1&w=4000",
+      "retrieved_utc": "2026-12-03T21:56:37+00:00",
+      "http_status": 200,
+      "bytes": 1043959,
+      "sha256": "71d15e50ff65c1bad12393de6640b19e052bd7d74aa35515f56963220bac94b4",
+      "content_type": "image/png",
+      "observation": "June 28 Deseret News continuation, B section, trial and warrant reporting. Image is a comparison source."
+    },
+    "msumich1972.pdf": {
+      "url": "https://archive.lib.msu.edu/DMC/state_news/1972/state_news_19720411.pdf",
+      "final_url": "https://archive.lib.msu.edu/DMC/state_news/1972/state_news_19720411.pdf",
+      "retrieved_utc": "2026-12-03T22:06:19+00:00",
+      "http_status": 200,
+      "bytes": 65281629,
+      "sha256": "60c5a202ff658f73266a6b345b32185905e0344264907a4def97b35d25878936",
+      "content_type": "application/pdf",
+      "observation": "Michigan State News, April 11, AP report of home seizure, PDF p. 11."
+    },
+    "universe-1972-04-10-metadata": {
+      "url": "https://archive.org/metadata/dailyuniverse23305asso",
+      "final_url": "https://archive.org/metadata/dailyuniverse23305asso",
+      "retrieved_utc": "2026-12-03T21:56:33+00:00",
+      "http_status": 200,
+      "bytes": 10331,
+      "sha256": "869d339cbdae2cb76ca74d22a3121af5af3519483396ec1cb8952b972adb4414",
+      "content_type": "application/json",
+      "observation": "Internet Archive bibliographic record for April 10."
+    },
+    "universe-1972-04-11-metadata": {
+      "url": "https://archive.org/metadata/dailyuniverse23306asso",
+      "final_url": "https://archive.org/metadata/dailyuniverse23306asso",
+      "retrieved_utc": "2026-12-03T21:56:34+00:00",
+      "http_status": 200,
+      "bytes": 9698,
+      "sha256": "a3918682ea35f77dbd35248f6b70f3ba35f0bf57d5f04f457c7ef0bab4966b16",
+      "content_type": "application/json",
+      "observation": "Internet Archive bibliographic record for April 11."
+    },
+    "county-sheriff": {
+      "url": "https://sheriff.utahcounty.gov/request-records",
+      "final_url": "https://sheriff.utahcounty.gov/request-records",
+      "retrieved_utc": "2026-12-03T22:09:43+00:00",
+      "http_status": 200,
+      "bytes": 113025,
+      "sha256": "bf6002a8425f7c03632032cd3f3ce294a30d1a1219e694cf7b59092701bd9e81",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "state-series": {
+      "url": "https://archives.utah.gov/rc-list/",
+      "final_url": "https://archives.utah.gov/rc-list/",
+      "retrieved_utc": "2026-12-03T22:09:43+00:00",
+      "http_status": 200,
+      "bytes": 2843226,
+      "sha256": "d4567b25b0aad93f187b060eca84def38334447cf17f30965f50509fdb515574",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    "county-series-0": {
+      "url": "https://axaemarchives.utah.gov/cgi-bin/appxretcget.cgi?WEBINPUT_RUNWHAT=HTML_SERIES_LIST_OPEN&WEBINPUT_AGENCY_KEY=3291&A=B",
+      "final_url": "https://axaemarchives.utah.gov/cgi-bin/appxretcget.cgi?WEBINPUT_RUNWHAT=HTML_SERIES_LIST_OPEN&WEBINPUT_AGENCY_KEY=3291&A=B",
+      "retrieved_utc": "2026-12-03T22:10:27+00:00",
+      "http_status": 200,
+      "bytes": 18679,
+      "sha256": "13bdf806b1ba58719e864e8323e08357e2b582c9cf05cf2724972e8c13676a02",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    "county-series-1": {
+      "url": "https://axaemarchives.utah.gov/cgi-bin/appxretcget.cgi?WEBINPUT_RUNWHAT=HTML_SERIES_LIST_OPEN&WEBINPUT_AGENCY_KEY=1223&A=B",
+      "final_url": "https://axaemarchives.utah.gov/cgi-bin/appxretcget.cgi?WEBINPUT_RUNWHAT=HTML_SERIES_LIST_OPEN&WEBINPUT_AGENCY_KEY=1223&A=B",
+      "retrieved_utc": "2026-12-03T22:10:27+00:00",
+      "http_status": 200,
+      "bytes": 20084,
+      "sha256": "f03ec2e83157e08dd32dfdf74bf42785ee6544bd4e906a696c29844d3774e41a",
+      "content_type": "text/html; charset=UTF-8"
+    }
+  },
+  "annual_reports": {
+    "decided": {
+      "name": "doj1987.paragraphs.json",
+      "url": "https://www.justice.gov/archive/oip/annual_report/1987/decided.htm",
+      "title": "FOIA 1987 Annual Report - Decisions Rendered in 1987",
+      "normalization": "All nonempty HTML p elements in document order. Within each, retain each nonempty itertext node, collapse Unicode whitespace, then encode the nested string arrays as UTF-8 JSON with two-space indentation and final LF.",
+      "html_observations": [
+        {
+          "url": "https://www.justice.gov/archive/oip/annual_report/1987/decided.htm",
+          "final_url": "https://www.justice.gov/archive/oip/annual_report/1987/decided.htm",
+          "retrieved_utc": "2026-12-03T21:57:13+00:00",
+          "http_status": 200,
+          "bytes": 113719,
+          "sha256": "2411adf15cfb275d2cb32c101dc9bc7384772f4bd6c57e0b14596e50bd3c02e3",
+          "content_type": "text/html"
+        },
+        {
+          "url": "https://www.justice.gov/archive/oip/annual_report/1987/decided.htm",
+          "final_url": "https://www.justice.gov/archive/oip/annual_report/1987/decided.htm",
+          "retrieved_utc": "2026-12-03T22:04:36+00:00",
+          "http_status": 200,
+          "bytes": 113719,
+          "sha256": "2411adf15cfb275d2cb32c101dc9bc7384772f4bd6c57e0b14596e50bd3c02e3",
+          "content_type": "text/html"
+        },
+        {
+          "url": "https://www.justice.gov/archive/oip/annual_report/1987/decided.htm",
+          "final_url": "https://www.justice.gov/archive/oip/annual_report/1987/decided.htm",
+          "retrieved_utc": "2026-12-03T22:09:16+00:00",
+          "http_status": 200,
+          "bytes": 113719,
+          "sha256": "d44415d4d292527fdc8b9c49379cb4159d5619b0d9d6e610decccf8a4b50271a",
+          "content_type": "text/html"
+        }
+      ],
+      "bytes": 107564,
+      "sha256": "7bae6e4d6df09e5327a66dc3a2cfd1314951f23a7d5263219e9bc0af638ad3f0"
+    },
+    "received": {
+      "name": "doj1986received.paragraphs.json",
+      "url": "https://www.justice.gov/archive/oip/annual_report/1986/received.htm",
+      "title": "FOIA 1986 Annual Report - FOIA Cases Received in 1986",
+      "normalization": "All nonempty HTML p elements in document order. Within each, retain each nonempty itertext node, collapse Unicode whitespace, then encode the nested string arrays as UTF-8 JSON with two-space indentation and final LF.",
+      "html_observations": [
+        {
+          "url": "https://www.justice.gov/archive/oip/annual_report/1986/received.htm",
+          "final_url": "https://www.justice.gov/archive/oip/annual_report/1986/received.htm",
+          "retrieved_utc": "2026-12-03T22:06:16+00:00",
+          "http_status": 200,
+          "bytes": 40603,
+          "sha256": "ede974e24057ccc63398c6ef4854a77015a7afe9ee5b0ed8ed2521304425d398",
+          "content_type": "text/html"
+        },
+        {
+          "url": "https://www.justice.gov/archive/oip/annual_report/1986/received.htm",
+          "final_url": "https://www.justice.gov/archive/oip/annual_report/1986/received.htm",
+          "retrieved_utc": "2026-12-03T22:09:16+00:00",
+          "http_status": 200,
+          "bytes": 40603,
+          "sha256": "ede974e24057ccc63398c6ef4854a77015a7afe9ee5b0ed8ed2521304425d398",
+          "content_type": "text/html"
+        }
+      ],
+      "bytes": 37473,
+      "sha256": "9d11b48cf1acbe0c1b14f284df7cd1a66036a7fdd02a8750c360c54c3c21ff19"
+    }
+  }
+}
