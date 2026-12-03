@@ -18,8 +18,22 @@ The data search did not locate the missing raw spectra, Cooper-specific classifi
 
 No suspect has been identified. No communication has been sent to the researchers, law enforcement, or other third parties.
 
+## 2026-12-02 — Audit 003
+
+Recovered four public NORJAK mirror workbooks after the original-host links returned 404. The mirror bytes are pinned but not authenticated against original-host copies. Parsed the two summary workbooks directly: 105,318 observed particle rows across 19 sheets. The two derivative workbooks contributed inventory only. Hg columns cover three sheets/46,026 rows; Pd columns cover three sheets/13,949 rows. Missing fields remain unavailable.
+
+Located four legacy Hg–Ag top-four matches, all also positive in both available columns: 670F/1428, 674F/5261, 674F/11052 and 675F/4160. All four export Sn = Cu = Pb = 0, all export positive S, and three export positive Cl. They are export matches, not independently confirmed detections. The 675F record is worksheet row 3418, with source basename `675Fg.hdz`. The article calls its rescanned stub `675`; a shared numeric label does not authenticate the F-suffixed specimen or cross-year particle identity.
+
+Tested a simple transformation between all 61 later S1/S2 identifier pairs using exact arithmetic. All 50 pairs with at least two retained positive shared elements fail a row-specific common multiplier under each stated sensitivity policy; 11 pairs are untestable. Simple column selection plus normalization does not explain these released numbers under the tested allowances. All 61 S1 rows also have Cu = Pb = 0, widening the acquisition-to-description mapping question beyond the nine Hg–Ag-labelled rows.
+
+Reviewed primary dental-material experiments, including May 1971 evidence of Sn incorporation in the silver–mercury phase. Cu absence is not a universal fragment-level exclusion. Sn requires a validated sensitivity/upper-bound test against a defined period reference; table zeros do not provide that bound.
+
+Completed both result directories and manifests; all 31 tests passed. Independent openpyxl reads verified all three Hg-column sheets and every source field of the four extracted rows. Independent rational arithmetic reproduced the normalization findings. Audit 001 and Audit 002 remain unchanged. See `AUDIT-003.md` and `../results/audit-003/VALIDATION.md`.
+
+No raw channel spectra, paired HDZ/PXZ files, classification rules or five-particle crosswalk were located in the bounded additional recovery search. No external correspondence was sent.
+
 ## Next evidence milestone
 
-Recover the particle-to-measurement crosswalk, original and relocated spectra, and paired HDZ/PXZ metadata. Then compare full-spectrum models that include and exclude sulfur/chlorine, using detector response, standards, backgrounds, fit uncertainty, and matched reference spectra. Report an inconclusive result if the measurements do not discriminate the models.
+Authenticate the recovered mirrors and the apparent 675/675F correspondence; recover the measurement behind legacy 675F/4160/row 3418 and the later particle-to-acquisition crosswalk, original and relocated spectra, and paired HDZ/PXZ metadata. Then compare full-spectrum models that include and exclude sulfur/chlorine, using detector response, standards, backgrounds, fit uncertainty, and matched reference spectra. Report an inconclusive result if the measurements do not discriminate the models.
 
 Source comparison, including dental amalgam, follows confirmed particle characterization. A chemical resemblance alone is not a calibrated inference about an occupation, location, or person.

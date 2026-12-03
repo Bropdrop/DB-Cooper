@@ -7,6 +7,10 @@ __pycache__/
 *.zip
 data/*
 !data/README.md
+!data/legacy/
+data/legacy/*
+!data/legacy/source_lock.json
+!data/legacy/README.md
 runs/
 *.part
 

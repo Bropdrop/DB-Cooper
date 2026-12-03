@@ -1,0 +1,251 @@
+{
+  "files": [
+    {
+      "analyzed": true,
+      "file": "ma-16-550-summary01.xlsx",
+      "role": "summary_particle_data",
+      "worksheets": [
+        {
+          "declared_dimension": "B2:K37",
+          "name": "SUMMARY",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BN4193",
+          "name": "MA-16-550-559F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BP3691",
+          "name": "MA-16-550-560F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BQ6080",
+          "name": "MA-16-550-566F",
+          "state": "visible"
+        }
+      ]
+    },
+    {
+      "analyzed": true,
+      "file": "ma-16-550-summary02.xlsx",
+      "role": "summary_particle_data",
+      "worksheets": [
+        {
+          "declared_dimension": "B1:BA38",
+          "name": "SUMMARY",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BI2763",
+          "name": "MA-16-550-644F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BP331",
+          "name": "MA-16-550-645F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BP318",
+          "name": "MA-16-550-646F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BP110",
+          "name": "MA-16-550-647F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BP3186",
+          "name": "MA-16-550-664F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BP2645",
+          "name": "MA-16-550-665F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BP2823",
+          "name": "MA-16-550-666F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BP2616",
+          "name": "MA-16-550-667F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BQ4140",
+          "name": "MA-16-550-668F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BQ1436",
+          "name": "MA-16-550-669F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BQ4408",
+          "name": "MA-16-550-670F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BP2753",
+          "name": "MA-16-550-671F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BP1601",
+          "name": "MA-16-550-672F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BQ20686",
+          "name": "MA-16-550-673F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BR17047",
+          "name": "MA-16-550-674F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BR24586",
+          "name": "MA-16-550-675F",
+          "state": "visible"
+        }
+      ]
+    },
+    {
+      "analyzed": false,
+      "file": "mccrone500-series.xlsx",
+      "role": "derivative_inventory_only",
+      "worksheets": [
+        {
+          "declared_dimension": "B2:K37",
+          "name": "SUMMARY",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BN4190",
+          "name": "MA-16-550-559F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BP3687",
+          "name": "MA-16-550-560F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BQ6078",
+          "name": "MA-16-550-566F",
+          "state": "visible"
+        }
+      ]
+    },
+    {
+      "analyzed": false,
+      "file": "mccrone-600-series.xlsx",
+      "role": "derivative_inventory_only",
+      "worksheets": [
+        {
+          "declared_dimension": "B1:BB41",
+          "name": "SUMMARY",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BJ2759",
+          "name": "MA-16-550-644F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BQ327",
+          "name": "MA-16-550-645F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BQ314",
+          "name": "MA-16-550-646F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BQ106",
+          "name": "MA-16-550-647F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BQ3182",
+          "name": "MA-16-550-664F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BQ2641",
+          "name": "MA-16-550-665F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BQ2819",
+          "name": "MA-16-550-666F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BQ2612",
+          "name": "MA-16-550-667F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BR4136",
+          "name": "MA-16-550-668F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BR1432",
+          "name": "MA-16-550-669F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BR4404",
+          "name": "MA-16-550-670F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BQ2749",
+          "name": "MA-16-550-671F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BQ1597",
+          "name": "MA-16-550-672F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BR20682",
+          "name": "MA-16-550-673F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BS17043",
+          "name": "MA-16-550-674F",
+          "state": "visible"
+        },
+        {
+          "declared_dimension": "A1:BS24582",
+          "name": "MA-16-550-675F",
+          "state": "visible"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Recovered public mirror bytes; original-host byte identity is not authenticated.",
+    "Legacy 2016 exports only. No identifiers are joined to the 2024 tables.",
+    "Counts describe exported rows and selection criteria, not confirmed elemental detections or physical identifications.",
+    "An absent elemental column is unavailable, not a zero concentration or a negative detection.",
+    "Class labels and unit strings are retained from the exports; they do not supply the 2024 numeric class codebook.",
+    "The derivative 500/600 series workbooks are inventoried, not added to particle counts.",
+    "No channel spectra or original HDZ/PXZ files were recovered in these workbooks."
+  ]
+}

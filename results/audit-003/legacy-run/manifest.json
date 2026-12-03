@@ -1,0 +1,69 @@
+{
+  "audit": "003-legacy-recovery",
+  "cache_used": false,
+  "code_sha256": {
+    "research/audit003_legacy.py": "e86d012677e4786e280498a0b16a0700a8ffa9bb7441a4e00c2a340488921aa8",
+    "tests/test_legacy003.py": "a941711e4a081cf46058a744cdbedb22db3d4306ccfb3c8db5d3990c60527ecb"
+  },
+  "completed_utc": "2026-12-03T01:45:08.101526+00:00",
+  "cross_year_join_performed": false,
+  "formulas_executed": false,
+  "manifest_note": "Written last before atomic publication; not included in its own output hash list.",
+  "outputs": {
+    "hg_ag_top4.json": {
+      "bytes": 10084,
+      "sha256": "0006fb75644d95c309687a8e966641a2fd91d41e76b52766ac13526d41933d51"
+    },
+    "inventory.json": {
+      "bytes": 6795,
+      "sha256": "a2ffa6fc074788fd16118f3cd5b37d1a461d821cebc12171e1f1be9b73ef5619"
+    },
+    "summary.json": {
+      "bytes": 172461,
+      "sha256": "dc1c674bbf88fb5a397fd995232585dd235e19a24c39f2df34bf2d56b9c115bb"
+    }
+  },
+  "provenance_status": "Recovered NORJAK public mirror; original-host byte identity is not authenticated.",
+  "runtime": {
+    "lxml": "6.1.1",
+    "numpy": "2.3.5",
+    "python": "3.12.16"
+  },
+  "source_lock_sha256": "97406553ed9e1d6e67c8deabbf89cebfd2981fdfdf69c1c5f8e738eebb34e467",
+  "sources": [
+    {
+      "analyze": true,
+      "bytes": 6339193,
+      "name": "ma-16-550-summary01.xlsx",
+      "role": "summary_particle_data",
+      "sha256": "5f5e925255e57214184da0df688d6399da4459034290b44300f0047751296348",
+      "url": "https://norjak.org/wp-content/uploads/2023/07/ma-16-550-summary01.xlsx"
+    },
+    {
+      "analyze": true,
+      "bytes": 42860164,
+      "name": "ma-16-550-summary02.xlsx",
+      "role": "summary_particle_data",
+      "sha256": "4b26fd9c839ddc567f11cc9bd6db7d39f39e8436740894b15a13e308fe7d97a0",
+      "url": "https://norjak.org/wp-content/uploads/2023/07/ma-16-550-summary02.xlsx"
+    },
+    {
+      "analyze": false,
+      "bytes": 6812430,
+      "name": "mccrone500-series.xlsx",
+      "role": "derivative_inventory_only",
+      "sha256": "e4707f8f86679c2dcae7ba72050719502cf4dc5497ff5bf9d8b4c70ec8636efc",
+      "url": "https://norjak.org/wp-content/uploads/2023/07/mccrone500-series.xlsx"
+    },
+    {
+      "analyze": false,
+      "bytes": 46081960,
+      "name": "mccrone-600-series.xlsx",
+      "role": "derivative_inventory_only",
+      "sha256": "b0ea58f8d64945fd1162e9f6f2fd3d41fbe6933b652ccdae6857fb8f40543e3c",
+      "url": "https://norjak.org/wp-content/uploads/2023/07/mccrone-600-series.xlsx"
+    }
+  ],
+  "started_utc": "2026-12-03T01:44:22.952335+00:00",
+  "status": "complete"
+}
