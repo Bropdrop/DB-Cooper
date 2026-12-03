@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.xlsx
+*.npz
+*.zip
+data/*
+!data/README.md
+runs/
+*.part
+

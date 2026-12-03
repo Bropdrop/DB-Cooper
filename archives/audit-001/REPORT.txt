@@ -1,0 +1,129 @@
+D. B. COOPER TIE: FIRST REPRODUCIBILITY AUDIT
+Prepared 2 December 2026, America/Halifax
+
+RESULT
+
+The public spreadsheets support a reproducible first investigation, but they do not yet provide a complete path from automated measurements to confirmed material identifications. We retrieved the actual source workbooks, checked their integrity, inspected every record in the larger table, and linked the selected-particle identifiers. Cooper's identity remains unresolved.
+
+This is an independent analysis of public data. It is not an FBI investigation, a forensic laboratory certification, or a finding about any suspect.
+
+SOURCE AND INTEGRITY
+
+The workbooks accompany DOI 10.1111/1556-4029.70372, by Thomas G. Kaye and Kent L. Rhodes. They were retrieved from NIH NLM NCBI PubMed Central Article Datasets on AWS using its documented anonymous distribution service. Attribution: https://registry.opendata.aws/ncbi-pmc/.
+
+Both downloaded MD5 digests match the values in NLM's article metadata. SHA-256 digests and retrieval URLs are recorded in source_manifest.json. The retrieved metadata identifies an open-access, CC BY, non-retracted published version. Metadata is a provenance record, not an independent endorsement of the science.
+
+Table S2: JFO-71-2439-s001.xlsx
+  Bytes: 120,088,676
+  SHA-256: 562da27eba2784a59bc69cb6205a82bf0c1592a1d07bc76280313f83794e15fa
+
+Table S1: JFO-71-2439-s002.xlsx
+  Bytes: 20,727
+  SHA-256: 12d36b49432833227de75c279d60efd3690fdf68db243510ffae9ce7fe37ac4c
+
+PMC filename numbering is opposite to the table labels. The code preserves the actual names and explicitly maps each file to its published table label.
+
+WHAT THE DATA CHECKS ESTABLISH
+
+1. Full export: 179,977 records.
+
+S2 has one worksheet, data, with headers in row 3 and observations in rows 4-179980. All 179,977 particle identifiers are unique and consecutive from 1 through 179977. There are 64 fields, including 33 elemental fields. No numeric cells are missing. The two-coordinate pairs are unique. All LIVE_TIME values are 0.4.
+
+The 33 elemental values sum to 100 in every record within 1e-8 numerical tolerance. The four leading-element percentage fields exactly agree with their corresponding elemental columns throughout the export. These are internal arithmetic checks. They do not validate the material identity assigned to a particle or establish a physical concentration unit.
+
+2. Selected table: 61 records and a different elemental schema.
+
+S1 has 61 unique particle identifiers in Sheet1, rows 4-64, and 40 elemental fields. It states that its nonoxygen compositions use normalized percent k-ratios, with oxygen reported separately. Its two class-label columns are identical on every row. The labels do not supply a separate record of alloy or mineral-phase confirmation.
+
+Thirty-four selected rows have a positive Si entry, and fourteen have both positive Al and Si entries. These counts reproduce the corresponding selected-table discussion.
+
+3. Seven elements are absent from the full export.
+
+S1 contains O, Br, Y, Pd, La, Nd and Hg, none of which has a column in S2. In particular, S2 alone cannot reproduce population-wide palladium or mercury counts, Au:Pd ratios, or oxygen-based interpretations. Their absence is a limitation of this export, not evidence that those elements were absent from the physical sample.
+
+4. All selected identifiers match, but the numerical compositions differ.
+
+All 61 S1 identifiers occur exactly once in S2. Every joined pair differs on at least one shared elemental field by more than seven source numerical units. Thus selecting S2 rows does not reproduce S1. Matching identifiers does not independently establish the sample custody, measurement version, or precise transformation.
+
+For example, particle 3064 is labelled Au-Pd in S1 and reports Au 39.924 and Pd 53.514. Its S2 row has no Pd field and reports Au 21.469, Th 25.873, U 16.106 and Bi 11.787. These values must retain their source scale; they are not established atomic or mass percentages. Changed fitting lists, filtering, reprocessing, or additional measurements could account for differences. The workbooks do not document which explanation applies to each particle.
+
+The numerical S2 class codes also cannot be translated into chemical identities using this small selection. For example, S2 code 78 corresponds to selected records with different S1 labels, including Au-Pd, U-rich and Pd-rich. A population count of that code would not be a validated Au-Pd count.
+
+5. Reporting details require reconciliation.
+
+The article's September correction changes specimen 465 to 675; S1 retains 465. The article discusses five Hg-Ag particles; S1 labels nine. The confirmatory subset is not identified in these files. These are clarification questions, not proof of incorrect physical findings.
+
+S1's nine Hg-Ag identifiers are 2112, 34085, 58516, 75324, 92109, 96761, 110457, 127600 and 169932. Eight Ti-Sb labels and nine Ti/Sb-positive rows also occur. Label-based counts and positive-value counts are different definitions.
+
+The article rejects an alloy interpretation for examined Ti-Sb candidates. A table label containing Ti and Sb does not establish an alloy. The authors acknowledge missing representative control-tie baselines.
+
+WHAT WE SHOULD TEST NEXT
+
+Priority 1: reconcile the nine Hg-Ag records with the final interpretations.
+
+Obtain a crosswalk linking each particle identifier to its automated spectrum, relocation record, longer-acquisition spectrum, elemental maps, final interpretation, and inclusion or exclusion from the five-particle discussion. This is a bounded request that can explain the apparent count discrepancy and establish which measurements are appropriate for source comparisons.
+
+Priority 2: test a historical dental-material alternative at the particle level.
+
+Allan, Asgar and Peyton's 1965 experimental study documents separate silver-mercury phases in dental amalgam. A small fragment need not contain every element in the bulk filling. Mahler and Adey's 1988 measurements nevertheless found tin in the silver-mercury phase, so describing it as universally tin-free would be wrong. [R4, R5]
+
+The test is to compare appropriate reference fragments with confirmed tie particles under matched preparation and measurement conditions, including tin detection limits. The normalized k-ratio numbers in S1 cannot be directly compared with literature mass percentages or atomic formulas. NIST's quantitative methods distinguish the measured spectral ratios from corrected elemental concentrations. [R6]
+
+The eight selected Hg-Ag records other than 2112 all have positive S and Cl entries. Their labels therefore do not establish nine clean, homogeneous metallic grains. Adjacent particles, mixed materials, surface alteration and spectral fitting are alternatives requiring microscopy and spectra. None of these possibilities identifies an occupation or establishes a dental visit.
+
+Priority 3: use laboratory and environmental controls before attributing exposure.
+
+Independent microscopy experiments demonstrate that conductive coatings can create surface structures and, in some circumstances, isolated droplets. That motivates matched preparation controls; it does not establish contamination of the Cooper samples. [R7]
+
+The original investigators separately warn that the older sampling tabs introduced nickel and that some legacy summary totals require reconstruction. That warning should remain attached to any use of the older release; it should not be silently converted into a measured nickel correction for every newer record. [R3]
+
+STOPPING POINT FOR THIS PASS
+
+The existing tables permit structural checks, explicit numerical comparisons, and a list of falsifiable next questions. They do not supply the raw spectra, full class rules, confirmatory measurement crosswalk, or representative control materials needed to establish a source. We have not generated a calibrated probability of an occupation, a location, or an individual.
+
+The FBI states that it stopped active investigation in 2016 and identifies specific physical-evidence conditions for further review. This audit has not been sent to the FBI, the researchers, or any third party. [R8]
+
+METHOD AND REPRODUCTION
+
+acquire.py downloads the two unchanged files from the official public archive and verifies source MD5, exact byte length and workbook-container structure. It records SHA-256 digests and source metadata.
+
+audit_s2.py streams the worksheet XML without evaluating workbook code or modifying the source. It produces the full row/schema audit and a numerical cache for the identifier join. It also records exploratory threshold counts; these are sensitivity diagnostics, not measured detection probabilities or validated chemical classifications.
+
+audit_s1.py reads S1 without modification, counts its selected classes, and compares matching identifiers with the S2 cache. Independent review using a separate spreadsheet reader checked the selected-table counts and the schema differences. Both reviews agree on the reported findings.
+
+Environment used: Python 3.12.16, NumPy 2.3.5, lxml 6.1.1, openpyxl 3.1.5. Source files and the large cache are omitted from the compact audit bundle; the acquisition script and hashes allow retrieval and verification.
+
+Run from a directory containing the supplied scripts:
+  python acquire.py
+  python audit_s2.py
+  python audit_s1.py
+
+The first command retrieves approximately 120 MB. The analysis writes only local audit outputs and an intermediate cache. There are no external submissions or API inference calls.
+
+SOURCES
+
+[R1] Kaye TG, Rhodes KL, 2026. DOI: 10.1111/1556-4029.70372.
+https://doi.org/10.1111/1556-4029.70372
+Official full-text mirror: https://pmc.ncbi.nlm.nih.gov/articles/PMC13534876/
+
+[R2] Official source metadata and distribution documentation.
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13534876.1/PMC13534876.1.json
+https://pmc.ncbi.nlm.nih.gov/tools/pmcaws/
+
+[R3] Citizen Sleuths, original 2016 analysis release and caveats.
+https://www.citizensleuths.com/mccrone-labs-analysis-2017/
+
+[R4] Allan FC, Asgar K, Peyton FA, 1965. DOI: 10.1177/00220345650440050101.
+https://doi.org/10.1177/00220345650440050101
+
+[R5] Mahler DB, Adey JD, 1988. DOI: 10.1177/00220345880670100601.
+https://pubmed.ncbi.nlm.nih.gov/3170881/
+
+[R6] Newbury DE, Ritchie NWM, 2024. DOI: 10.1007/s10853-024-10285-4.
+https://doi.org/10.1007/s10853-024-10285-4
+
+[R7] Hjuler ML, Hansen VF, Fabricius IL, 2018.
+https://backend.orbit.dtu.dk/ws/portalfiles/portal/154668152/Interpretational.pdf
+
+[R8] FBI, July 12, 2016 investigation update.
+https://www.fbi.gov/contact-us/field-offices/seattle/news/press-releases/update-on-investigation-of-1971-hijacking-by-d.b.-cooper

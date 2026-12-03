@@ -1,0 +1,29 @@
+{
+  "retrieved_utc": "2026-12-03T00:58:17.624570+00:00",
+  "metadata_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13534876.1/PMC13534876.1.json",
+  "attribution": "Kaye TG, Rhodes KL. Automated particle analysis of D.B. Cooper's tie. J Forensic Sci. 2026;71:2439-2447. DOI:10.1111/1556-4029.70372. Files supplied by NIH NLM NCBI PubMed Central Article Datasets on AWS; https://registry.opendata.aws/ncbi-pmc/.",
+  "files": [
+    {
+      "name": "JFO-71-2439-s001.xlsx",
+      "table": "S2",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13534876.1/JFO-71-2439-s001.xlsx?md5=1b8fecbc846d4c228a444ae9ed625284",
+      "metadata_source_url": "s3://pmc-oa-opendata/PMC13534876.1/JFO-71-2439-s001.xlsx?md5=1b8fecbc846d4c228a444ae9ed625284",
+      "bytes": 120088676,
+      "md5": "1b8fecbc846d4c228a444ae9ed625284",
+      "sha256": "562da27eba2784a59bc69cb6205a82bf0c1592a1d07bc76280313f83794e15fa",
+      "metadata_md5_matches": true,
+      "content_type": "binary/octet-stream"
+    },
+    {
+      "name": "JFO-71-2439-s002.xlsx",
+      "table": "S1",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13534876.1/JFO-71-2439-s002.xlsx?md5=86ea4afb617f22301b90ce851f9f2336",
+      "metadata_source_url": "s3://pmc-oa-opendata/PMC13534876.1/JFO-71-2439-s002.xlsx?md5=86ea4afb617f22301b90ce851f9f2336",
+      "bytes": 20727,
+      "md5": "86ea4afb617f22301b90ce851f9f2336",
+      "sha256": "12d36b49432833227de75c279d60efd3690fdf68db243510ffae9ce7fe37ac4c",
+      "metadata_md5_matches": true,
+      "content_type": "binary/octet-stream"
+    }
+  ]
+}

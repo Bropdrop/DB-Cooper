@@ -1,0 +1,55 @@
+{
+  "scope": "Preserved Audit 001 files. Byte hashes verify the original snapshot; use the current pipeline for new work.",
+  "files": [
+    {
+      "path": "REPORT.txt",
+      "bytes": 10724,
+      "sha256": "8d39817190bdc5f99a2913c977375f98f634f49830be13bcd2c684807023cf65"
+    },
+    {
+      "path": "acquire.py",
+      "bytes": 3919,
+      "sha256": "31546593ef41882771b966b1417f8b572f1497297d53133ed788801eea91b1e5"
+    },
+    {
+      "path": "audit_s1.py",
+      "bytes": 3679,
+      "sha256": "58192ed414626b36b5ca7ebecf95514f274c85da68e24ed9ef755339c293cf91"
+    },
+    {
+      "path": "audit_s2.py",
+      "bytes": 6814,
+      "sha256": "581f618564a8557fde957412c95e9ade7fc381d35273c08063295d2a640321a9"
+    },
+    {
+      "path": "source_manifest.json",
+      "bytes": 1568,
+      "sha256": "99814f505828291e855f47df22a3f0aa9b1d399e8f8da42b392593b503217970"
+    },
+    {
+      "path": "analysis/s1_audit.json",
+      "bytes": 20290,
+      "sha256": "02392175b2e5ea5eab1e0caee373a2d0d289aef4f90269fedcc7883322e0eec4"
+    },
+    {
+      "path": "analysis/s2_audit.json",
+      "bytes": 5008,
+      "sha256": "d6bfd9ccaa4e2c2bef688909d593acc7dae81a6f2bf58bee00281b8c167bb4f5"
+    },
+    {
+      "path": "analysis/s1_independent_review.json",
+      "bytes": 23713,
+      "sha256": "c4083ae2628e67d8c38c1b7392cf8cd3efa203f16608ae563955ff4f5690024d"
+    },
+    {
+      "path": "analysis/s1_s2_id_join_audit.json",
+      "bytes": 228181,
+      "sha256": "65f3eec031bd12a5a2420db9c93c7cc34ceaa93df9f1060d841b9e1892afa2b9"
+    },
+    {
+      "path": "sources/PMC13534876.1.json",
+      "bytes": 1585,
+      "sha256": "d5f55703cea8b43e8f68536aa4c09d62caa27d475f9dc02ceb4958f36aaff3f4"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "audit_version": "0.2.0",
+  "cache_used": false,
+  "code_sha256": {
+    "requirements.txt": "bb93703b496394f4a24ecc68bde1a472e8c5b770cfc8f07bc3847f8b1a26228a",
+    "source_lock": "1a3a76245adc5ee706ffea2a96d15a354cae0b5a9d64e2abe3e3bc3f604a27b8",
+    "src/cooper_tie/__init__.py": "2f053fba5ec812fc90533f5238dae1261d650b49da4e8b9d2d57196a50aa3ec3",
+    "src/cooper_tie/__main__.py": "f7cd853ddf2ef11e525ccee6c5266a6eb2a4da0354bb3e850dd84110e16526c0",
+    "src/cooper_tie/analysis.py": "a7ec55241a2c7f23573c5f39c1ea8e456ed673bb2a476e8b81fd1b0b7c50f496",
+    "src/cooper_tie/pipeline.py": "509ecfadb403abb0556477c51abc68677b942d308da05da444fac26457aff7c2",
+    "src/cooper_tie/sources.py": "6368263b399169e7435d55fc6b5b138048a63705b06bfecbec79cc7a563761df",
+    "src/cooper_tie/workbooks.py": "fd49abbe574f2dd48df51d594efbe4deb16881574376e16c8f40fb6d5f7e78b0"
+  },
+  "command": [
+    "/workspace/scratch/e02dca1de8f4/DB-Cooper/src/cooper_tie/__main__.py",
+    "run",
+    "--sources",
+    "../cooper_tie_audit/sources",
+    "--output",
+    "results/audit-002/run"
+  ],
+  "completed_utc": "2026-12-03T01:22:14.940366+00:00",
+  "doi": "10.1111/1556-4029.70372",
+  "join_basis": "PART# only; no independent proof of physical specimen identity",
+  "manifest_note": "This completion manifest is written last and is not included in its own output hash list.",
+  "outputs": {
+    "hg_ag.json": {
+      "bytes": 14893,
+      "sha256": "f5d2d55eeba5d143c341e0c5c561b50cc89dd7f02a1f4cc693a191d2c41b7fcd"
+    },
+    "selected61.json": {
+      "bytes": 197554,
+      "sha256": "fa4dc9e912d612966a11db0f5e6d344bc4c0db0e70cec10f1c224274fd4744ff"
+    },
+    "summary.json": {
+      "bytes": 8215,
+      "sha256": "6328ce425ad4732dde69c609b091b16bcc40fd38ee50f50f5917ee26792b4f79"
+    }
+  },
+  "runtime": {
+    "dependencies": {
+      "lxml": "6.1.1",
+      "numpy": "2.3.5",
+      "openpyxl": "3.1.5"
+    },
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16"
+  },
+  "source_lock_sha256": "1a3a76245adc5ee706ffea2a96d15a354cae0b5a9d64e2abe3e3bc3f604a27b8",
+  "sources": [
+    {
+      "bytes": 1585,
+      "name": "PMC13534876.1.json",
+      "sha256": "d5f55703cea8b43e8f68536aa4c09d62caa27d475f9dc02ceb4958f36aaff3f4",
+      "table": null,
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13534876.1/PMC13534876.1.json"
+    },
+    {
+      "bytes": 120088676,
+      "name": "JFO-71-2439-s001.xlsx",
+      "sha256": "562da27eba2784a59bc69cb6205a82bf0c1592a1d07bc76280313f83794e15fa",
+      "table": "S2",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13534876.1/JFO-71-2439-s001.xlsx?md5=1b8fecbc846d4c228a444ae9ed625284"
+    },
+    {
+      "bytes": 20727,
+      "name": "JFO-71-2439-s002.xlsx",
+      "sha256": "12d36b49432833227de75c279d60efd3690fdf68db243510ffae9ce7fe37ac4c",
+      "table": "S1",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13534876.1/JFO-71-2439-s002.xlsx?md5=86ea4afb617f22301b90ce851f9f2336"
+    }
+  ],
+  "started_utc": "2026-12-03T01:21:08.943237+00:00",
+  "status": "complete"
+}
