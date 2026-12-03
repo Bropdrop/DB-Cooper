@@ -1,0 +1,286 @@
+{
+  "audit": "004-public-source-recovery",
+  "review_date": "2026-12-02",
+  "review_timezone": "America/Halifax",
+  "checked_utc_window_start": "2026-12-03T01:56:04+00:00",
+  "recorded_utc": "2026-12-03T02:01:34.920795+00:00",
+  "target": {
+    "campaign": "legacy 2016 export",
+    "file": "ma-16-550-summary02.xlsx",
+    "worksheet": "MA-16-550-675F",
+    "particle_id": 4160,
+    "source_row": 3418,
+    "hdz_basename": "675Fg.hdz"
+  },
+  "result": {
+    "archived_original_host_payloads_recovered": 4,
+    "all_match_audit003_mirror_byte_counts_and_sha256": true,
+    "raw_channel_spectra_recovered": false,
+    "HDZ_or_PXZ_recovered": false,
+    "target_particle_image_recovered": false,
+    "contacts_or_external_writes": false
+  },
+  "comparison_lock": {
+    "path": "data/legacy/source_lock.json",
+    "sha256": "97406553ed9e1d6e67c8deabbf89cebfd2981fdfdf69c1c5f8e738eebb34e467"
+  },
+  "archive_downloads": [
+    {
+      "file": "ma-16-550-summary01.xlsx",
+      "original_url": "https://citizensleuths.com/images/McCrone/MA-16-550-Summary01.xlsx",
+      "replay_url": "https://web.archive.org/web/20260127192919/https://citizensleuths.com/images/McCrone/MA-16-550-Summary01.xlsx",
+      "checked_utc": "2026-12-03T01:58:25.597991+00:00",
+      "discovery": "Wayback availability API, then literal iframe#playback src in replay HTML",
+      "payload_url": "https://web.archive.org/web/20260127192919if_/https://citizensleuths.com/images/McCrone/MA-16-550-Summary01.xlsx",
+      "status": 200,
+      "final_url": "https://web.archive.org/web/20260127192919if_/https://citizensleuths.com/images/McCrone/MA-16-550-Summary01.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "declared_length": "6339193",
+      "memento_datetime": "Tue, 27 Jan 2026 19:29:19 GMT",
+      "archive_original_content_type": null,
+      "bytes": 6339193,
+      "sha256": "5f5e925255e57214184da0df688d6399da4459034290b44300f0047751296348",
+      "local_basename": "archived-ma-16-550-summary01.xlsx",
+      "zip_valid": true,
+      "mirror_bytes": 6339193,
+      "mirror_sha256": "5f5e925255e57214184da0df688d6399da4459034290b44300f0047751296348",
+      "matches_mirror_bytes_and_sha256": true
+    },
+    {
+      "file": "ma-16-550-summary02.xlsx",
+      "original_url": "https://citizensleuths.com/images/McCrone/MA-16-550-Summary02.xlsx",
+      "replay_url": "https://web.archive.org/web/20260127192920/https://citizensleuths.com/images/McCrone/MA-16-550-Summary02.xlsx",
+      "checked_utc": "2026-12-03T01:58:31.405583+00:00",
+      "discovery": "Wayback availability API, then literal iframe#playback src in replay HTML",
+      "payload_url": "https://web.archive.org/web/20260127192920if_/https://citizensleuths.com/images/McCrone/MA-16-550-Summary02.xlsx",
+      "status": 200,
+      "final_url": "https://web.archive.org/web/20260127192920if_/https://citizensleuths.com/images/McCrone/MA-16-550-Summary02.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "declared_length": "42860164",
+      "memento_datetime": "Tue, 27 Jan 2026 19:29:20 GMT",
+      "archive_original_content_type": null,
+      "bytes": 42860164,
+      "sha256": "4b26fd9c839ddc567f11cc9bd6db7d39f39e8436740894b15a13e308fe7d97a0",
+      "local_basename": "archived-ma-16-550-summary02.xlsx",
+      "zip_valid": true,
+      "mirror_bytes": 42860164,
+      "mirror_sha256": "4b26fd9c839ddc567f11cc9bd6db7d39f39e8436740894b15a13e308fe7d97a0",
+      "matches_mirror_bytes_and_sha256": true
+    },
+    {
+      "file": "mccrone500-series.xlsx",
+      "original_url": "https://citizensleuths.com/images/McCrone/McCrone500%20Series.xlsx",
+      "replay_url": "https://web.archive.org/web/20260127192922/https://citizensleuths.com/images/McCrone/McCrone500%20Series.xlsx",
+      "checked_utc": "2026-12-03T01:59:20.433935+00:00",
+      "discovery": "Wayback availability API, then literal iframe#playback src in replay HTML",
+      "payload_url": "https://web.archive.org/web/20260127192922if_/https://citizensleuths.com/images/McCrone/McCrone500%20Series.xlsx",
+      "status": 200,
+      "final_url": "https://web.archive.org/web/20260127192922if_/https://citizensleuths.com/images/McCrone/McCrone500%20Series.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "declared_length": "6812430",
+      "memento_datetime": "Tue, 27 Jan 2026 19:29:22 GMT",
+      "archive_original_content_type": null,
+      "bytes": 6812430,
+      "sha256": "e4707f8f86679c2dcae7ba72050719502cf4dc5497ff5bf9d8b4c70ec8636efc",
+      "local_basename": "archived-mccrone500-series.xlsx",
+      "zip_valid": true,
+      "mirror_bytes": 6812430,
+      "mirror_sha256": "e4707f8f86679c2dcae7ba72050719502cf4dc5497ff5bf9d8b4c70ec8636efc",
+      "matches_mirror_bytes_and_sha256": true
+    },
+    {
+      "file": "mccrone-600-series.xlsx",
+      "original_url": "https://citizensleuths.com/images/McCrone/McCrone%20600%20Series.xlsx",
+      "replay_url": "https://web.archive.org/web/20260127192925/https://citizensleuths.com/images/McCrone/McCrone%20600%20Series.xlsx",
+      "checked_utc": "2026-12-03T01:59:31.184926+00:00",
+      "discovery": "Wayback availability API, then literal iframe#playback src in replay HTML",
+      "payload_url": "https://web.archive.org/web/20260127192925if_/https://citizensleuths.com/images/McCrone/McCrone%20600%20Series.xlsx",
+      "status": 200,
+      "final_url": "https://web.archive.org/web/20260127192925if_/https://citizensleuths.com/images/McCrone/McCrone%20600%20Series.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "declared_length": "46081960",
+      "memento_datetime": "Tue, 27 Jan 2026 19:29:25 GMT",
+      "archive_original_content_type": null,
+      "bytes": 46081960,
+      "sha256": "b0ea58f8d64945fd1162e9f6f2fd3d41fbe6933b652ccdae6857fb8f40543e3c",
+      "local_basename": "archived-mccrone-600-series.xlsx",
+      "zip_valid": true,
+      "mirror_bytes": 46081960,
+      "mirror_sha256": "b0ea58f8d64945fd1162e9f6f2fd3d41fbe6933b652ccdae6857fb8f40543e3c",
+      "matches_mirror_bytes_and_sha256": true
+    }
+  ],
+  "archive_index_checks": [
+    {
+      "file": "ma-16-550-summary01.xlsx",
+      "availability_api_url": "https://archive.org/wayback/available?url=https%3A%2F%2Fcitizensleuths.com%2Fimages%2FMcCrone%2FMA-16-550-Summary01.xlsx",
+      "availability_api_result": {
+        "status": 200,
+        "available": true,
+        "replay_timestamp": "Tue, 27 Jan 2026 19:29:19 GMT",
+        "replay_url_returned": "http://web.archive.org/web/20260127192919/https://citizensleuths.com/images/McCrone/MA-16-550-Summary01.xlsx"
+      },
+      "cdx_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fcitizensleuths.com%2Fimages%2FMcCrone%2FMA-16-550-Summary01.xlsx&output=json&filter=statuscode%3A200&collapse=digest&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength",
+      "cdx_status": 200,
+      "returned_digest_groups": 1,
+      "earliest_returned_record": {
+        "timestamp": "20220713212941",
+        "original": "https://citizensleuths.com/images/McCrone/MA-16-550-Summary01.xlsx",
+        "statuscode": "200",
+        "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "digest": "PIGQFPA7GJKZF24VBYNLBNYDOLQJ3P2V",
+        "length_field": "6338660"
+      },
+      "computed_mirror_sha1_base32": "PIGQFPA7GJKZF24VBYNLBNYDOLQJ3P2V",
+      "matches_2022_index_digest": true,
+      "limit": "The 2022 replay payload was not separately downloaded. The length field is retained as index metadata, not treated as workbook byte length."
+    },
+    {
+      "file": "ma-16-550-summary02.xlsx",
+      "availability_api_url": "https://archive.org/wayback/available?url=https%3A%2F%2Fcitizensleuths.com%2Fimages%2FMcCrone%2FMA-16-550-Summary02.xlsx",
+      "availability_api_result": {
+        "status": 200,
+        "available": true,
+        "replay_timestamp": "Tue, 27 Jan 2026 19:29:20 GMT",
+        "replay_url_returned": "http://web.archive.org/web/20260127192920/https://citizensleuths.com/images/McCrone/MA-16-550-Summary02.xlsx"
+      },
+      "cdx_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fcitizensleuths.com%2Fimages%2FMcCrone%2FMA-16-550-Summary02.xlsx&output=json&filter=statuscode%3A200&collapse=digest&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength",
+      "cdx_status": 200,
+      "returned_digest_groups": 1,
+      "earliest_returned_record": {
+        "timestamp": "20220713212910",
+        "original": "https://citizensleuths.com/images/McCrone/MA-16-550-Summary02.xlsx",
+        "statuscode": "200",
+        "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "digest": "YLOAQQBDH6R4DOQIFHCOIBRPGCXJNZPK",
+        "length_field": "42850891"
+      },
+      "computed_mirror_sha1_base32": "YLOAQQBDH6R4DOQIFHCOIBRPGCXJNZPK",
+      "matches_2022_index_digest": true,
+      "limit": "The 2022 replay payload was not separately downloaded. The length field is retained as index metadata, not treated as workbook byte length."
+    },
+    {
+      "file": "mccrone500-series.xlsx",
+      "availability_api_url": "https://archive.org/wayback/available?url=https%3A%2F%2Fcitizensleuths.com%2Fimages%2FMcCrone%2FMcCrone500%2520Series.xlsx",
+      "availability_api_result": {
+        "status": 200,
+        "available": true,
+        "replay_timestamp": "Tue, 27 Jan 2026 19:29:22 GMT",
+        "replay_url_returned": "http://web.archive.org/web/20260127192922/https://citizensleuths.com/images/McCrone/McCrone500%20Series.xlsx"
+      },
+      "cdx_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fcitizensleuths.com%2Fimages%2FMcCrone%2FMcCrone500%2520Series.xlsx&output=json&filter=statuscode%3A200&collapse=digest&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength",
+      "cdx_status": 200,
+      "returned_digest_groups": 1,
+      "earliest_returned_record": {
+        "timestamp": "20220713212913",
+        "original": "https://citizensleuths.com/images/McCrone/McCrone500%20Series.xlsx",
+        "statuscode": "200",
+        "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "digest": "QXXK2XJ4LSSQ64TLSRS2KUM6KYLWRISW",
+        "length_field": "6778757"
+      },
+      "computed_mirror_sha1_base32": "QXXK2XJ4LSSQ64TLSRS2KUM6KYLWRISW",
+      "matches_2022_index_digest": true,
+      "limit": "The 2022 replay payload was not separately downloaded. The length field is retained as index metadata, not treated as workbook byte length."
+    },
+    {
+      "file": "mccrone-600-series.xlsx",
+      "availability_api_url": "https://archive.org/wayback/available?url=https%3A%2F%2Fcitizensleuths.com%2Fimages%2FMcCrone%2FMcCrone%2520600%2520Series.xlsx",
+      "availability_api_result": {
+        "status": 200,
+        "available": true,
+        "replay_timestamp": "Tue, 27 Jan 2026 19:29:25 GMT",
+        "replay_url_returned": "http://web.archive.org/web/20260127192925/https://citizensleuths.com/images/McCrone/McCrone%20600%20Series.xlsx"
+      },
+      "cdx_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fcitizensleuths.com%2Fimages%2FMcCrone%2FMcCrone%2520600%2520Series.xlsx&output=json&filter=statuscode%3A200&collapse=digest&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength",
+      "cdx_status": 200,
+      "returned_digest_groups": 1,
+      "earliest_returned_record": {
+        "timestamp": "20220713212918",
+        "original": "https://citizensleuths.com/images/McCrone/McCrone%20600%20Series.xlsx",
+        "statuscode": "200",
+        "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "digest": "ZZBFFCGVPZBP3HCIWYYI6YYA2T6PVGAC",
+        "length_field": "45787359"
+      },
+      "computed_mirror_sha1_base32": "ZZBFFCGVPZBP3HCIWYYI6YYA2T6PVGAC",
+      "matches_2022_index_digest": true,
+      "limit": "The 2022 replay payload was not separately downloaded. The length field is retained as index metadata, not treated as workbook byte length."
+    }
+  ],
+  "additional_archive_searches": [
+    {
+      "scope": "Published McCrone directory prefix",
+      "url": "https://web.archive.org/cdx/search/cdx?url=citizensleuths.com%2Fimages%2FMcCrone%2F&matchType=prefix&output=json&filter=statuscode%3A200&collapse=urlkey&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=100",
+      "checked_utc": "2026-12-03T01:57:15.907095+00:00",
+      "http_status": 200,
+      "returned_file_urls": [
+        "https://citizensleuths.com/images/McCrone/MA-16-550-Summary01.xlsx",
+        "https://citizensleuths.com/images/McCrone/MA-16-550-Summary02.xlsx",
+        "https://citizensleuths.com/images/McCrone/McCrone500%20Series.xlsx",
+        "https://citizensleuths.com/images/McCrone/McCrone%20600%20Series.xlsx"
+      ],
+      "result": "Exactly the four published workbook URLs; no additional raw-data URL returned.",
+      "request_limit": 100
+    },
+    {
+      "scope": "Citizen Sleuths domain, target names and raw-data extensions",
+      "url": "https://web.archive.org/cdx/search/cdx?url=citizensleuths.com&matchType=domain&output=json&filter=original%3A%28%3Fi%29.%2A%28675f%7C4160%7C%5B.%5D%28hdz%7Cpxz%7Cmsa%7Cspc%7Ctiff%3F%29%29.%2A&collapse=urlkey&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=100",
+      "checked_utc": "2026-12-03T01:59:07.417218+00:00",
+      "result": "read_timeout",
+      "timeout_seconds": 25,
+      "limit": "No result was obtained; this must not be treated as an empty index or absence of captures."
+    },
+    {
+      "scope": "Tom Kaye domain, target names and raw-data extensions",
+      "url": "https://web.archive.org/cdx/search/cdx?url=tomkaye.com&matchType=domain&output=json&filter=original%3A%28%3Fi%29.%2A%28675f%7C4160%7C%5B.%5D%28hdz%7Cpxz%7Cmsa%7Cspc%7Ctiff%3F%29%29.%2A&collapse=urlkey&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=100",
+      "checked_utc": "2026-12-03T01:59:07.417851+00:00",
+      "http_status": 200,
+      "result": [],
+      "request_limit": 100
+    }
+  ],
+  "exact_name_searches": [
+    {
+      "provider": "web search system2",
+      "queries": [
+        "\"675Fg.hdz\"",
+        "\"MA-16-550-675F\" \"4160\"",
+        "\"MA-16-550-Summary01.xlsx\"",
+        "\"McCrone 600 Series.xlsx\""
+      ],
+      "result": "The combined request returned empty search results."
+    },
+    {
+      "provider": "web search system1",
+      "queries": [
+        "\"675Fg\" OR \"MA-16-550-675F\"",
+        "\"MA-16-550-Summary01.xlsx\" OR \"MA-16-550-Summary02.xlsx\""
+      ],
+      "result": "No relevant file result. Returned 675FG medical-device name collisions and unrelated text were rejected."
+    },
+    {
+      "provider": "GitHub default-branch code search",
+      "queries": [
+        "\"675Fg.hdz\"",
+        "\"MA-16-550-675F\""
+      ],
+      "result_count_for_each_query": 0,
+      "limit": "Public indexed code search is not an exhaustive inventory of binary files, branches, or unindexed repositories."
+    }
+  ],
+  "retrieval_notes": [
+    "The availability API returned HTTP replay URLs; the same recorded paths were requested over HTTPS.",
+    "Replay pages were HTML viewers. Binary payload URLs were taken literally from iframe#playback src attributes; no private or guessed data paths were used.",
+    "An initial HTML viewer body was preserved separately and was not treated as a mismatching workbook.",
+    "All four payload responses were HTTP200 valid ZIP-based XLSX files.",
+    "Archived copies and intermediate viewer HTML remain under ignored runs/recovery-004/. Earlier sources, locks and results were preserved."
+  ],
+  "provenance_limits": [
+    "Matching hashes corroborate the mirror against an archived delivery from the investigator hostname. They do not authenticate laboratory collection, sample identity, calibration, or particle classification.",
+    "The 2022 evidence is an archive index digest comparison; directly downloaded replay payloads are dated 2026-01-27.",
+    "No new raw spectra, original HDZ/PXZ, or particle4160 image was recovered.",
+    "No 2016-to-2024 particle-ID or F-suffix specimen crosswalk is established.",
+    "Search non-results and one archive timeout do not prove that unretrieved files do not exist."
+  ]
+}

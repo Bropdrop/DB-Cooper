@@ -32,8 +32,22 @@ Completed both result directories and manifests; all 31 tests passed. Independen
 
 No raw channel spectra, paired HDZ/PXZ files, classification rules or five-particle crosswalk were located in the bounded additional recovery search. No external correspondence was sent.
 
+## 2026-12-02 — Audit 004
+
+Corroborated all four recovered legacy mirror workbooks against downloaded Internet Archive payloads of their original Citizen Sleuths URLs, captured January 27, 2026. All 102,093,747 bytes match the existing size/SHA-256 pins. Four July 13, 2022 index digests also match computed base32 SHA-1 values; the 2022 payloads were not separately downloaded. The historical lock retains its original assessment. No raw HDZ/PXZ, channel spectrum or target image was recovered in the bounded new search; one domain-wide archive query timed out and remains incomplete.
+
+Compared the legacy 675F and later S2 coordinate clouds without joining particle numbers. A model with fixed scale, fit without legacy 4160 or any of the 61 selected S2 IDs, has 217 unique training neighbors within 0.020 source units. In a legacy/source-side spatial holdout, 1,861 of 3,881 points have eligible reference neighbors within 0.020. Paired rates using common coverage are 47.47–48.47%, versus 12.09–14.83% under 64 local displacements. The 1,513 reciprocal holdout pairs have AREA rank correlation 0.633985, above all 199 permutations within spatial blocks. These are exploratory numerical checks, not identity probabilities.
+
+The frozen model projects legacy 675F / 4160 / row 3418 nearest to S2 ID 169932 / row 169935 at distance 0.001202302843 source units. The other three candidates within the fixed 0.040 radius are 169931, 169938 and 169939. A separate raw-workbook dossier retains all four and finds positive exported Ag and S only in 169932, whose S1 row 61 is labelled Hg–Ag. The runner-up is also close; no physical identity is authenticated. Positive S2 Sn/Cd/Ni values versus S1 zeros remain explicit.
+
+Reviewed seven official figures and six historical images; no visible target-ID crosswalk was found. Figure 2's plotted population counts require their original input/filter mapping. Bounded ECD checks did not reproduce either count. ASPECT also has different numeric conventions: legacy approximately DMAX/DPERP, S2 DMAX/DMIN where defined. Numerical thresholds and model selection were preserved.
+
+All 40 tests passed. A fresh extraction using the final code reproduced every numeric array and its hash; a full registration replay reproduced both analytical output files byte for byte. Raw-row extraction independently reproduced the complete target neighborhood. Added an SVG figure from the verified results and a validation record. Previous analytical code, source locks and completed results remain preserved; current navigation and provenance notes were updated. No external correspondence was sent.
+
+See `AUDIT-004.md`, `../results/audit-004/VALIDATION.md` and the geometry/candidate manifests.
+
 ## Next evidence milestone
 
-Authenticate the recovered mirrors and the apparent 675/675F correspondence; recover the measurement behind legacy 675F/4160/row 3418 and the later particle-to-acquisition crosswalk, original and relocated spectra, and paired HDZ/PXZ metadata. Then compare full-spectrum models that include and exclude sulfur/chlorine, using detector response, standards, backgrounds, fit uncertainty, and matched reference spectra. Report an inconclusive result if the measurements do not discriminate the models.
+Authenticate the candidate pair **legacy 675F / 4160 / row 3418 → S2 / 169932 / row 169935**, including S1 row 61 and nearby S2 record 169931, using original images, spectra, local landmarks and documented acquisition mapping. The archived original-host bytes are now corroborated; physical specimen/particle identity is a separate question. Obtain paired HDZ/PXZ metadata and the authors' five-particle crosswalk. Then compare full-spectrum models that include and exclude sulfur/chlorine, using detector response, standards, backgrounds, fit uncertainty, and matched reference spectra. Report an inconclusive result if the measurements do not discriminate the models.
 
 Source comparison, including dental amalgam, follows confirmed particle characterization. A chemical resemblance alone is not a calibrated inference about an occupation, location, or person.

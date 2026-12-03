@@ -2,21 +2,24 @@
 
 An independent investigation of the published particle data from D. B. Cooper's tie. The project preserves source evidence, reproduces table-level findings, and develops tests that can distinguish competing material explanations.
 
-**Current milestone: Audit 003 — recovered legacy records and an export-transformation test.**
+**Current milestone: Audit 004 — a supported candidate link between legacy 4160 and later 169932.**
 
 ## What we have established
 
-- Audited **179,977 full-export records** and **61 selected-particle records** from the official supplementary workbooks; traced the nine S1 rows labelled Hg–Ag to their S2 identifier matches.
-- Recovered four public mirror workbooks from the earlier release and counted **105,318 observed particle rows across 19 sheets** in the two summary workbooks. The two derivative workbooks were inventoried separately.
-- Located **four legacy records** with both Hg and Ag among their first four exported elements, including **675F / particle 4160 / worksheet row 3418**. These are table criteria, not independently confirmed detections or matches to the 2024 identifiers.
-- Tested whether the later S1/S2 differences can be explained by selecting columns and multiplying each row by one common factor. **All 50 testable pairs fail** under the specified allowances; 11 pairs are untestable.
-- Preserved Audit 001 and Audit 002 unchanged, added completed-run manifests and passed **31 focused tests**.
+- Audited **179,977 S2 records**, **61 selected S1 records**, and **105,318 legacy rows across 19 sheets** in the earlier two summary workbooks.
+- Corroborated all four legacy mirror files against archived original-host payloads: **102,093,747 bytes match their SHA-256 pins**.
+- Fitted a geometric model without legacy target 4160 or any of the 61 selected S2 identifiers. On 3,881 withheld legacy records, nearby-reference rates were about **48%**, versus **12–15%** after local displacement controls; particle-area agreement also exceeded shuffled comparisons.
+- Applied the frozen model to **675F / 4160 / worksheet row 3418**. The nearest later record is **S2 / 169932 / row 169935**, associated by ID with **S1 row 61, Hg–Ag**. All four nearby alternatives are retained.
+- Read the candidates' full raw rows. Within that fixed neighborhood, **only 169932 has positive exported Ag and S**. This supports the candidate conditionally; physical identity and spectral detections remain unverified.
+- Reproduced the geometry outputs byte for byte from a fresh raw extraction and passed **40 focused tests**. Earlier analytical code, locks and completed results remain preserved.
 
-The older files add concrete retrieval targets, but their provenance has a limit: **they are public mirror copies whose identity with original-host bytes has not been authenticated**. Element coverage also varies. Only three legacy sheets have an Hg column and only three have a Pd column; missing columns cannot support negative findings across the tie. The article calls the rescanned stub `675`, while the legacy sheet is `675F`; that apparent correspondence still needs a sample crosswalk.
+**The new result is a candidate measurement-to-measurement link.** Geometry predicted the neighborhood before composition was inspected. The nearby runner-up, uncalibrated coordinate uncertainty and missing original images prevent a unique physical identity assignment. The article's `675` versus the legacy `675F` now has empirical coordinate evidence, but a documented sample/acquisition crosswalk remains necessary.
 
-The export test excludes a specific simple numerical explanation. It does not establish a laboratory error or a change in the physical particles. Refitting, remeasurement, element-specific corrections and identifier mapping remain unresolved. Across all 61 S1 rows, Cu and Pb are numerically zero, so a mapping to the paper's final material descriptions is still needed.
+Earlier results still matter. The Audit 003 common-scalar test fails for all 50 testable S1/S2 pairs under its stated allowances. For the new candidate 169932, S2 reports positive Sn, Cd and Ni while S1 reports zero. The candidate does not establish that the tables used the same acquisition or analytical basis, and zeros do not provide detection limits.
 
-See [Audit 003](docs/AUDIT-003.md), the [exact transformation test](docs/export-normalization-test.md) and the [historical dental-material test](docs/dental-source-test.md). The [spectral protocol](docs/spectral-identifiability.md) remains the next measurement test: obtain full spectra, calibrated response, references and acquisition mappings. No new spectrum fit or laboratory measurement has been performed here. **Cooper's identity remains unresolved.**
+See [Audit 004](docs/AUDIT-004.md), the [complete candidate dossier](results/audit-004/candidate-dossier/README.md), [archive recovery](docs/recovery-004.md), and [validation](results/audit-004/VALIDATION.md). The [spectral protocol](docs/spectral-identifiability.md) and [historical dental-material test](docs/dental-source-test.md) remain prospective measurement work. No new spectrum fit or laboratory measurement has been performed here. **Cooper's identity remains unresolved.**
+
+![Audit 004 validation and target neighborhood](results/audit-004/figures/registration-and-target.svg)
 
 ## Repository map
 
@@ -30,9 +33,11 @@ See [Audit 003](docs/AUDIT-003.md), the [exact transformation test](docs/export-
 | [`results/audit-002/VALIDATION.md`](results/audit-002/VALIDATION.md) | Full-data replay, 14 passing tests and verification limits |
 | [`docs/AUDIT-002.md`](docs/AUDIT-002.md) | Findings and the reason for the next test |
 | [`data/legacy/`](data/legacy/) | Mirror provenance, source hashes and per-sheet schema lock |
-| [`research/`](research/) | Audit 003 legacy parser and exact arithmetic test |
+| [`research/`](research/) | Legacy parser, exact arithmetic test, geometry, candidate dossier and evidence inventories |
 | [`results/audit-003/`](results/audit-003/) | Completed legacy and normalization runs, plus validation record |
 | [`docs/AUDIT-003.md`](docs/AUDIT-003.md) | New records, findings, recovery scope and limitations |
+| [`results/audit-004/`](results/audit-004/) | Geometry, candidate source rows, figure and validation record |
+| [`docs/AUDIT-004.md`](docs/AUDIT-004.md) | Candidate correspondence, controls and remaining authentication questions |
 | [`docs/RESEARCH-LOG.md`](docs/RESEARCH-LOG.md) | Completed work and next evidence milestone |
 
 ## Reproduce the analysis
@@ -90,11 +95,43 @@ The four sensitivity policies, exact rational witnesses and per-record outcomes 
 
 ### Focused tests
 
+Audit 004 requires the additional pinned SciPy dependency:
+
+```bash
+python -m pip install -r research/requirements-audit004.txt
+```
+
 Run the tests without downloading the large source datasets:
 
 ```bash
 PYTHONPATH=src python -m unittest discover -s tests -v
 ```
+
+### Audit 004: geometry and candidate dossier
+
+Use the official inputs acquired into `data` and the four legacy inputs placed in `runs/legacy-sources` above. Regenerate the extraction into a fresh directory, then run the model and raw-row dossier:
+
+```bash
+PYTHONPATH=src python research/audit004_geometry.py extract \
+  --legacy-sources runs/legacy-sources --s2-sources data \
+  --output runs/geometry-inputs
+PYTHONPATH=src python research/audit004_geometry.py run \
+  --legacy-sources runs/legacy-sources --s2-sources data \
+  --cache runs/geometry-inputs --output runs/geometry-replay
+python research/audit004_candidate_dossier.py \
+  --sources data --legacy-sources runs/legacy-sources \
+  --geometry-run runs/geometry-replay --output runs/candidate-replay
+```
+
+The geometry code declares its filters and controls, excludes the target records, fixes the model on training anchors, and queries the target only afterward. The dossier derives its neighborhood from the completed geometry result and retains all radius candidates. The optional figure can be reproduced from that result:
+
+```bash
+python -m pip install -r research/requirements-audit004-figures.txt
+python research/plot_audit004.py \
+  --input-run runs/geometry-replay --output runs/figure-replay
+```
+
+All result destinations must be fresh. See the [validation record](results/audit-004/VALIDATION.md) for the completed raw extraction/replay and exact output hashes. Archive recovery and visual inspection have separate evidence logs; their bounded outcomes are not substituted for laboratory provenance.
 
 ## Interpretation rules
 

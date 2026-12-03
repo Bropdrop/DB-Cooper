@@ -1,0 +1,109 @@
+{
+  "audit": "004-candidate-dossier",
+  "cache_used_for_source_rows": false,
+  "chemistry_used_in_geometry_selection": false,
+  "code_sha256": {
+    "requirements.txt": "bb93703b496394f4a24ecc68bde1a472e8c5b770cfc8f07bc3847f8b1a26228a",
+    "research/audit003_legacy.py": "e86d012677e4786e280498a0b16a0700a8ffa9bb7441a4e00c2a340488921aa8",
+    "research/audit004_candidate_dossier.py": "b2b83418e67b72db49f491bcec78122aad0af35031e12467a0c4340eb0a1bf8a",
+    "src/cooper_tie/pipeline.py": "509ecfadb403abb0556477c51abc68677b942d308da05da444fac26457aff7c2",
+    "src/cooper_tie/sources.py": "6368263b399169e7435d55fc6b5b138048a63705b06bfecbec79cc7a563761df",
+    "src/cooper_tie/workbooks.py": "fd49abbe574f2dd48df51d594efbe4deb16881574376e16c8f40fb6d5f7e78b0"
+  },
+  "command": [
+    "research/audit004_candidate_dossier.py",
+    "--geometry-run",
+    "results/audit-004/geometry-run",
+    "--output",
+    "results/audit-004/candidate-dossier"
+  ],
+  "completed_utc": "2026-12-03T02:13:07.048380+00:00",
+  "formulas_executed": false,
+  "geometry_directory": "results/audit-004/geometry-run",
+  "manifest_note": "Written last before atomic no-replace publication; does not hash itself.",
+  "outputs": {
+    "README.md": {
+      "bytes": 3590,
+      "sha256": "0d0686bdb2ba78d5083350df89dd36c848cb72dd791ccd481dbf08b6a63f2004"
+    },
+    "dossier.json": {
+      "bytes": 34230,
+      "sha256": "f3e25ed2763e18a23d1d644972f92e22721728abccfab835105704abef7d660b"
+    }
+  },
+  "runtime": {
+    "lxml": "6.1.1",
+    "numpy": "2.3.5",
+    "openpyxl": "3.1.5",
+    "python": "3.12.16"
+  },
+  "sources": {
+    "legacy_source": {
+      "analyze": true,
+      "bytes": 42860164,
+      "name": "ma-16-550-summary02.xlsx",
+      "role": "summary_particle_data",
+      "sha256": "4b26fd9c839ddc567f11cc9bd6db7d39f39e8436740894b15a13e308fe7d97a0",
+      "url": "https://norjak.org/wp-content/uploads/2023/07/ma-16-550-summary02.xlsx"
+    },
+    "official_sources": [
+      {
+        "bytes": 1585,
+        "name": "PMC13534876.1.json",
+        "sha256": "d5f55703cea8b43e8f68536aa4c09d62caa27d475f9dc02ceb4958f36aaff3f4",
+        "table": null,
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13534876.1/PMC13534876.1.json"
+      },
+      {
+        "bytes": 120088676,
+        "name": "JFO-71-2439-s001.xlsx",
+        "sha256": "562da27eba2784a59bc69cb6205a82bf0c1592a1d07bc76280313f83794e15fa",
+        "table": "S2",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13534876.1/JFO-71-2439-s001.xlsx?md5=1b8fecbc846d4c228a444ae9ed625284"
+      },
+      {
+        "bytes": 20727,
+        "name": "JFO-71-2439-s002.xlsx",
+        "sha256": "12d36b49432833227de75c279d60efd3690fdf68db243510ffae9ce7fe37ac4c",
+        "table": "S1",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13534876.1/JFO-71-2439-s002.xlsx?md5=86ea4afb617f22301b90ce851f9f2336"
+      }
+    ],
+    "parent_files": {
+      "research/source-recovery-004.json": {
+        "bytes": 16419,
+        "sha256": "2f37864d0d5aaaa3f50391b2ed7219983bcd36ccc54cb03fc339bcc073925fe0"
+      },
+      "results/audit-002/run/manifest.json": {
+        "bytes": 3051,
+        "sha256": "b669e92a6633d9c5dfbdbb2d61026759cbf2ad2375086b59b2fd0c6dd9ad9bdf"
+      },
+      "results/audit-002/run/selected61.json": {
+        "bytes": 197554,
+        "sha256": "fa4dc9e912d612966a11db0f5e6d344bc4c0db0e70cec10f1c224274fd4744ff"
+      },
+      "results/audit-003/legacy-run/hg_ag_top4.json": {
+        "bytes": 10084,
+        "sha256": "0006fb75644d95c309687a8e966641a2fd91d41e76b52766ac13526d41933d51"
+      },
+      "results/audit-003/legacy-run/manifest.json": {
+        "bytes": 2571,
+        "sha256": "269d8811e9577d13d94b32e031b2dd09525125373fa11877e4be95afa90c7b91"
+      },
+      "results/audit-004/geometry-run/geometry.json": {
+        "bytes": 135022,
+        "sha256": "069c5b781a720244b7e99b664d626f5893c897a2289cd47e28bb2daff35f6ad1"
+      },
+      "results/audit-004/geometry-run/manifest.json": {
+        "bytes": 2571,
+        "sha256": "a22e498c6790b5a97a509e356ebf1830d7ad5b8fb16913124113e84c46ba1cdc"
+      }
+    },
+    "source_locks": {
+      "data/legacy/source_lock.json": "97406553ed9e1d6e67c8deabbf89cebfd2981fdfdf69c1c5f8e738eebb34e467",
+      "source_lock.json": "1a3a76245adc5ee706ffea2a96d15a354cae0b5a9d64e2abe3e3bc3f604a27b8"
+    }
+  },
+  "started_utc": "2026-12-03T02:11:50.807683+00:00",
+  "status": "complete"
+}

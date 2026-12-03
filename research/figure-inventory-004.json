@@ -1,0 +1,500 @@
+{
+  "audit": "004-figure-crosswalk",
+  "scope": "Seven official article figures and six selected historical images; four historical pages also checked as text.",
+  "article": {
+    "title": "Automated particle analysis of D.B. Cooper's tie",
+    "doi": "10.1111/1556-4029.70372",
+    "pmcid": "PMC13534876",
+    "package_version": 1,
+    "package_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13534876.1/PMC13534876.1.json",
+    "package_file": {
+      "bytes": 1585,
+      "sha256": "d5f55703cea8b43e8f68536aa4c09d62caa27d475f9dc02ceb4958f36aaff3f4",
+      "md5": "79a667f36881cd3310589cffe29a83bb"
+    },
+    "xml_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13534876.1/PMC13534876.1.xml?md5=d201b3297d59000ebc203e3ac7b1fcc2",
+    "xml_file": {
+      "bytes": 69624,
+      "sha256": "2a67c7e7cddf4982faaddfd34132f960cb24000fedde9c3b2995628c60816470",
+      "md5": "d201b3297d59000ebc203e3ac7b1fcc2"
+    },
+    "xml_package_md5_match": true,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "copyright": "© 2026 The Author(s).",
+    "journal_publisher": "Wiley Periodicals LLC on behalf of American Academy of Forensic Sciences"
+  },
+  "raw_download_directory": "runs/audit004-figures/",
+  "raw_directory_git_ignored_verified": true,
+  "targets": {
+    "legacy_record_source": "results/audit-003/legacy-run/hg_ag_top4.json",
+    "legacy_keys": [
+      {
+        "file": "ma-16-550-summary02.xlsx",
+        "worksheet": "MA-16-550-670F",
+        "particle_id": 1428,
+        "source_row": 967
+      },
+      {
+        "file": "ma-16-550-summary02.xlsx",
+        "worksheet": "MA-16-550-674F",
+        "particle_id": 5261,
+        "source_row": 4220
+      },
+      {
+        "file": "ma-16-550-summary02.xlsx",
+        "worksheet": "MA-16-550-674F",
+        "particle_id": 11052,
+        "source_row": 8825
+      },
+      {
+        "file": "ma-16-550-summary02.xlsx",
+        "worksheet": "MA-16-550-675F",
+        "particle_id": 4160,
+        "source_row": 3418
+      }
+    ],
+    "later_s1_ids": [
+      2112,
+      34085,
+      58516,
+      75324,
+      92109,
+      96761,
+      110457,
+      127600,
+      169932
+    ],
+    "same_integer_is_not_cross_year_identity": true
+  },
+  "figures": [
+    {
+      "published_figure": 1,
+      "xml_id": "jfo70372-fig-0001",
+      "filename": "JFO-71-2439-g006.webp",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13534876.1/JFO-71-2439-g006.webp?md5=1c12b9f7f88dde5211bc39296a4548fa",
+      "bytes": 124634,
+      "sha256": "6048f5a67ed28b25115b6eae3a258f2d902ba3b9a02b0bba9e76f1f689f18073",
+      "md5": "1c12b9f7f88dde5211bc39296a4548fa",
+      "dimensions_px": [
+        1064,
+        433
+      ],
+      "inspection": "Direct visual inspection of downloaded, unmodified image; XML mapping and captions inspected.",
+      "observations": {
+        "content": "Four panels: tie photographs, stub distribution map, sampling circles.",
+        "visible_panel_labels": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "visible_sample_circle_numbers": false,
+        "caption_stub_id": "675",
+        "visible_stub_suffix_675F": false,
+        "caption_scale_bars": {
+          "A": "10 mm",
+          "C": "2 mm",
+          "D": "15 mm"
+        },
+        "caption_inset_stub_diameter": "12 mm",
+        "visible_photographic_date": "08/18/2011",
+        "limitation": "Caption-level 675 does not authenticate a legacy 675F physical-stub crosswalk."
+      },
+      "target_ids_visibly_confirmed": [],
+      "caption_contains_target_id": false,
+      "caption_contains_675F": false,
+      "per_figure_attrib_or_permissions_elements": 0,
+      "package_md5_match": true
+    },
+    {
+      "published_figure": 2,
+      "xml_id": "jfo70372-fig-0002",
+      "filename": "JFO-71-2439-g005.webp",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13534876.1/JFO-71-2439-g005.webp?md5=71fa0386f3a651fda799ac06582bb836",
+      "bytes": 33780,
+      "sha256": "14bf9140e561ddcbfb943a8e5ca890c139b58677df0a7dd2c1888ad47c99b553",
+      "md5": "71fa0386f3a651fda799ac06582bb836",
+      "dimensions_px": [
+        1064,
+        637
+      ],
+      "inspection": "Direct visual inspection of downloaded, unmodified image; XML mapping and captions inspected.",
+      "observations": {
+        "content": "Two probability-density curves.",
+        "visible_plot_inputs": [
+          {
+            "year": 2016,
+            "beam_kv": 25,
+            "n": 36268,
+            "median_um": 2.24
+          },
+          {
+            "year": 2024,
+            "beam_kv": 15,
+            "n": 178791,
+            "median_um": 1.06
+          }
+        ],
+        "x_axis": "Equivalent Circular Diameter (µm)",
+        "y_axis": "Probability Density",
+        "limitation": "No listed records, source worksheets, filters, or diameter-calculation formula."
+      },
+      "target_ids_visibly_confirmed": [],
+      "caption_contains_target_id": false,
+      "caption_contains_675F": false,
+      "per_figure_attrib_or_permissions_elements": 0,
+      "package_md5_match": true
+    },
+    {
+      "published_figure": 3,
+      "xml_id": "jfo70372-fig-0003",
+      "filename": "JFO-71-2439-g007.webp",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13534876.1/JFO-71-2439-g007.webp?md5=80128717afb57bc127f5ec41081d9e49",
+      "bytes": 31874,
+      "sha256": "4114614529b80932f094b472dd929be0e69262c4da7c28a536ab7f347e9eb1d1",
+      "md5": "80128717afb57bc127f5ec41081d9e49",
+      "dimensions_px": [
+        1064,
+        573
+      ],
+      "inspection": "Direct visual inspection of downloaded, unmodified image; XML mapping and captions inspected.",
+      "observations": {
+        "content": "Red automated and blue confirmatory spectrum curves.",
+        "visible_collection_times_seconds": [
+          0.4,
+          120
+        ],
+        "x_axis_unit": "keV",
+        "y_axis_description": "Square-root-transformed counts normalized by total counts, displayed with a percent sign.",
+        "caption_material": "Ti–Sb",
+        "caption_diameter_um": 0.5,
+        "caption_correction_date": "2026-09-01",
+        "raw_channel_counts_available_in_image": false,
+        "limitation": "No particle ID, filename or acquisition key; illustration was not digitized."
+      },
+      "target_ids_visibly_confirmed": [],
+      "caption_contains_target_id": false,
+      "caption_contains_675F": false,
+      "per_figure_attrib_or_permissions_elements": 0,
+      "package_md5_match": true
+    },
+    {
+      "published_figure": 4,
+      "xml_id": "jfo70372-fig-0004",
+      "filename": "JFO-71-2439-g004.webp",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13534876.1/JFO-71-2439-g004.webp?md5=f03e7879e17365de7fa3b9ef97b5640b",
+      "bytes": 73448,
+      "sha256": "a9a553c6d33b1e9c8347ed4b125178766f986a7dba6eccb4e618a3334e713914",
+      "md5": "f03e7879e17365de7fa3b9ef97b5640b",
+      "dimensions_px": [
+        1064,
+        345
+      ],
+      "inspection": "Direct visual inspection of downloaded, unmodified image; XML mapping and captions inspected.",
+      "observations": {
+        "content": "Two microscopy panels: green flake/red attached area and grayscale shard.",
+        "visible_panel_labels": [
+          "A",
+          "B"
+        ],
+        "caption_material": "Titanium-associated particles",
+        "caption_campaign_year": 2008,
+        "caption_scale_bars": {
+          "A": "100 µm",
+          "B": "10 µm"
+        },
+        "limitation": "No particle identifiers; historical material context does not link to Hg–Ag target records."
+      },
+      "target_ids_visibly_confirmed": [],
+      "caption_contains_target_id": false,
+      "caption_contains_675F": false,
+      "per_figure_attrib_or_permissions_elements": 0,
+      "package_md5_match": true
+    },
+    {
+      "published_figure": 5,
+      "xml_id": "jfo70372-fig-0005",
+      "filename": "JFO-71-2439-g003.webp",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13534876.1/JFO-71-2439-g003.webp?md5=344bc3ba5e621996c5d6ab7ccb8b0658",
+      "bytes": 178596,
+      "sha256": "180e0e8a00cbab762248a158d05b1fb93e9739feb2970ecb8773cfda4c631ae7",
+      "md5": "344bc3ba5e621996c5d6ab7ccb8b0658",
+      "dimensions_px": [
+        1004,
+        568
+      ],
+      "inspection": "Direct visual inspection of downloaded, unmodified image; XML mapping and captions inspected.",
+      "observations": {
+        "content": "Elemental map with titanium and antimony arrow labels.",
+        "visible_element_labels": [
+          "Titanium",
+          "Antimony"
+        ],
+        "caption_scale_bar": "2 µm",
+        "limitation": "No particle, stub, acquisition or file key."
+      },
+      "target_ids_visibly_confirmed": [],
+      "caption_contains_target_id": false,
+      "caption_contains_675F": false,
+      "per_figure_attrib_or_permissions_elements": 0,
+      "package_md5_match": true
+    },
+    {
+      "published_figure": 6,
+      "xml_id": "jfo70372-fig-0006",
+      "filename": "JFO-71-2439-g001.webp",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13534876.1/JFO-71-2439-g001.webp?md5=374c201044ea9253e686d31373d5c2b9",
+      "bytes": 39046,
+      "sha256": "045d1e0fbc20dcce1ceecdd46f344a5705d5b018fdaa344a1893e5c701096c04",
+      "md5": "374c201044ea9253e686d31373d5c2b9",
+      "dimensions_px": [
+        1064,
+        654
+      ],
+      "inspection": "Direct visual inspection of downloaded, unmodified image; XML mapping and captions inspected.",
+      "observations": {
+        "content": "Gold versus palladium scatterplot with outlined band.",
+        "visible_axis_elements": [
+          "Gold",
+          "Palladium"
+        ],
+        "visible_axis_unit": "%",
+        "limitation": "No individual record identifiers; plotted percentages are not reinterpreted as mass or atomic fractions."
+      },
+      "target_ids_visibly_confirmed": [],
+      "caption_contains_target_id": false,
+      "caption_contains_675F": false,
+      "per_figure_attrib_or_permissions_elements": 0,
+      "package_md5_match": true
+    },
+    {
+      "published_figure": 7,
+      "xml_id": "jfo70372-fig-0007",
+      "filename": "JFO-71-2439-g002.webp",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13534876.1/JFO-71-2439-g002.webp?md5=523c519179259f1e4aa223b59c1e40bb",
+      "bytes": 32100,
+      "sha256": "b7693585b3b4e5e03aab296f930ea015395b7dd426562b90bee991f7cc11c32e",
+      "md5": "523c519179259f1e4aa223b59c1e40bb",
+      "dimensions_px": [
+        1064,
+        634
+      ],
+      "inspection": "Direct visual inspection of downloaded, unmodified image; XML mapping and captions inspected.",
+      "observations": {
+        "content": "Aluminum versus silicon heat map with mineral-group guide lines.",
+        "visible_axis_elements": [
+          "Aluminum",
+          "Silicon"
+        ],
+        "visible_axis_unit": "%",
+        "limitation": "No individual record identifiers."
+      },
+      "target_ids_visibly_confirmed": [],
+      "caption_contains_target_id": false,
+      "caption_contains_675F": false,
+      "per_figure_attrib_or_permissions_elements": 0,
+      "package_md5_match": true
+    }
+  ],
+  "historical_pages": [
+    {
+      "url": "https://www.citizensleuths.com/imaging-and-identification-of-tie-particles/",
+      "filename": "imaging-and-identification-of-tie-particles.html",
+      "bytes": 163128,
+      "sha256": "4a377e2bfda42825a5971ae7300f90357e9eafb9c36293d74402a967b042d86c",
+      "md5": "bb9207cd23f55035cf8ad43b83ff3d06",
+      "inspection": "Page text and image-link inventory; individual image inspection recorded separately.",
+      "rights_observed": "© 2025 Tom Kaye. All rights reserved."
+    },
+    {
+      "url": "https://www.citizensleuths.com/titanium-particles-from-coopers-tie/",
+      "filename": "titanium-particles-from-coopers-tie.html",
+      "bytes": 167322,
+      "sha256": "a08e04cb3db915bb2a0a974057a8d81ed593f7d41219b6cb65f9739a7c1824db",
+      "md5": "f78ed781eec7a23485f33ef1ef82eb22",
+      "inspection": "Page text and image-link inventory; individual image inspection recorded separately.",
+      "rights_observed": "© 2025 Tom Kaye. All rights reserved."
+    },
+    {
+      "url": "https://www.citizensleuths.com/miscellaneous-enigmatic-particles/",
+      "filename": "miscellaneous-enigmatic-particles.html",
+      "bytes": 160693,
+      "sha256": "1d1a5f119ba07cdd9a11dfe0cb2e4eaaddccf29c8ec674f943e9b5bd91d0ad2c",
+      "md5": "1d72b90f7d9d3f189277cdce119f94fb",
+      "inspection": "Page text and image-link inventory; individual image inspection recorded separately.",
+      "rights_observed": "© 2025 Tom Kaye. All rights reserved."
+    },
+    {
+      "url": "https://www.citizensleuths.com/mccrone-labs-analysis-2017/",
+      "filename": "mccrone-labs-analysis-2017.html",
+      "bytes": 150628,
+      "sha256": "9fdcbb8a592279411467a9bc7c745a700a015ba30fcf89a8db264697783bc603",
+      "md5": "585e0bfef7c547efbc3878789f2fb0ae",
+      "inspection": "Page text and image-link inventory; individual image inspection recorded separately.",
+      "rights_observed": "© 2025 Tom Kaye. All rights reserved."
+    }
+  ],
+  "historical_images": [
+    {
+      "filename": "Tie-Composite1-enhanced-scaled.jpg",
+      "url": "https://citizensleuths.com/wp-content/uploads/2026/02/Tie-Composite1-enhanced-scaled.jpg",
+      "source_page": "https://www.citizensleuths.com/imaging-and-identification-of-tie-particles/",
+      "source_href_scheme": "http",
+      "download_scheme": "https",
+      "bytes": 265203,
+      "sha256": "63f8018d0fc7f7c081074de872e8a08415976b6f704eeb0092b94ac2b4a8bf8c",
+      "md5": "2c7e3d6d6081195df88dddc24247d983",
+      "dimensions_px": [
+        2560,
+        431
+      ],
+      "inspection": "Direct visual inspection; original downloaded pixels, no crop or edit.",
+      "observation": "Full tie UV composite; ruler and photographic date stamps; no target key.",
+      "selected_visible_labels": [
+        "08/18/2011"
+      ],
+      "target_ids_visibly_confirmed": [],
+      "limitation": "Absence is bounded by available resolution; no exhaustive OCR claim."
+    },
+    {
+      "filename": "TieKnot_lrg.jpg",
+      "url": "https://citizensleuths.com/wp-content/uploads/2026/02/TieKnot_lrg.jpg",
+      "source_page": "https://www.citizensleuths.com/imaging-and-identification-of-tie-particles/",
+      "source_href_scheme": "http",
+      "download_scheme": "https",
+      "bytes": 72615,
+      "sha256": "60a0377b6afc7eb0f1f111f1386ad9794aacc4d72afb8007408354b7a8e48b37",
+      "md5": "db11233fec9578dbdeb0b21c1471181e",
+      "dimensions_px": [
+        425,
+        610
+      ],
+      "inspection": "Direct visual inspection; original downloaded pixels, no crop or edit.",
+      "observation": "UV knot photograph with ruler; no stub or particle label.",
+      "selected_visible_labels": [],
+      "target_ids_visibly_confirmed": [],
+      "limitation": "Absence is bounded by available resolution; no exhaustive OCR claim."
+    },
+    {
+      "filename": "SampleSites_lrg.jpg",
+      "url": "https://citizensleuths.com/wp-content/uploads/2026/02/SampleSites_lrg.jpg",
+      "source_page": "https://www.citizensleuths.com/titanium-particles-from-coopers-tie/",
+      "source_href_scheme": "http",
+      "download_scheme": "https",
+      "bytes": 62668,
+      "sha256": "3aa6a0386f7a1cda452797238235c1ebf15df7ecb987d10676465fcd9ed83540",
+      "md5": "1ed5e1461d6e01965a78ff64dc712abb",
+      "dimensions_px": [
+        1000,
+        168
+      ],
+      "inspection": "Direct visual inspection; original downloaded pixels, no crop or edit.",
+      "observation": "Full tie photograph with unnumbered sampling circles; no 675F or target key.",
+      "selected_visible_labels": [],
+      "target_ids_visibly_confirmed": [],
+      "limitation": "Absence is bounded by available resolution; no exhaustive OCR claim."
+    },
+    {
+      "filename": "450-B-W1_lrg.jpg",
+      "url": "https://citizensleuths.com/wp-content/uploads/2026/02/450-B-W1_lrg.jpg",
+      "source_page": "https://www.citizensleuths.com/titanium-particles-from-coopers-tie/",
+      "source_href_scheme": "http",
+      "download_scheme": "https",
+      "bytes": 465573,
+      "sha256": "a10f463355ecab31d1481f1b17bfcfa7a9aa5635106f7d8f7ca2c9f163df8ddf",
+      "md5": "6fb91113af4b6136d5fe44da8bd5ba1e",
+      "dimensions_px": [
+        1500,
+        1492
+      ],
+      "inspection": "Direct visual inspection; original downloaded pixels, no crop or edit.",
+      "observation": "Manual-spectrum clustering tree, including reference materials and stub-labelled spectra; no documented mapping to target APA records.",
+      "selected_visible_labels": [],
+      "target_ids_visibly_confirmed": [],
+      "limitation": "Absence is bounded by available resolution; no exhaustive OCR claim."
+    },
+    {
+      "filename": "tipart01_lrg.jpg",
+      "url": "https://citizensleuths.com/wp-content/uploads/2026/02/tipart01_lrg.jpg",
+      "source_page": "https://www.citizensleuths.com/titanium-particles-from-coopers-tie/",
+      "source_href_scheme": "http",
+      "download_scheme": "https",
+      "bytes": 159871,
+      "sha256": "4d183c38d5244e13156c87170390f5a4302d0858d75253b45688a5450e6c8680",
+      "md5": "29aec24ef2cd32bb6e7a763af6bebbb5",
+      "dimensions_px": [
+        869,
+        616
+      ],
+      "inspection": "Direct visual inspection; original downloaded pixels, no crop or edit.",
+      "observation": "Green flake and red attached area; visible 100 µm bar and 15 kV label; no target particle key.",
+      "selected_visible_labels": [
+        "100 µm",
+        "15 kV"
+      ],
+      "target_ids_visibly_confirmed": [],
+      "limitation": "Absence is bounded by available resolution; no exhaustive OCR claim."
+    },
+    {
+      "filename": "TIBar_lrg.jpg",
+      "url": "https://citizensleuths.com/wp-content/uploads/2026/02/TIBar_lrg.jpg",
+      "source_page": "https://www.citizensleuths.com/titanium-particles-from-coopers-tie/",
+      "source_href_scheme": "http",
+      "download_scheme": "https",
+      "bytes": 268331,
+      "sha256": "9a45162ba98f6d961f7e06476c4af113c2be276b5f0fcd4167f894fc47733137",
+      "md5": "d7f8a927715e8f13b52885717da05fee",
+      "dimensions_px": [
+        1000,
+        750
+      ],
+      "inspection": "Direct visual inspection; original downloaded pixels, no crop or edit.",
+      "observation": "Needle-like grayscale particle with inset illustrated spectrum; visible 10 microns bar and 3500x label; no target particle key.",
+      "selected_visible_labels": [
+        "10 microns",
+        "3500x"
+      ],
+      "target_ids_visibly_confirmed": [],
+      "limitation": "Absence is bounded by available resolution; no exhaustive OCR claim."
+    }
+  ],
+  "figure_2_population_question": {
+    "legacy_summary_source": "results/audit-003/legacy-run/summary.json",
+    "legacy_675F": {
+      "rows": 24581,
+      "ids": {
+        "all_unique": true,
+        "duplicates": [],
+        "max": 29997,
+        "min": 1,
+        "missing_within_min_max": 5416,
+        "unique_count": 24581
+      }
+    },
+    "complete_legacy_summary_rows": 105318,
+    "later_s2_rows": 179977,
+    "status": "Exact figure input and filtering rule unresolved by this visual inspection. Root audit may separately test candidate rules.",
+    "limited_deduction": "Neither the legacy 675F row count nor its maximum PART# equals the plotted 2016 n=36,268. This does not determine which source population was plotted.",
+    "diameter_warning": "Figure axis is equivalent circular diameter. Do not substitute legacy DAVE without checking its definition."
+  },
+  "conclusion": {
+    "authenticated_target_crosswalk_recovered": false,
+    "chemical_contradiction_established": false,
+    "classification": "Missing identifier/provenance link, not a disproved particle claim.",
+    "necessary_next_evidence": [
+      "Physical stub and run manifest",
+      "Full record key to original image/spectrum filename",
+      "Stage-coordinate and orientation registration with independent field landmarks",
+      "Exact Figure 2 source population, selection rule and diameter calculation"
+    ]
+  },
+  "limitations": [
+    "No raw spectra recovered or fitted by this task.",
+    "No illustrated spectrum digitized as channel counts.",
+    "No cross-year identity inferred from chemical resemblance, dimensions or numeric IDs.",
+    "No image crop, derivative or republication created.",
+    "Historical image hosting paths do not establish acquisition dates.",
+    "Historical miscellaneous-particles page checked as text only; its individual microscopy images were not visually inspected."
+  ]
+}

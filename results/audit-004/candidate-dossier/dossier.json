@@ -1,0 +1,1329 @@
+{
+  "audit": "004-candidate-dossier",
+  "candidates": [
+    {
+      "S1_by_within_release_id": {
+        "source_row": 61,
+        "values": {
+          "Ag": 70.052236332819,
+          "Al": 0,
+          "Au": 0,
+          "Ba": 0,
+          "Bi": 0,
+          "Br": 0,
+          "Ca": 0,
+          "Cd": 0,
+          "Ce": 0,
+          "Cl": 1.20193539506199,
+          "Co": 0,
+          "Cr": 0,
+          "Cu": 0,
+          "F": 0,
+          "Fe": 0,
+          "Hg": 16.8217605248079,
+          "K": 0,
+          "La": 0,
+          "Mg": 0,
+          "Mn": 0,
+          "Na": 0,
+          "Nd": 0,
+          "Ni": 0,
+          "O": 7.19282701992645,
+          "P": 0,
+          "PART#": 169932,
+          "PSEM_CLASS": "Hg-Ag",
+          "Pb": 0,
+          "Pd": 0,
+          "S": 10.3998746198475,
+          "Sb": 0,
+          "Si": 1.52419312746337,
+          "Sn": 0,
+          "Sr": 0,
+          "Th": 0,
+          "Ti": 0,
+          "U": 0,
+          "V": 0,
+          "VERIFIED_CLASS": "Hg-Ag",
+          "W": 0,
+          "Y": 0,
+          "Zn": 0,
+          "Zr": 0
+        }
+      },
+      "S1_comparison_elements": {
+        "Ag": {
+          "state": "reported_positive",
+          "value": 70.052236332819
+        },
+        "Cd": {
+          "state": "reported_zero",
+          "value": 0
+        },
+        "Cl": {
+          "state": "reported_positive",
+          "value": 1.20193539506199
+        },
+        "Cu": {
+          "state": "reported_zero",
+          "value": 0
+        },
+        "Hg": {
+          "state": "reported_positive",
+          "value": 16.8217605248079
+        },
+        "Ni": {
+          "state": "reported_zero",
+          "value": 0
+        },
+        "O": {
+          "state": "reported_positive",
+          "value": 7.19282701992645
+        },
+        "Pd": {
+          "state": "reported_zero",
+          "value": 0
+        },
+        "S": {
+          "state": "reported_positive",
+          "value": 10.3998746198475
+        },
+        "Sn": {
+          "state": "reported_zero",
+          "value": 0
+        }
+      },
+      "S2": {
+        "comparison_elements": {
+          "Ag": {
+            "state": "reported_positive",
+            "value": 75.9469837527105
+          },
+          "Cd": {
+            "state": "reported_positive",
+            "value": 7.24936878526281
+          },
+          "Cl": {
+            "state": "reported_positive",
+            "value": 0.185403978865785
+          },
+          "Cu": {
+            "state": "reported_zero",
+            "value": 0.0
+          },
+          "Hg": {
+            "state": "unavailable_column",
+            "value": null
+          },
+          "Ni": {
+            "state": "reported_positive",
+            "value": 2.68069946346559
+          },
+          "O": {
+            "state": "unavailable_column",
+            "value": null
+          },
+          "Pd": {
+            "state": "unavailable_column",
+            "value": null
+          },
+          "S": {
+            "state": "reported_positive",
+            "value": 9.89148190941488
+          },
+          "Sn": {
+            "state": "reported_positive",
+            "value": 0.455830537517752
+          }
+        },
+        "positive_exported_elements": [
+          "Mg",
+          "Al",
+          "P",
+          "S",
+          "Cl",
+          "Ca",
+          "V",
+          "Cr",
+          "Fe",
+          "Ni",
+          "Sr",
+          "Ag",
+          "Cd",
+          "Sn",
+          "Ba"
+        ],
+        "source_row": 169935,
+        "source_value_encoding": "Numeric values from the preserved locked-schema raw reader.",
+        "source_values": {
+          "AREA": 0.772602563507701,
+          "ASPECT": 1.51778720060804,
+          "Ag": 75.9469837527105,
+          "Al": 0.127190297362755,
+          "Au": 0.0,
+          "Ba": 0.832014173986656,
+          "Bi": 0.0,
+          "COUNTS": 23906.0,
+          "Ca": 0.711269550912472,
+          "Cd": 7.24936878526281,
+          "Ce": 0.0,
+          "Cl": 0.185403978865785,
+          "Co": 0.0,
+          "Cr": 0.0981752301625142,
+          "Cu": 0.0,
+          "DAVE": 0.987693689113779,
+          "DMAX": 1.26983869688688,
+          "DMIN": 0.836638164018095,
+          "DPERP": 0.906308841951781,
+          "F": 0.0,
+          "FIELD#": 1494.0,
+          "FIRST_ELEM": 47.0,
+          "FIRST_PCT": 75.9469837527105,
+          "FOURTH_ELEM": 28.0,
+          "FOURTH_PCT": 2.68069946346559,
+          "Fe": 0.0279407013820886,
+          "K": 0.0,
+          "LIVE_TIME": 0.4,
+          "MAG": 0.00642422950010296,
+          "MAGFIELD#": 1.0,
+          "Mg": 0.229850971918428,
+          "Mn": 0.0,
+          "Na": 0.0,
+          "Ni": 2.68069946346559,
+          "ORIENTATION": 78.75,
+          "P": 0.137214299545612,
+          "PART#": 169932.0,
+          "PERIMETER": 3.60693491998785,
+          "PSEM_CLASS": 31.0,
+          "Pb": 0.0,
+          "S": 9.89148190941488,
+          "SECOND_ELEM": 16.0,
+          "SECOND_PCT": 9.89148190941488,
+          "Sb": 0.0,
+          "Si": 0.0,
+          "Sn": 0.455830537517752,
+          "Sr": 1.18645731585037,
+          "THIRD_ELEM": 48.0,
+          "THIRD_PCT": 7.24936878526281,
+          "TYPE(4ET)#": 0.0,
+          "Th": 0.0,
+          "Ti": 0.0,
+          "U": 0.0,
+          "V": 0.24011903164172,
+          "VIDEO": 202.0,
+          "W": 0.0,
+          "X_ABS": 0.517982556978815,
+          "X_DAC": 28015.0,
+          "X_FERET": 0.932452366238852,
+          "Y_ABS": -10.038277401316,
+          "Y_DAC": 24700.0,
+          "Y_FERET": 1.30717621435353,
+          "Zn": 0.0,
+          "Zr": 0.0
+        },
+        "top_four": [
+          {
+            "element": "Ag",
+            "independently_confirmed_detection": false,
+            "positive_export_value": true,
+            "source_value": 75.9469837527105
+          },
+          {
+            "element": "S",
+            "independently_confirmed_detection": false,
+            "positive_export_value": true,
+            "source_value": 9.89148190941488
+          },
+          {
+            "element": "Cd",
+            "independently_confirmed_detection": false,
+            "positive_export_value": true,
+            "source_value": 7.24936878526281
+          },
+          {
+            "element": "Ni",
+            "independently_confirmed_detection": false,
+            "positive_export_value": true,
+            "source_value": 2.68069946346559
+          }
+        ]
+      },
+      "geometry": {
+        "distance_source_units": 0.0012023028425364648,
+        "inside_fixed_0.040_radius": true,
+        "is_in_excluded_S1_selected61": true,
+        "nearest_rank": 1,
+        "s2_source_row": 169935,
+        "s2_values": {
+          "AREA": 0.772602563507701,
+          "ASPECT": 1.51778720060804,
+          "DAVE": 0.987693689113779,
+          "DMAX": 1.26983869688688,
+          "FIELD#": 1494.0,
+          "X_ABS": 0.517982556978815,
+          "Y_ABS": -10.038277401316
+        },
+        "s2_within_file_id": 169932
+      },
+      "legacy_positive_elements_unavailable_in_S2": [
+        "Hg",
+        "O"
+      ],
+      "shared_positive_exported_elements_with_legacy_S2": [
+        "Ag",
+        "Cl",
+        "S"
+      ]
+    },
+    {
+      "S1_by_within_release_id": null,
+      "S1_comparison_elements": null,
+      "S2": {
+        "comparison_elements": {
+          "Ag": {
+            "state": "reported_zero",
+            "value": 0.0
+          },
+          "Cd": {
+            "state": "reported_zero",
+            "value": 0.0
+          },
+          "Cl": {
+            "state": "reported_positive",
+            "value": 0.509671915807307
+          },
+          "Cu": {
+            "state": "reported_positive",
+            "value": 0.348042974803885
+          },
+          "Hg": {
+            "state": "unavailable_column",
+            "value": null
+          },
+          "Ni": {
+            "state": "reported_positive",
+            "value": 1.13023722692166
+          },
+          "O": {
+            "state": "unavailable_column",
+            "value": null
+          },
+          "Pd": {
+            "state": "unavailable_column",
+            "value": null
+          },
+          "S": {
+            "state": "reported_zero",
+            "value": 0.0
+          },
+          "Sn": {
+            "state": "reported_zero",
+            "value": 0.0
+          }
+        },
+        "positive_exported_elements": [
+          "F",
+          "Na",
+          "Al",
+          "Si",
+          "P",
+          "Cl",
+          "Ca",
+          "V",
+          "Mn",
+          "Co",
+          "Ni",
+          "Cu",
+          "Zn",
+          "Sb",
+          "Ba",
+          "Ce",
+          "W",
+          "Pb",
+          "Bi",
+          "Th"
+        ],
+        "source_row": 169934,
+        "source_value_encoding": "Numeric values from the preserved locked-schema raw reader.",
+        "source_values": {
+          "AREA": 1.01197380056242,
+          "ASPECT": 1.98773011282052,
+          "Ag": 0.0,
+          "Al": 0.11282219948121,
+          "Au": 0.0,
+          "Ba": 0.668494576360636,
+          "Bi": 0.0228152950287338,
+          "COUNTS": 12712.0,
+          "Ca": 0.41870687781997,
+          "Cd": 0.0,
+          "Ce": 0.720075132337079,
+          "Cl": 0.509671915807307,
+          "Co": 0.48539041779437,
+          "Cr": 0.0,
+          "Cu": 0.348042974803885,
+          "DAVE": 1.10827948858134,
+          "DMAX": 1.66120560580286,
+          "DMIN": 0.835729959056495,
+          "DPERP": 0.93537975507364,
+          "F": 3.23000763930611,
+          "FIELD#": 1494.0,
+          "FIRST_ELEM": 30.0,
+          "FIRST_PCT": 65.5973359827973,
+          "FOURTH_ELEM": 11.0,
+          "FOURTH_PCT": 2.03061857738853,
+          "Fe": 0.0,
+          "K": 0.0,
+          "LIVE_TIME": 0.4,
+          "MAG": 0.00642422950010296,
+          "MAGFIELD#": 1.0,
+          "Mg": 0.0,
+          "Mn": 0.250417477923776,
+          "Na": 2.03061857738853,
+          "Ni": 1.13023722692166,
+          "ORIENTATION": 168.75,
+          "P": 0.12582285615712,
+          "PART#": 169931.0,
+          "PERIMETER": 4.1587626725385,
+          "PSEM_CLASS": 23.0,
+          "Pb": 0.362403181285321,
+          "S": 0.0,
+          "SECOND_ELEM": 74.0,
+          "SECOND_PCT": 22.2542691452379,
+          "Sb": 0.217462947257306,
+          "Si": 0.764651450491501,
+          "Sn": 0.0,
+          "Sr": 0.0,
+          "THIRD_ELEM": 9.0,
+          "THIRD_PCT": 3.23000763930611,
+          "TYPE(4ET)#": 0.0,
+          "Th": 0.306708589432302,
+          "Ti": 0.0,
+          "U": 0.0,
+          "V": 0.444045536367867,
+          "VIDEO": 70.0,
+          "W": 22.2542691452379,
+          "X_ABS": 0.518304993778356,
+          "X_DAC": 27978.0,
+          "X_FERET": 1.66447104627683,
+          "Y_ABS": -10.04228607504,
+          "Y_DAC": 24240.0,
+          "Y_FERET": 0.897594333856091,
+          "Zn": 65.5973359827973,
+          "Zr": 0.0
+        },
+        "top_four": [
+          {
+            "element": "Zn",
+            "independently_confirmed_detection": false,
+            "positive_export_value": true,
+            "source_value": 65.5973359827973
+          },
+          {
+            "element": "W",
+            "independently_confirmed_detection": false,
+            "positive_export_value": true,
+            "source_value": 22.2542691452379
+          },
+          {
+            "element": "F",
+            "independently_confirmed_detection": false,
+            "positive_export_value": true,
+            "source_value": 3.23000763930611
+          },
+          {
+            "element": "Na",
+            "independently_confirmed_detection": false,
+            "positive_export_value": true,
+            "source_value": 2.03061857738853
+          }
+        ]
+      },
+      "geometry": {
+        "distance_source_units": 0.0028463865572331505,
+        "inside_fixed_0.040_radius": true,
+        "is_in_excluded_S1_selected61": false,
+        "nearest_rank": 2,
+        "s2_source_row": 169934,
+        "s2_values": {
+          "AREA": 1.01197380056242,
+          "ASPECT": 1.98773011282052,
+          "DAVE": 1.10827948858134,
+          "DMAX": 1.66120560580286,
+          "FIELD#": 1494.0,
+          "X_ABS": 0.518304993778356,
+          "Y_ABS": -10.04228607504
+        },
+        "s2_within_file_id": 169931
+      },
+      "legacy_positive_elements_unavailable_in_S2": [
+        "Hg",
+        "O"
+      ],
+      "shared_positive_exported_elements_with_legacy_S2": [
+        "Cl"
+      ]
+    },
+    {
+      "S1_by_within_release_id": null,
+      "S1_comparison_elements": null,
+      "S2": {
+        "comparison_elements": {
+          "Ag": {
+            "state": "reported_zero",
+            "value": 0.0
+          },
+          "Cd": {
+            "state": "reported_zero",
+            "value": 0.0
+          },
+          "Cl": {
+            "state": "reported_zero",
+            "value": 0.0
+          },
+          "Cu": {
+            "state": "reported_positive",
+            "value": 2.78574137141057
+          },
+          "Hg": {
+            "state": "unavailable_column",
+            "value": null
+          },
+          "Ni": {
+            "state": "reported_zero",
+            "value": 0.0
+          },
+          "O": {
+            "state": "unavailable_column",
+            "value": null
+          },
+          "Pd": {
+            "state": "unavailable_column",
+            "value": null
+          },
+          "S": {
+            "state": "reported_zero",
+            "value": 0.0
+          },
+          "Sn": {
+            "state": "reported_positive",
+            "value": 1.14284878208265
+          }
+        },
+        "positive_exported_elements": [
+          "F",
+          "Na",
+          "Mg",
+          "Al",
+          "Si",
+          "P",
+          "Ca",
+          "Ti",
+          "V",
+          "Mn",
+          "Fe",
+          "Cu",
+          "Zn",
+          "Sn",
+          "Sb",
+          "Ba",
+          "W",
+          "Pb",
+          "Th",
+          "U"
+        ],
+        "source_row": 169941,
+        "source_value_encoding": "Numeric values from the preserved locked-schema raw reader.",
+        "source_values": {
+          "AREA": 0.37215696293994,
+          "ASPECT": 2.41947421361067,
+          "Ag": 0.0,
+          "Al": 0.290289316871315,
+          "Au": 0.0,
+          "Ba": 10.1232790177086,
+          "Bi": 0.0,
+          "COUNTS": 16531.0,
+          "Ca": 0.193729925495454,
+          "Cd": 0.0,
+          "Ce": 0.0,
+          "Cl": 0.0,
+          "Co": 0.0,
+          "Cr": 0.0,
+          "Cu": 2.78574137141057,
+          "DAVE": 0.656567796906691,
+          "DMAX": 1.04936573441904,
+          "DMIN": 0.43371643661911,
+          "DPERP": 0.522870485741412,
+          "F": 0.932650571170052,
+          "FIELD#": 1494.0,
+          "FIRST_ELEM": 22.0,
+          "FIRST_PCT": 62.2184615546771,
+          "FOURTH_ELEM": 90.0,
+          "FOURTH_PCT": 4.7490956812308,
+          "Fe": 1.20362387218567,
+          "K": 0.0,
+          "LIVE_TIME": 0.4,
+          "MAG": 0.00642422950010296,
+          "MAGFIELD#": 1.0,
+          "Mg": 0.0700100054216461,
+          "Mn": 0.207260005786664,
+          "Na": 1.58816419757709,
+          "Ni": 0.0,
+          "ORIENTATION": 168.75,
+          "P": 0.316297563264001,
+          "PART#": 169938.0,
+          "PERIMETER": 2.71265734939211,
+          "PSEM_CLASS": 17.0,
+          "Pb": 0.783291529567158,
+          "S": 0.0,
+          "SECOND_ELEM": 56.0,
+          "SECOND_PCT": 10.1232790177086,
+          "Sb": 1.5722972945253,
+          "Si": 0.882403757852626,
+          "Sn": 1.14284878208265,
+          "Sr": 0.0,
+          "THIRD_ELEM": 74.0,
+          "THIRD_PCT": 7.03800337968579,
+          "TYPE(4ET)#": 0.0,
+          "Th": 4.7490956812308,
+          "Ti": 62.2184615546771,
+          "U": 0.829332127046213,
+          "V": 2.37490744506076,
+          "VIDEO": 86.0,
+          "W": 7.03800337968579,
+          "X_ABS": 0.524283146331999,
+          "X_DAC": 27292.0,
+          "X_FERET": 1.02831195529144,
+          "Y_ABS": -10.0174410124592,
+          "Y_DAC": 27091.0,
+          "Y_FERET": 0.610015566698314,
+          "Zn": 0.698312601380426,
+          "Zr": 0.0
+        },
+        "top_four": [
+          {
+            "element": "Ti",
+            "independently_confirmed_detection": false,
+            "positive_export_value": true,
+            "source_value": 62.2184615546771
+          },
+          {
+            "element": "Ba",
+            "independently_confirmed_detection": false,
+            "positive_export_value": true,
+            "source_value": 10.1232790177086
+          },
+          {
+            "element": "W",
+            "independently_confirmed_detection": false,
+            "positive_export_value": true,
+            "source_value": 7.03800337968579
+          },
+          {
+            "element": "Th",
+            "independently_confirmed_detection": false,
+            "positive_export_value": true,
+            "source_value": 4.7490956812308
+          }
+        ]
+      },
+      "geometry": {
+        "distance_source_units": 0.022948726377438403,
+        "inside_fixed_0.040_radius": true,
+        "is_in_excluded_S1_selected61": false,
+        "nearest_rank": 3,
+        "s2_source_row": 169941,
+        "s2_values": {
+          "AREA": 0.37215696293994,
+          "ASPECT": 2.41947421361067,
+          "DAVE": 0.656567796906691,
+          "DMAX": 1.04936573441904,
+          "FIELD#": 1494.0,
+          "X_ABS": 0.524283146331999,
+          "Y_ABS": -10.0174410124592
+        },
+        "s2_within_file_id": 169938
+      },
+      "legacy_positive_elements_unavailable_in_S2": [
+        "Hg",
+        "O"
+      ],
+      "shared_positive_exported_elements_with_legacy_S2": []
+    },
+    {
+      "S1_by_within_release_id": null,
+      "S1_comparison_elements": null,
+      "S2": {
+        "comparison_elements": {
+          "Ag": {
+            "state": "reported_zero",
+            "value": 0.0
+          },
+          "Cd": {
+            "state": "reported_positive",
+            "value": 0.878686894661211
+          },
+          "Cl": {
+            "state": "reported_zero",
+            "value": 0.0
+          },
+          "Cu": {
+            "state": "reported_positive",
+            "value": 0.5586738431907
+          },
+          "Hg": {
+            "state": "unavailable_column",
+            "value": null
+          },
+          "Ni": {
+            "state": "reported_positive",
+            "value": 0.244447782165678
+          },
+          "O": {
+            "state": "unavailable_column",
+            "value": null
+          },
+          "Pd": {
+            "state": "unavailable_column",
+            "value": null
+          },
+          "S": {
+            "state": "reported_zero",
+            "value": 0.0
+          },
+          "Sn": {
+            "state": "reported_positive",
+            "value": 6.02289833157725
+          }
+        },
+        "positive_exported_elements": [
+          "F",
+          "Na",
+          "Mg",
+          "K",
+          "Ca",
+          "V",
+          "Mn",
+          "Fe",
+          "Co",
+          "Ni",
+          "Cu",
+          "Zn",
+          "Cd",
+          "Sn",
+          "Sb",
+          "Ba",
+          "Bi",
+          "Th",
+          "U"
+        ],
+        "source_row": 169942,
+        "source_value_encoding": "Numeric values from the preserved locked-schema raw reader.",
+        "source_values": {
+          "AREA": 0.334983035104189,
+          "ASPECT": 2.86964070916864,
+          "Ag": 0.0,
+          "Al": 0.0,
+          "Au": 0.0,
+          "Ba": 2.11965000067372,
+          "Bi": 1.04863138818058,
+          "COUNTS": 14397.0,
+          "Ca": 65.5908088684932,
+          "Cd": 0.878686894661211,
+          "Ce": 0.0,
+          "Cl": 0.0,
+          "Co": 1.05417778551099,
+          "Cr": 0.0,
+          "Cu": 0.5586738431907,
+          "DAVE": 0.60625427446107,
+          "DMAX": 0.941691212559722,
+          "DMIN": 0.32815648647267,
+          "DPERP": 0.408467875132942,
+          "F": 1.90887858337771,
+          "FIELD#": 1494.0,
+          "FIRST_ELEM": 20.0,
+          "FIRST_PCT": 65.5908088684932,
+          "FOURTH_ELEM": 11.0,
+          "FOURTH_PCT": 3.38394350930266,
+          "Fe": 0.468182101149048,
+          "K": 1.2487881886613,
+          "LIVE_TIME": 0.4,
+          "MAG": 0.00642422950010296,
+          "MAGFIELD#": 1.0,
+          "Mg": 0.024516434130675,
+          "Mn": 0.134000940490521,
+          "Na": 3.38394350930266,
+          "Ni": 0.244447782165678,
+          "ORIENTATION": 168.75,
+          "P": 0.0,
+          "PART#": 169939.0,
+          "PERIMETER": 2.91819015536691,
+          "PSEM_CLASS": 63.0,
+          "Pb": 0.0,
+          "S": 0.0,
+          "SECOND_ELEM": 51.0,
+          "SECOND_PCT": 11.5751631391019,
+          "Sb": 11.5751631391019,
+          "Si": 0.0,
+          "Sn": 6.02289833157725,
+          "Sr": 0.0,
+          "THIRD_ELEM": 50.0,
+          "THIRD_PCT": 6.02289833157725,
+          "TYPE(4ET)#": 0.0,
+          "Th": 2.04445864241116,
+          "Ti": 0.0,
+          "U": 0.712400274184362,
+          "V": 0.105010023086704,
+          "VIDEO": 57.0,
+          "W": 0.0,
+          "X_ABS": 0.514183031449094,
+          "X_DAC": 28451.0,
+          "X_FERET": 0.967310398621613,
+          "Y_ABS": -10.0146785133929,
+          "Y_DAC": 27408.0,
+          "Y_FERET": 0.618730074794004,
+          "Zn": 0.876683269650562,
+          "Zr": 0.0
+        },
+        "top_four": [
+          {
+            "element": "Ca",
+            "independently_confirmed_detection": false,
+            "positive_export_value": true,
+            "source_value": 65.5908088684932
+          },
+          {
+            "element": "Sb",
+            "independently_confirmed_detection": false,
+            "positive_export_value": true,
+            "source_value": 11.5751631391019
+          },
+          {
+            "element": "Sn",
+            "independently_confirmed_detection": false,
+            "positive_export_value": true,
+            "source_value": 6.02289833157725
+          },
+          {
+            "element": "Na",
+            "independently_confirmed_detection": false,
+            "positive_export_value": true,
+            "source_value": 3.38394350930266
+          }
+        ]
+      },
+      "geometry": {
+        "distance_source_units": 0.02506727373653299,
+        "inside_fixed_0.040_radius": true,
+        "is_in_excluded_S1_selected61": false,
+        "nearest_rank": 4,
+        "s2_source_row": 169942,
+        "s2_values": {
+          "AREA": 0.334983035104189,
+          "ASPECT": 2.86964070916864,
+          "DAVE": 0.60625427446107,
+          "DMAX": 0.941691212559722,
+          "FIELD#": 1494.0,
+          "X_ABS": 0.514183031449094,
+          "Y_ABS": -10.0146785133929
+        },
+        "s2_within_file_id": 169939
+      },
+      "legacy_positive_elements_unavailable_in_S2": [
+        "Hg",
+        "O"
+      ],
+      "shared_positive_exported_elements_with_legacy_S2": []
+    }
+  ],
+  "descriptive_comparison": {
+    "S1_matching_candidate_ids": [
+      169932
+    ],
+    "S2_positive_export_candidate_ids": {
+      "Ag": [
+        169932
+      ],
+      "Cl": [
+        169932,
+        169931
+      ],
+      "S": [
+        169932
+      ]
+    },
+    "interpretation": "Descriptive exported-field consistency after the geometric query; no chemical selection, detection-probability estimate or confirmed particle identity.",
+    "same_id_tabular_comparisons": [
+      {
+        "S1_source_value": 0,
+        "S2_source_value": 0.455830537517752,
+        "common_acquisition_or_analytical_basis_confirmed": false,
+        "element": "Sn",
+        "particle_id": 169932
+      },
+      {
+        "S1_source_value": 0,
+        "S2_source_value": 0.0,
+        "common_acquisition_or_analytical_basis_confirmed": false,
+        "element": "Cu",
+        "particle_id": 169932
+      },
+      {
+        "S1_source_value": 0,
+        "S2_source_value": 7.24936878526281,
+        "common_acquisition_or_analytical_basis_confirmed": false,
+        "element": "Cd",
+        "particle_id": 169932
+      },
+      {
+        "S1_source_value": 0,
+        "S2_source_value": 2.68069946346559,
+        "common_acquisition_or_analytical_basis_confirmed": false,
+        "element": "Ni",
+        "particle_id": 169932
+      }
+    ]
+  },
+  "element_column_availability": {
+    "S1": {
+      "available_element_columns": [
+        "O",
+        "F",
+        "Na",
+        "Mg",
+        "Al",
+        "Si",
+        "P",
+        "S",
+        "Cl",
+        "K",
+        "Ca",
+        "Ti",
+        "V",
+        "Cr",
+        "Mn",
+        "Fe",
+        "Co",
+        "Ni",
+        "Cu",
+        "Zn",
+        "Br",
+        "Sr",
+        "Y",
+        "Zr",
+        "Pd",
+        "Ag",
+        "Cd",
+        "Sn",
+        "Sb",
+        "Ba",
+        "La",
+        "Ce",
+        "Nd",
+        "W",
+        "Au",
+        "Hg",
+        "Pb",
+        "Bi",
+        "Th",
+        "U"
+      ],
+      "unavailable_in_comparison_universe": [
+        "Mo"
+      ]
+    },
+    "S2": {
+      "available_element_columns": [
+        "F",
+        "Na",
+        "Mg",
+        "Al",
+        "Si",
+        "P",
+        "S",
+        "Cl",
+        "K",
+        "Ca",
+        "Ti",
+        "V",
+        "Cr",
+        "Mn",
+        "Fe",
+        "Co",
+        "Ni",
+        "Cu",
+        "Zn",
+        "Sr",
+        "Zr",
+        "Ag",
+        "Cd",
+        "Sn",
+        "Sb",
+        "Ba",
+        "Ce",
+        "W",
+        "Au",
+        "Pb",
+        "Bi",
+        "Th",
+        "U"
+      ],
+      "unavailable_in_comparison_universe": [
+        "Br",
+        "Hg",
+        "La",
+        "Mo",
+        "Nd",
+        "O",
+        "Pd",
+        "Y"
+      ]
+    },
+    "comparison_universe": [
+      "Ag",
+      "Al",
+      "Au",
+      "Ba",
+      "Bi",
+      "Br",
+      "Ca",
+      "Cd",
+      "Ce",
+      "Cl",
+      "Co",
+      "Cr",
+      "Cu",
+      "F",
+      "Fe",
+      "Hg",
+      "K",
+      "La",
+      "Mg",
+      "Mn",
+      "Mo",
+      "Na",
+      "Nd",
+      "Ni",
+      "O",
+      "P",
+      "Pb",
+      "Pd",
+      "S",
+      "Sb",
+      "Si",
+      "Sn",
+      "Sr",
+      "Th",
+      "Ti",
+      "U",
+      "V",
+      "W",
+      "Y",
+      "Zn",
+      "Zr"
+    ],
+    "legacy675F": {
+      "available_element_columns": [
+        "O",
+        "F",
+        "Na",
+        "Mg",
+        "Al",
+        "Si",
+        "P",
+        "S",
+        "Cl",
+        "K",
+        "Ca",
+        "Ti",
+        "V",
+        "Cr",
+        "Mn",
+        "Fe",
+        "Co",
+        "Ni",
+        "Cu",
+        "Zn",
+        "Br",
+        "Sr",
+        "Zr",
+        "Mo",
+        "Ag",
+        "Cd",
+        "Sn",
+        "Sb",
+        "Ba",
+        "La",
+        "Ce",
+        "W",
+        "Au",
+        "Hg",
+        "Pb",
+        "Bi"
+      ],
+      "unavailable_in_comparison_universe": [
+        "Nd",
+        "Pd",
+        "Th",
+        "U",
+        "Y"
+      ]
+    }
+  },
+  "legacy_target": {
+    "audit003_full_row_exact_match": true,
+    "comparison_elements": {
+      "Ag": {
+        "state": "reported_positive",
+        "value": "59.459776733971196"
+      },
+      "Cd": {
+        "state": "reported_zero",
+        "value": "0"
+      },
+      "Cl": {
+        "state": "reported_positive",
+        "value": "0.49819152753494"
+      },
+      "Cu": {
+        "state": "reported_zero",
+        "value": "0"
+      },
+      "Hg": {
+        "state": "reported_positive",
+        "value": "29.116373757327001"
+      },
+      "Ni": {
+        "state": "reported_zero",
+        "value": "0"
+      },
+      "O": {
+        "state": "reported_positive",
+        "value": "2.04513757689769"
+      },
+      "Pd": {
+        "state": "unavailable_column",
+        "value": null
+      },
+      "S": {
+        "state": "reported_positive",
+        "value": "10.925657981166699"
+      },
+      "Sn": {
+        "state": "reported_zero",
+        "value": "0"
+      }
+    },
+    "file": "ma-16-550-summary02.xlsx",
+    "hdz_basename": "675Fg.hdz",
+    "particle_id": 4160,
+    "positive_exported_elements": [
+      "O",
+      "S",
+      "Cl",
+      "Ag",
+      "Hg"
+    ],
+    "source_row": 3418,
+    "source_value_encoding": "Decoded source cell text; numeric lexemes retained.",
+    "source_values": {
+      "ACTION": "Img64",
+      "AREA": "0.338837",
+      "ASPECT": "1.5593900000000001",
+      "Ag": "59.459776733971196",
+      "Al": "0",
+      "Au": "0",
+      "Ba": "0",
+      "Bi": "0",
+      "Br": "0",
+      "COUNTS": "10633.8960732451",
+      "Ca": "0",
+      "Cd": "0",
+      "Ce": "0",
+      "Cl": "0.49819152753494",
+      "Co": "0",
+      "Cr": "0",
+      "Cu": "0",
+      "DAVE": "0.81062800000000002",
+      "DENSITY": "0",
+      "DMAX": "1.3034300000000001",
+      "DMIN": "0.55222599999999999",
+      "DPERP": "0.83585699999999996",
+      "F": "0",
+      "FIELD#": "19",
+      "FIRST_ELEM": "Ag",
+      "FIRST_PCT": "59.459776733971196",
+      "FIT_QUAL": "0.34542973267511001",
+      "FOURTH_ELEM": "Cl",
+      "FOURTH_PCT": "0.49819152753494",
+      "Fe": "0",
+      "Hg": "29.116373757327001",
+      "K": "0",
+      "LIVE_TIME": "1.0409999999999999",
+      "La": "0",
+      "MAG": "500",
+      "MAGFIELD#": "74",
+      "MAG_INDEX": "0",
+      "Mg": "0",
+      "Mn": "0",
+      "Mo": "0",
+      "Na": "0",
+      "Ni": "0",
+      "O": "2.04513757689769",
+      "ORIENTATION": "34",
+      "P": "0",
+      "PART#": "4160",
+      "PERIMETER": "3.26206",
+      "PSEM_CLASS": "#Unclassified#",
+      "Pb": "0",
+      "S": "10.925657981166699",
+      "SECOND_ELEM": "Hg",
+      "SECOND_PCT": "29.116373757327001",
+      "Sb": "0",
+      "Si": "0",
+      "Sn": "0",
+      "Sr": "0",
+      "THIRD_ELEM": "S",
+      "THIRD_PCT": "10.925657981166699",
+      "Ti": "0",
+      "V": "0",
+      "VIDEO": "167",
+      "W": "0",
+      "X_ABS": "26.105899999999998",
+      "X_CG": "1640",
+      "X_FERET": "0.73630099999999998",
+      "Y_ABS": "-28.9818",
+      "Y_CG": "2278",
+      "Y_FERET": "0.920377",
+      "Zn": "0",
+      "Zr": "0"
+    },
+    "top_four": [
+      {
+        "element": "Ag",
+        "independently_confirmed_detection": false,
+        "positive_export_value": true,
+        "source_value": "59.459776733971196"
+      },
+      {
+        "element": "Hg",
+        "independently_confirmed_detection": false,
+        "positive_export_value": true,
+        "source_value": "29.116373757327001"
+      },
+      {
+        "element": "S",
+        "independently_confirmed_detection": false,
+        "positive_export_value": true,
+        "source_value": "10.925657981166699"
+      },
+      {
+        "element": "Cl",
+        "independently_confirmed_detection": false,
+        "positive_export_value": true,
+        "source_value": "0.49819152753494"
+      }
+    ],
+    "units_by_column": {
+      "ACTION": "1",
+      "AREA": " \u00b5m\u00b2",
+      "ASPECT": "1",
+      "Ag": "%(k)",
+      "Al": "%(k)",
+      "Au": "%(k)",
+      "Ba": "%(k)",
+      "Bi": "%(k)",
+      "Br": "%(k)",
+      "COUNTS": "1",
+      "Ca": "%(k)",
+      "Cd": "%(k)",
+      "Ce": "%(k)",
+      "Cl": "%(k)",
+      "Co": "%(k)",
+      "Cr": "%(k)",
+      "Cu": "%(k)",
+      "DAVE": " \u00b5m",
+      "DENSITY": " pg/\u00b5m\u00b3",
+      "DMAX": " \u00b5m",
+      "DMIN": " \u00b5m",
+      "DPERP": " \u00b5m",
+      "F": "%(k)",
+      "FIELD#": "1",
+      "FIRST_ELEM": "1",
+      "FIRST_PCT": "%",
+      "FIT_QUAL": "1",
+      "FOURTH_ELEM": "1",
+      "FOURTH_PCT": "%",
+      "Fe": "%(k)",
+      "Hg": "%(k)",
+      "K": "%(k)",
+      "LIVE_TIME": " seconds",
+      "La": "%(k)",
+      "MAG": "1",
+      "MAGFIELD#": "1",
+      "MAG_INDEX": "1",
+      "Mg": "%(k)",
+      "Mn": "%(k)",
+      "Mo": "%(k)",
+      "Na": "%(k)",
+      "Ni": "%(k)",
+      "O": "%(k)",
+      "ORIENTATION": "\u00b0",
+      "P": "%(k)",
+      "PART#": "1",
+      "PERIMETER": " \u00b5m",
+      "PSEM_CLASS": "1",
+      "Pb": "%(k)",
+      "S": "%(k)",
+      "SECOND_ELEM": "1",
+      "SECOND_PCT": "%",
+      "Sb": "%(k)",
+      "Si": "%(k)",
+      "Sn": "%(k)",
+      "Sr": "%(k)",
+      "THIRD_ELEM": "1",
+      "THIRD_PCT": "%",
+      "Ti": "%(k)",
+      "V": "%(k)",
+      "VIDEO": "1",
+      "W": "%(k)",
+      "X_ABS": " mm",
+      "X_CG": "1",
+      "X_FERET": " \u00b5m",
+      "Y_ABS": " mm",
+      "Y_CG": "1",
+      "Y_FERET": " \u00b5m",
+      "Zn": "%(k)",
+      "Zr": "%(k)"
+    },
+    "worksheet": "MA-16-550-675F"
+  },
+  "limitations": [
+    "Candidate identifiers and order come only from the completed geometry result, before this chemical comparison.",
+    "Geometry distances use source coordinate units and a hypothetical common scale; they are not authenticated localization errors.",
+    "S1 is linked to S2 by within-release PART# only. This does not establish which spectrum or acquisition supplied the S1 composition.",
+    "Missing elemental columns are unavailable, not zero. S2 supplies no Hg, Pd or O elemental column.",
+    "Reported zero values have no element-specific upper detection bound in these tables.",
+    "S1 reports normalized nonoxygen %k-ratio, with oxygen separate. Legacy elemental columns say %(k). Neither is converted to mass or atomic fractions.",
+    "S2 has no units row. Its numeric composition is retained without assigning a mass, atomic or k-ratio basis.",
+    "Exported element assignments and class labels are not independently verified elemental detections. No raw spectra were fitted.",
+    "The dossier neither authenticates an individual particle correspondence nor identifies a material source, occupation or person."
+  ],
+  "selection": {
+    "basis": "Every candidate inside the completed geometry result's fixed radius, in its original geometry order.",
+    "candidate_count": 4,
+    "chemistry_used_in_selection_or_ordering": false,
+    "fixed_radius_source_units": 0.04,
+    "geometry_selected_ids": [
+      169932,
+      169931,
+      169938,
+      169939
+    ],
+    "raw_coordinates_reproduce_complete_radius_set": true,
+    "raw_s1_ids_match_geometry_exclusion_set": true
+  },
+  "source_titles": {
+    "S1": "TABLE S1    \tElemental compositions of 61 particles of interest identified by APA analysis in 2024 on stub #465 from the D.B. Cooper tie. Compositions are reported in %k-ratio. Compositions of F-U are normalized; oxygen (O) is reported separately.",
+    "S2": "TABLE S2      \tAll particles spreadsheet."
+  },
+  "status": "conditional_candidate_comparison"
+}

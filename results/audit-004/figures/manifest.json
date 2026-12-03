@@ -1,0 +1,34 @@
+{
+  "audit": "004-figure",
+  "code_sha256": {
+    "research/plot_audit004.py": "e742f934329702cd9fd0d664fb279fdbbf1696b0a3527979d774ad135143c6e3"
+  },
+  "geometry_manifest_sha256": "a22e498c6790b5a97a509e356ebf1830d7ad5b8fb16913124113e84c46ba1cdc",
+  "geometry_sha256": "069c5b781a720244b7e99b664d626f5893c897a2289cd47e28bb2daff35f6ad1",
+  "outputs": {
+    "registration-and-target.svg": {
+      "bytes": 119788,
+      "sha256": "bbb97f6fa4413088ad3f91c538372dd31d865a870daeeef632b70fea2ddf004c"
+    }
+  },
+  "plotted_statistics": {
+    "comparisons": 64,
+    "displaced_percent_median_range": [
+      13.610136328979738,
+      12.090680100755668,
+      14.833473271760425
+    ],
+    "observed_percent_median_range": [
+      47.944611424064846,
+      47.46711446963336,
+      48.47052280311458
+    ],
+    "target_candidates_inside_radius": 4,
+    "threshold": 0.02
+  },
+  "runtime": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5"
+  },
+  "status": "complete"
+}

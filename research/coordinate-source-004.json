@@ -1,0 +1,40 @@
+{
+  "audit": "004",
+  "purpose": "Primary software documentation inspected; not Cooper-specific acquisition provenance. No NIST code is executed by this record.",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/usnistgov/NeXLParticle.jl/c80870cd9737f8dd91e692f867e944d5de297cb9/src/zeppelin.jl",
+      "repository": "usnistgov/NeXLParticle.jl",
+      "commit": "c80870cd9737f8dd91e692f867e944d5de297cb9",
+      "path": "src/zeppelin.jl",
+      "bytes": 30300,
+      "sha256": "d120412d2a82581113b58fa23863a4ed70ab65925365c46b9201b62307e54d90",
+      "git_blob_sha1": "cd28aadd6c4db2bab66e2ee9823d265ac5549d6f"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/usnistgov/NeXLParticle.jl/c80870cd9737f8dd91e692f867e944d5de297cb9/src/align.jl",
+      "repository": "usnistgov/NeXLParticle.jl",
+      "commit": "c80870cd9737f8dd91e692f867e944d5de297cb9",
+      "path": "src/align.jl",
+      "bytes": 16765,
+      "sha256": "40ca50574d78d003582a247f5f347c24b1504cd4f3984cab79010686ddf784fe",
+      "git_blob_sha1": "fb021709c3badbed439bc6eaddefe5f11a58b3f6"
+    }
+  ],
+  "observations": {
+    "writer_units": {
+      "X_ABS": "mm",
+      "Y_ABS": "mm",
+      "DAVE": "µm",
+      "ORIENTATION": "deg"
+    },
+    "alignment_assumptions": [
+      "Substantial particle overlap on the same sample",
+      "Same distance metric in both axes and between datasets",
+      "Unknown translation and rotation"
+    ],
+    "alignment_method": "Nearest-neighbor triplet shape/separation proposals, rotation histogram, reciprocal nearest-neighbor correspondences and optional refinement.",
+    "spectrum_path_convention": "The reader checks RELOCATED when requested, then MAG plus integer MAG, with particle number padded to six, five or four digits and .tif extension.",
+    "limitation": "Format conventions do not authenticate S2 units, establish correspondence, prove a Cooper file exists, or confirm that legacy images use a supported TIFF format."
+  }
+}

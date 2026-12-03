@@ -1,5 +1,7 @@
 # Recovered legacy workbook copies
 
+**Audit 004 update:** all four mirror payloads now match downloaded archived copies of the original investigator-hosted files in byte count and SHA-256. See [archive recovery](../../docs/recovery-004.md) and its exact evidence log. The following paragraphs and the source lock record the earlier Audit 003 recovery status; they are not silently rewritten as laboratory authentication.
+
 Audit 003 recovered four publicly linked XLSX files from the [NORJAK tie-particle page](https://norjak.org/tieparticles/). The [original investigators' release page](https://www.citizensleuths.com/mccrone-labs-analysis-2017/) describes the corresponding McCrone workbooks; its four original-host download links returned HTTP 404 during this recovery.
 
 **Provenance status: recovered public mirror copies.** Their hashes identify the exact downloaded bytes. No original-host copy or original-host digest was available for a byte comparison, so these hashes do not authenticate the mirrors as unchanged laboratory originals.
