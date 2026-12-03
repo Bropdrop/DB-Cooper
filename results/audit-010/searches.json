@@ -1,0 +1,1052 @@
+{
+  "date_utc": "2026-12-03",
+  "press_search": "The 2023 account and its claimed date led to a search of the open Salt Lake Tribune OCR. Dated newspaper pages were searched for variations of parachute, hijacker, McCoy and Patterson. The result identifying the civil claim was May 22, page 14. October requests for the listed Salt Lake Tribune pages returned 404, which leaves later coverage unknown.",
+  "newspaperarchive": {
+    "1973-05-08": {
+      "page_count_queried": 23,
+      "sources": [
+        {
+          "page": 1,
+          "http": 200,
+          "bytes": 110106,
+          "sha256": "14de16d2130b0bbd0478b9bf25dcc55aa5eba69aeb6543ddbce252c7d68f4ec6"
+        },
+        {
+          "page": 10,
+          "http": 200,
+          "bytes": 105042,
+          "sha256": "ec01fa04a4661a04add1ec14e9f4797a7155083a8ec50f30d94ddefd36dbf2e6"
+        },
+        {
+          "page": 11,
+          "http": 200,
+          "bytes": 101839,
+          "sha256": "05897dab13d1a2af9d5afca31b65378e34739a4be467facaf292278e46be9328"
+        },
+        {
+          "page": 12,
+          "http": 200,
+          "bytes": 101145,
+          "sha256": "e61a8f0747d9ec7f30106605073503cabddf6b1236fbf63775993b504f85d185"
+        },
+        {
+          "page": 13,
+          "http": 200,
+          "bytes": 103749,
+          "sha256": "b4fce849670f3bec0fa3b2ed4a26de183d8d680e0ae8386c27eac8126c5836c4"
+        },
+        {
+          "page": 14,
+          "http": 200,
+          "bytes": 115326,
+          "sha256": "35a5be38d3deb2b5ac167d109abf32db46c25280a139b68947b35dfa27fc6396"
+        },
+        {
+          "page": 15,
+          "http": 200,
+          "bytes": 125408,
+          "sha256": "a1e1948179cf30e823b1104a26a762ba6329ee45ac02d997e412edab67d01f89"
+        },
+        {
+          "page": 16,
+          "http": 200,
+          "bytes": 132889,
+          "sha256": "7c81f8e9f68b2381bce76cac3668d3c9e431c26c8f558221ba08ee3ac1e3d56b"
+        },
+        {
+          "page": 17,
+          "http": 200,
+          "bytes": 122881,
+          "sha256": "7a1d6d883b55dda0680de381f00b9129d1868f802d65323074de1d1010801c60"
+        },
+        {
+          "page": 18,
+          "http": 200,
+          "bytes": 132010,
+          "sha256": "aeeff69203328c49deac4c626bd2ef9c836bb6d9a4df590dbb0e5c3fcf28ef43"
+        },
+        {
+          "page": 19,
+          "http": 200,
+          "bytes": 114827,
+          "sha256": "3776edab6e1c7b3acd427647fd7f2c1cf52327ff5c5556ea15ae669003f0c8d0"
+        },
+        {
+          "page": 2,
+          "http": 200,
+          "bytes": 106046,
+          "sha256": "3dbd9137c2ea260cc421172c331c97f08cd3ab013a7ce456c3ff86b98b90c402"
+        },
+        {
+          "page": 20,
+          "http": 200,
+          "bytes": 116697,
+          "sha256": "49ccb6e12162d0150b03460696da94e6a52bfa3dda9c6ba2a6df6b3379504dd6"
+        },
+        {
+          "page": 21,
+          "http": 200,
+          "bytes": 102742,
+          "sha256": "6df284ffb4f647f86f7ec25b0dc562e0f778a620fa20454a9c7ee9351f57541d"
+        },
+        {
+          "page": 22,
+          "http": 200,
+          "bytes": 108082,
+          "sha256": "d43008e6369dbb56e417729fbb016fe361ef0d9ca2b433b5e4120d1b92103243"
+        },
+        {
+          "page": 23,
+          "http": 200,
+          "bytes": 103294,
+          "sha256": "312212cc9622542464571c8e4103ec81f3199ea97bccf5d55f9484f693ccd784"
+        },
+        {
+          "page": 3,
+          "http": 200,
+          "bytes": 102613,
+          "sha256": "8f0075ec0435aa0be0d3666c426d62c9878db7c3d60aa11ab312ce4e0f86a83b"
+        },
+        {
+          "page": 4,
+          "http": 200,
+          "bytes": 104079,
+          "sha256": "0570d9668c69a37cbd0c9a779e5dbaa6a3ddda2911662b1768b70370de9cab1e"
+        },
+        {
+          "page": 5,
+          "http": 200,
+          "bytes": 102500,
+          "sha256": "ac2f2d24e05ebc8405ce9bebc663b8fbce6ff7ac04794d3e37d190faa11774b8"
+        },
+        {
+          "page": 6,
+          "http": 200,
+          "bytes": 112641,
+          "sha256": "0a7997190c0b7c3ed1fbe93fa781d4a41cced9da4bad70bcd101fbcd115da954"
+        },
+        {
+          "page": 7,
+          "http": 200,
+          "bytes": 105222,
+          "sha256": "261d1e602c393bffc1cd580bf63184af9acda55b5d347cb5e005e40d325b14b0"
+        },
+        {
+          "page": 8,
+          "http": 200,
+          "bytes": 100323,
+          "sha256": "70c4a8a7a60d4083a16eb80a307873a0eb001549602e465193e0d576fc344707"
+        },
+        {
+          "page": 9,
+          "http": 200,
+          "bytes": 103873,
+          "sha256": "a37f7cf3f08e0ad33694a9a296e5930c3cf0c8da712c7b02a09b7b30d8ce6576"
+        }
+      ],
+      "url_template": "https://newspaperarchive.com/salt-lake-tribune-may-8-1973-p-{page}/",
+      "first_retrieved_utc": "2026-12-03T15:29:33+00:00",
+      "last_retrieved_utc": "2026-12-03T15:29:36+00:00"
+    },
+    "1973-05-21": {
+      "page_count_queried": 17,
+      "sources": [
+        {
+          "page": 1,
+          "http": 200,
+          "bytes": 112112,
+          "sha256": "ad6e346c581c7290d56030fb2a5b745a7fddcc59d94d01b6937776affc83e14e"
+        },
+        {
+          "page": 10,
+          "http": 200,
+          "bytes": 113364,
+          "sha256": "b71872b378c0c40cb196056fedc5bd50d6c469387604f1c661954e230980018b"
+        },
+        {
+          "page": 11,
+          "http": 200,
+          "bytes": 95657,
+          "sha256": "8ede9ab260c64c2864c4533212a6d4ea32b7d152578499e424894e3c80a754b0"
+        },
+        {
+          "page": 12,
+          "http": 200,
+          "bytes": 99123,
+          "sha256": "3e636c2bd0c3b96268702532916b98b6e91a8c96b53f847ae16c3faca9d06e21"
+        },
+        {
+          "page": 13,
+          "http": 200,
+          "bytes": 104569,
+          "sha256": "9be6fcc7a792d8016f6a5e7851a922c07b45fccff4f8187a2b912e25bf1b4887"
+        },
+        {
+          "page": 14,
+          "http": 200,
+          "bytes": 115767,
+          "sha256": "82ec618939362de9d58a4032c87b52216a24b11fb560270ce592a6397493fd93"
+        },
+        {
+          "page": 15,
+          "http": 200,
+          "bytes": 108199,
+          "sha256": "fc57224e6bd96d50eb71a4707aef1ca4347389653a77ea1623f963b14828953c"
+        },
+        {
+          "page": 16,
+          "http": 200,
+          "bytes": 134417,
+          "sha256": "db17c2ebf6569a03a8d43cbbc02f7d57742c50e76e0b195de5585239f37f68ca"
+        },
+        {
+          "page": 17,
+          "http": 200,
+          "bytes": 118603,
+          "sha256": "a1438d0d755f9532c3bfcd5c9a76f0196a34ca4e902bc859c3699cf124a2bd5f"
+        },
+        {
+          "page": 2,
+          "http": 200,
+          "bytes": 105789,
+          "sha256": "75aacd00a6d99d3a2f8b815803af6fb9665939aa17fbb7fd81a80a0baf3d6352"
+        },
+        {
+          "page": 3,
+          "http": 200,
+          "bytes": 103688,
+          "sha256": "7b67a207d12f46bab1b448bf52f14601838e61b5bb3483952c842fb15421275c"
+        },
+        {
+          "page": 4,
+          "http": 200,
+          "bytes": 100248,
+          "sha256": "4852b9458b01b1dd948ed7ab98749c40252a1e74e101b0a92780a0980e93bfa2"
+        },
+        {
+          "page": 5,
+          "http": 200,
+          "bytes": 102577,
+          "sha256": "ea81758993ed9a5004c714d378e1e17803e6f5586b6f7f1e230b2102a961ad68"
+        },
+        {
+          "page": 6,
+          "http": 200,
+          "bytes": 94106,
+          "sha256": "9331d8146f74288742e8902bc2ad7a345af082df26706940faa09ab28f747821"
+        },
+        {
+          "page": 7,
+          "http": 200,
+          "bytes": 99188,
+          "sha256": "3a1ca77cb1c9d96bc29a93078ded7a626bbf27f01be151bc9e37ab6e8a041d4d"
+        },
+        {
+          "page": 8,
+          "http": 200,
+          "bytes": 103830,
+          "sha256": "1b6fb08894106c09d9c8bb63b029a5e60319681fc88d631b32ad64f808c18ca3"
+        },
+        {
+          "page": 9,
+          "http": 200,
+          "bytes": 103242,
+          "sha256": "5d90c0d1fc3d2268377c6058eb0cb84d74a2ae6060b39d197c7ff786a3a1474a"
+        }
+      ],
+      "url_template": "https://newspaperarchive.com/salt-lake-tribune-may-21-1973-p-{page}/",
+      "first_retrieved_utc": "2026-12-03T15:29:32+00:00",
+      "last_retrieved_utc": "2026-12-03T15:29:35+00:00"
+    },
+    "1973-05-22": {
+      "page_count_queried": 30,
+      "sources": [
+        {
+          "page": 1,
+          "http": 200,
+          "bytes": 105415,
+          "sha256": "0c0b8cd33344e104800ccbb89f14c37fe202e118c66b8fef9b2810b165e1eacc"
+        },
+        {
+          "page": 10,
+          "http": 200,
+          "bytes": 105733,
+          "sha256": "425b97a4d0ce6702c5550cb94d7a9a4a7c16690fc03ddafddddd11511103828d"
+        },
+        {
+          "page": 11,
+          "http": 200,
+          "bytes": 106329,
+          "sha256": "a1a0de2a3b5b4752e2f439bb1a2d4a826f54c34543d1ddb690128563c9d8a281"
+        },
+        {
+          "page": 12,
+          "http": 200,
+          "bytes": 104862,
+          "sha256": "e6d4b70e30cab05f13f4e3ad358ae5ef737b48d0268115901c0722df76a5832e"
+        },
+        {
+          "page": 13,
+          "http": 200,
+          "bytes": 107500,
+          "sha256": "fcae712bd0065a1aef7038be7df3513cbcd35155cd88c6726f149691122732ff"
+        },
+        {
+          "page": 14,
+          "http": 200,
+          "bytes": 107530,
+          "sha256": "fbac3a8ca374675682b6adc6550c8a7f32f3d3086784ec5920107cbeb72224f3"
+        },
+        {
+          "page": 15,
+          "http": 200,
+          "bytes": 115764,
+          "sha256": "b3d9f6e288532c537bdb8dc02896787c9fc274c1e46a7c2c695280e8d781f5e2"
+        },
+        {
+          "page": 16,
+          "http": 200,
+          "bytes": 129313,
+          "sha256": "5ed83842a4b062bb5df3d2ed23a36c0a7b1131a2d225116f99018d94fb82cc9d"
+        },
+        {
+          "page": 17,
+          "http": 200,
+          "bytes": 130812,
+          "sha256": "752524a380c80170fc0b8a6317c9ec0b970c42ad73cf5ef273e7d32230ec536e"
+        },
+        {
+          "page": 18,
+          "http": 200,
+          "bytes": 122685,
+          "sha256": "27f4f031aa1a3b138182fe9062b83a6db754bf8ce59b70b56f5a5868614fa1bf"
+        },
+        {
+          "page": 19,
+          "http": 200,
+          "bytes": 122667,
+          "sha256": "d2a4b612bebbb42947c9a7875af3b4dd8df94111106bfbadf531410cf4c3892d"
+        },
+        {
+          "page": 2,
+          "http": 200,
+          "bytes": 106140,
+          "sha256": "714fb15fe1789e7b1f656e0a9bf068700b1988d153b07e0e714ce8d1f0338e4b"
+        },
+        {
+          "page": 20,
+          "http": 200,
+          "bytes": 119997,
+          "sha256": "9be272fed5c16fa515412363ab59b874f9bf79ebf1e6df0e0edee0dee6ff1ca4"
+        },
+        {
+          "page": 21,
+          "http": 200,
+          "bytes": 115948,
+          "sha256": "9ebff0ebf9b0e9392707a420bcd750d7542ca816171a08c01699aadcbb1d4746"
+        },
+        {
+          "page": 22,
+          "http": 200,
+          "bytes": 98708,
+          "sha256": "554e333c6a7946d5615487407bce0ad19c80c219239554c0edc9ec67ca6ce787"
+        },
+        {
+          "page": 23,
+          "http": 200,
+          "bytes": 111106,
+          "sha256": "343f97788c8a179e94184e87b707fd5583000a0f74216192fea5a84a344a7fc0"
+        },
+        {
+          "page": 24,
+          "http": 200,
+          "bytes": 101076,
+          "sha256": "ea52b6dc895d88e812986ce0bf4d8008620a63a35228b9116d975c9ece7d1bd2"
+        },
+        {
+          "page": 25,
+          "http": 200,
+          "bytes": 95541,
+          "sha256": "2930458fd69d93f7d1e71db5f630304949c43202a9d11b772b605ce52a2bdbc0"
+        },
+        {
+          "page": 26,
+          "http": 200,
+          "bytes": 107044,
+          "sha256": "48394c117f02a37c7f8863947140f6ec9dff86d00f978d62448f3f9050372001"
+        },
+        {
+          "page": 27,
+          "http": 200,
+          "bytes": 99595,
+          "sha256": "e15a4d45dfed34f089ea59e84653323f69d52cc98b8e4de829a128dd1103b226"
+        },
+        {
+          "page": 28,
+          "http": 200,
+          "bytes": 107418,
+          "sha256": "a48c84cad676efe6d88ae6ea23005539a692ef6c3ff9603f00f88a21b18a8c45"
+        },
+        {
+          "page": 29,
+          "http": 200,
+          "bytes": 102930,
+          "sha256": "ab1880f1d6a2e0a71cbb113a5c8cb4b3bcf9047e66455cd82f9aaea9ce7ba18e"
+        },
+        {
+          "page": 3,
+          "http": 200,
+          "bytes": 103840,
+          "sha256": "4ba4a5b016a994977de16662cc693146c95a710e041ab5524ca1c9d512c6bbae"
+        },
+        {
+          "page": 30,
+          "http": 200,
+          "bytes": 111060,
+          "sha256": "023456b63f39032893b943a8ef95e26136ae88978ffa56e59027d024aa397b80"
+        },
+        {
+          "page": 4,
+          "http": 200,
+          "bytes": 106309,
+          "sha256": "2fb866bf2aeae433f130e48c696e9f55543b76d37a3711a569426bc963d8ba1c"
+        },
+        {
+          "page": 5,
+          "http": 200,
+          "bytes": 105008,
+          "sha256": "0c4b46dfd0360931cebabe82938024427f208035b2a47bb65299696e2154ab2d"
+        },
+        {
+          "page": 6,
+          "http": 200,
+          "bytes": 105670,
+          "sha256": "337588dcf89f972413b1f596eedf2f6d32b171385def092ef13a7680bc2f37f7"
+        },
+        {
+          "page": 7,
+          "http": 200,
+          "bytes": 113242,
+          "sha256": "5e0afa0377e10da6d46180d8169c3289bcfbd5b5693705dd924f5398071d4154"
+        },
+        {
+          "page": 8,
+          "http": 200,
+          "bytes": 102851,
+          "sha256": "4b3f7a0834314b0c85fac5251f314958f6b9e57c84e1e5da022024baeaa6aa64"
+        },
+        {
+          "page": 9,
+          "http": 200,
+          "bytes": 99220,
+          "sha256": "9889ebbc226c1e7bc824bcd05d14506290db74649cfccf847e43fa9c4a1bd315"
+        }
+      ],
+      "url_template": "https://newspaperarchive.com/salt-lake-tribune-may-22-1973-p-{page}/",
+      "first_retrieved_utc": "2026-12-03T15:28:40+00:00",
+      "last_retrieved_utc": "2026-12-03T15:28:44+00:00"
+    },
+    "1973-10-18": {
+      "page_count_queried": 25,
+      "sources": [
+        {
+          "page": 1,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 10,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 11,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 12,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 13,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 14,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 15,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 16,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 17,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 18,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 19,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 2,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 20,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 21,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 22,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 23,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 24,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 25,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 3,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 4,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 5,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 6,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 7,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 8,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 9,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        }
+      ],
+      "url_template": "https://newspaperarchive.com/salt-lake-tribune-october-18-1973-p-{page}/",
+      "first_retrieved_utc": "2026-12-03T15:31:20+00:00",
+      "last_retrieved_utc": "2026-12-03T15:31:22+00:00"
+    },
+    "1973-10-19": {
+      "page_count_queried": 18,
+      "sources": [
+        {
+          "page": 1,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 10,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 11,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 12,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 13,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 14,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 15,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 16,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 17,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 18,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 2,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 3,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 4,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 5,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 6,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 7,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 8,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        },
+        {
+          "page": 9,
+          "http": 404,
+          "bytes": 24569,
+          "sha256": "cb13234947c8c425a6e8505e47a516191855b7fad5067fd577918e388b39f59a"
+        }
+      ],
+      "url_template": "https://newspaperarchive.com/salt-lake-tribune-october-19-1973-p-{page}/",
+      "first_retrieved_utc": "2026-12-03T15:31:39+00:00",
+      "last_retrieved_utc": "2026-12-03T15:31:40+00:00"
+    }
+  },
+  "twin_falls": "A wrong roll (TF289) returned 404. The public library roll listing identified TF299. A pdftotext search for parachute, Patterson and hijack in the May 8, 9, 21, 22 and 23 issues did not locate an account of the suit. OCR coverage varies.",
+  "twin_falls_downloads": [
+    {
+      "url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF299/PDF/1973_05_08.pdf",
+      "final_url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF299/PDF/1973_05_08.pdf",
+      "retrieved_utc": "2026-12-03T15:24:48+00:00",
+      "http_status": 200,
+      "bytes": 5332347,
+      "sha256": "82c5c4844f154c86b778fa88cb92486161aaa3a494acb57f5615eda6a74ec9a6",
+      "content_type": "application/pdf"
+    },
+    {
+      "url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF299/PDF/1973_05_09.pdf",
+      "final_url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF299/PDF/1973_05_09.pdf",
+      "retrieved_utc": "2026-12-03T15:24:49+00:00",
+      "http_status": 200,
+      "bytes": 6738832,
+      "sha256": "1b78dc841c59325623623b4ac1a035790bffd8b2ded95bab14f945e4148b4560",
+      "content_type": "application/pdf"
+    },
+    {
+      "url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF299/PDF/1973_05_21.pdf",
+      "final_url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF299/PDF/1973_05_21.pdf",
+      "retrieved_utc": "2026-12-03T15:24:48+00:00",
+      "http_status": 200,
+      "bytes": 4945268,
+      "sha256": "62bdc83011acdf9f7d1c5a3de99ea4c14f9deaa73c20b02bc769b984d13d8da9",
+      "content_type": "application/pdf"
+    },
+    {
+      "url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF299/PDF/1973_05_22.pdf",
+      "final_url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF299/PDF/1973_05_22.pdf",
+      "retrieved_utc": "2026-12-03T15:24:49+00:00",
+      "http_status": 200,
+      "bytes": 4383671,
+      "sha256": "a3aaed8be31b8894ee7334f28e4724fd043ce811cddbdd7631bcfc84890cae67",
+      "content_type": "application/pdf"
+    },
+    {
+      "url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF299/PDF/1973_05_23.pdf",
+      "final_url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF299/PDF/1973_05_23.pdf",
+      "retrieved_utc": "2026-12-03T15:24:49+00:00",
+      "http_status": 200,
+      "bytes": 6210419,
+      "sha256": "5f70a62f8d4138b828ee0992e6312211960f4b9ba8d172ea28e64f058c447c8e",
+      "content_type": "application/pdf"
+    }
+  ],
+  "selected_searches": [
+    {
+      "description": "Utah Digital Newspapers search returned HTTP 418. No holding or absence can be inferred.",
+      "url": "https://newspapers.lib.utah.edu/search?facet_paper=%22Provo+Daily+Herald%22&year_start=1973&year_end=1973",
+      "final_url": "https://newspapers.lib.utah.edu/search?facet_paper=%22Provo+Daily+Herald%22&year_start=1973&year_end=1973",
+      "retrieved_utc": "2026-12-03T15:23:21+00:00",
+      "http_status": 418,
+      "bytes": 2813,
+      "sha256": "92c00ddffef5a5131773450fcef75b35d09fcaf48992185de4a8f393782ab64e",
+      "content_type": "application/octet-stream,text/html"
+    },
+    {
+      "description": "May 22 issue metadata located. Small page images were inadequate for the newspaper claim. No claim was transcribed from this issue.",
+      "url": "https://news.google.com/newspapers?nid=Aul-kAQHnToC&dat=19730522&printsec=frontpage&hl=en",
+      "final_url": "https://news.google.com/newspapers?nid=Aul-kAQHnToC&dat=19730522&printsec=frontpage&hl=en",
+      "retrieved_utc": "2026-12-03T15:24:24+00:00",
+      "http_status": 200,
+      "bytes": 19678,
+      "sha256": "590107730cba2e8732b180993c63544e737eb6dae7ab273d4c9351b75148b420",
+      "content_type": "text/html; charset=ISO-8859-1"
+    },
+    {
+      "description": "The May 8 Deseret News dated viewer returned HTTP 404.",
+      "url": "https://news.google.com/newspapers?nid=Aul-kAQHnToC&dat=19730508&printsec=frontpage&hl=en",
+      "final_url": "https://news.google.com/newspapers?nid=Aul-kAQHnToC&dat=19730508&printsec=frontpage&hl=en",
+      "retrieved_utc": "2026-12-03T15:27:54+00:00",
+      "http_status": 404,
+      "bytes": 1638,
+      "sha256": "3bef197119a440423abee545cd21f4f03b629d574b8cfcc0ffe2ff0d29353597",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    {
+      "description": "The direct Provo May 22 URL redirected to an index page. It did not supply an issue.",
+      "url": "https://newspaperarchive.com/provo-daily-herald-may-22-1973-p-1/",
+      "final_url": "https://newspaperarchive.com/",
+      "retrieved_utc": "2026-12-03T15:27:54+00:00",
+      "http_status": 200,
+      "bytes": 121027,
+      "sha256": "374a9fe251f922d5a4d0edd3cfcf7505b579c5728fefa34cd129f0a8821270d3",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "description": "RECAP search returned HTTP 403. No case conclusion inferred.",
+      "url": "https://www.courtlistener.com/?q=%22Patterson%22%20%22United%20States%22&type=r&filed_after=05%2F01%2F1973&filed_before=05%2F31%2F1973&court=utd",
+      "final_url": "https://www.courtlistener.com/?q=%22Patterson%22%20%22United%20States%22&type=r&filed_after=05%2F01%2F1973&filed_before=05%2F31%2F1973&court=utd",
+      "retrieved_utc": "2026-12-03T15:24:24+00:00",
+      "http_status": 403,
+      "bytes": 919,
+      "sha256": "77a4578d361564434c7b60c4693bbfbfa433b0ef8f52aa5c4279827c7bff2615",
+      "content_type": "text/html"
+    },
+    {
+      "description": "Quoted civil case-file series query returned zero. A broader District of Utah RG 21 series search from Audit 009 identified 2679331.",
+      "url": "https://catalog.archives.gov/proxy/records/search?q=%22District+of+Utah%22+%22Civil+Case+Files%22&levelOfDescription=series&limit=100",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?q=%22District+of+Utah%22+%22Civil+Case+Files%22&levelOfDescription=series&limit=100",
+      "retrieved_utc": "2026-12-03T15:23:22+00:00",
+      "http_status": 200,
+      "bytes": 1130,
+      "sha256": "9a92600bb4683e74d63b6cb208e01f8e7beb9c7f0a9c648e49514fdb7e34cc32",
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "description": "Quoted civil docket series query returned zero. Its NAID was located in the broader Utah RG 21 results.",
+      "url": "https://catalog.archives.gov/proxy/records/search?q=%22District+of+Utah%22+%22Civil+Dockets%22&levelOfDescription=series&limit=100",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?q=%22District+of+Utah%22+%22Civil+Dockets%22&levelOfDescription=series&limit=100",
+      "retrieved_utc": "2026-12-03T15:23:22+00:00",
+      "http_status": 200,
+      "bytes": 1130,
+      "sha256": "9a92600bb4683e74d63b6cb208e01f8e7beb9c7f0a9c648e49514fdb7e34cc32",
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "description": "Query returned 48 descriptions. The named fiscal-year records supplied the ASCII source URLs.",
+      "url": "https://catalog.archives.gov/proxy/records/search?q=%22Docket+Sheet+Files%22&recordGroupNumber=116&limit=100",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?q=%22Docket+Sheet+Files%22&recordGroupNumber=116&limit=100",
+      "retrieved_utc": "2026-12-03T15:29:33+00:00",
+      "http_status": 200,
+      "bytes": 180584,
+      "sha256": "7ce0e1574965fe0be1528789167779e31283725760087732760b87a88b8ec597",
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "description": "Both listed file units under series 2679331 were inspected by title. Neither is Patterson. Unlisted paper files can exist.",
+      "url": "https://catalog.archives.gov/proxy/records/search?q=%2A&ancestorNaId=2679331&levelOfDescription=fileUnit&limit=100",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?q=%2A&ancestorNaId=2679331&levelOfDescription=fileUnit&limit=100",
+      "retrieved_utc": "2026-12-03T15:29:33+00:00",
+      "http_status": 200,
+      "bytes": 7192,
+      "sha256": "7fab0ed980b8bfa918f50c6d526cc89369e36f8cf9499c051a1a6a2fa8c8d713",
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "description": "Broad catalog search for 73-151 and Patterson returned 1,222 hits. The first response did not identify this file and the whole result set was not examined.",
+      "url": "https://catalog.archives.gov/proxy/records/search?q=%2273-151%22+Patterson&limit=100",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?q=%2273-151%22+Patterson&limit=100",
+      "retrieved_utc": "2026-12-03T15:25:09+00:00",
+      "http_status": 200,
+      "bytes": 13755717,
+      "sha256": "fcde3ce52d4a9f1a74f8870d2f9745196280880ac3cc14d86379940efc3e5907",
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "description": "Legacy NARA S3 listing returned HTTP 403.",
+      "url": "https://s3.amazonaws.com/NARAprodstorage?list-type=2&prefix=lz%2Felectronic-records%2Frg-116%2FDSF%2F",
+      "final_url": "https://s3.amazonaws.com/NARAprodstorage?list-type=2&prefix=lz%2Felectronic-records%2Frg-116%2FDSF%2F",
+      "retrieved_utc": "2026-12-03T15:29:16+00:00",
+      "http_status": 403,
+      "bytes": 263,
+      "sha256": "98b1032d725532a193bc1081374ffc7281f9766392b8ed1968b131e613119733",
+      "content_type": "application/xml"
+    },
+    {
+      "description": "Legacy NARA S3 PDF returned HTTP 403. The current Catalog delivered it.",
+      "url": "https://s3.amazonaws.com/NARAprodstorage/lz/electronic-records/rg-116/DSF/404_1DP.pdf",
+      "final_url": "https://s3.amazonaws.com/NARAprodstorage/lz/electronic-records/rg-116/DSF/404_1DP.pdf",
+      "retrieved_utc": "2026-12-03T15:29:16+00:00",
+      "http_status": 403,
+      "bytes": 263,
+      "sha256": "9de611d8dcbf289686d0ce6c3c52a4de21c799618f5cb474615a4def69b9efdd",
+      "content_type": "application/xml"
+    },
+    {
+      "description": "The initial child query returned HTTP 400. The later ancestor-scoped search succeeded.",
+      "url": "https://catalog.archives.gov/proxy/records/search?parentNaId=2679331&limit=100",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?parentNaId=2679331&limit=100",
+      "retrieved_utc": "2026-12-03T15:26:02+00:00",
+      "http_status": 400,
+      "bytes": 203,
+      "sha256": "0926fe9ffff2a628e0404cb43123d69ca29469bbf843ff1b4737d2075a5b8738",
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "description": "The current court definitions also describe NOS 380. The report uses the historical NARA reference copy.",
+      "url": "https://www.uscourts.gov/sites/default/files/js_044_code_descriptions.pdf",
+      "final_url": "https://www.uscourts.gov/sites/default/files/js_044_code_descriptions.pdf",
+      "retrieved_utc": "2026-12-03T15:26:03+00:00",
+      "http_status": 200,
+      "bytes": 316187,
+      "sha256": "aeaff2476c8cc926191466ff571e91b0f0896858f4f00deed1117c1aa33daa95",
+      "content_type": "application/pdf"
+    },
+    {
+      "description": "Public preview image is 240 × 300 pixels. It does not resolve the monetary figures.",
+      "url": "https://newspaperarchive.com/salt-lake-tribune-may-22-1973-p-14-89726198-thumbnail.webp",
+      "final_url": "https://newspaperarchive.com/salt-lake-tribune-may-22-1973-p-14-89726198-thumbnail.webp",
+      "retrieved_utc": "2026-12-03T15:30:04+00:00",
+      "http_status": 200,
+      "bytes": 3222,
+      "sha256": "24c8766bb2902742112e1324c7c55b10bf8222d79903c2bcfc6838d875695ab0",
+      "content_type": "image/webp"
+    },
+    {
+      "description": "The specific newspaper within-volume search returned HTTP 404.",
+      "url": "https://news.google.com/newspapers?id=9shSAAAAIBAJ&jscmd=SearchWithinVolume2&q=parachute",
+      "final_url": "https://news.google.com/newspapers?id=9shSAAAAIBAJ&jscmd=SearchWithinVolume2&q=parachute",
+      "retrieved_utc": "2026-12-03T15:27:14+00:00",
+      "http_status": 404,
+      "bytes": 1633,
+      "sha256": "acc6e71b2ccfe768e6c02ed933cd164bd835a3b94028c3f70a709c715bc97279",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    {
+      "query": "\"Larry Patterson\"",
+      "returned_documents": 1,
+      "index_total": 1,
+      "index_page_hits": 1,
+      "url": "https://cooper.theunsolved.net/api/search?q=%22Larry+Patterson%22&limit=100",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22Larry+Patterson%22&limit=100",
+      "retrieved_utc": "2026-12-03T15:24:48+00:00",
+      "http_status": 200,
+      "bytes": 1664,
+      "sha256": "b882e408a8b182c182404fdfd5b1e13e803caf2d8d3dbdb7ef8a7124216235be",
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "query": "\"Patterson\" \"parachute\"",
+      "returned_documents": 7,
+      "index_total": 9,
+      "index_page_hits": 9,
+      "url": "https://cooper.theunsolved.net/api/search?q=%22Patterson%22+%22parachute%22&limit=100",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22Patterson%22+%22parachute%22&limit=100",
+      "retrieved_utc": "2026-12-03T15:24:48+00:00",
+      "http_status": 200,
+      "bytes": 14501,
+      "sha256": "0950d15677c3822bd7b79c22f0fcce647b2eedb77de63f6fb43565ed1948d999",
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "query": "\"Patterson\" \"McCoy\"",
+      "returned_documents": 1,
+      "index_total": 1,
+      "index_page_hits": 1,
+      "url": "https://cooper.theunsolved.net/api/search?q=%22Patterson%22+%22McCoy%22&limit=100",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22Patterson%22+%22McCoy%22&limit=100",
+      "retrieved_utc": "2026-12-03T15:24:48+00:00",
+      "http_status": 200,
+      "bytes": 1672,
+      "sha256": "9d3cd75cdc5f36bba0cc5990b598dc2fdf546d70565227686526f64e9f285187",
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "query": "\"Patterson\" \"chute\"",
+      "returned_documents": 0,
+      "index_total": 0,
+      "index_page_hits": 0,
+      "url": "https://cooper.theunsolved.net/api/search?q=%22Patterson%22+%22chute%22&limit=100",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22Patterson%22+%22chute%22&limit=100",
+      "retrieved_utc": "2026-12-03T15:24:48+00:00",
+      "http_status": 200,
+      "bytes": 172,
+      "sha256": "5ba4dc44d21c76320292a392ecec29fae0d1b945a87f5e279d844af73ec803ff",
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "query": "\"535\" \"parachute\"",
+      "returned_documents": 0,
+      "index_total": 0,
+      "index_page_hits": 0,
+      "url": "https://cooper.theunsolved.net/api/search?q=%22535%22+%22parachute%22&limit=100",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22535%22+%22parachute%22&limit=100",
+      "retrieved_utc": "2026-12-03T15:24:48+00:00",
+      "http_status": 200,
+      "bytes": 168,
+      "sha256": "9fa5844bbc008383615fd962ae4dc735bbf850766fc161ffadaaf8c1ad286fdd",
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "query": "\"borrowed\" \"parachute\" \"McCoy\"",
+      "returned_documents": 0,
+      "index_total": 0,
+      "index_page_hits": 0,
+      "url": "https://cooper.theunsolved.net/api/search?q=%22borrowed%22+%22parachute%22+%22McCoy%22&limit=100",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22borrowed%22+%22parachute%22+%22McCoy%22&limit=100",
+      "retrieved_utc": "2026-12-03T15:24:48+00:00",
+      "http_status": 200,
+      "bytes": 198,
+      "sha256": "95e5bef98496f38b5013a8e3cc8a73efd9199d860327244b85dca3e37c9c2675",
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "query": "\"loaned\" \"parachute\"",
+      "returned_documents": 24,
+      "index_total": 134,
+      "index_page_hits": 40,
+      "url": "https://cooper.theunsolved.net/api/search?q=%22loaned%22+%22parachute%22&limit=100",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22loaned%22+%22parachute%22&limit=100",
+      "retrieved_utc": "2026-12-03T15:24:48+00:00",
+      "http_status": 200,
+      "bytes": 65965,
+      "sha256": "3f5bed7a08aa4657949a994622d92db57a9fefd1705f043ce02f56ee4ba9ce15",
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "query": "\"suitcase\" \"parachute\" \"McCoy\"",
+      "returned_documents": 0,
+      "index_total": 0,
+      "index_page_hits": 0,
+      "url": "https://cooper.theunsolved.net/api/search?q=%22suitcase%22+%22parachute%22+%22McCoy%22&limit=100",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22suitcase%22+%22parachute%22+%22McCoy%22&limit=100",
+      "retrieved_utc": "2026-12-03T15:24:48+00:00",
+      "http_status": 200,
+      "bytes": 198,
+      "sha256": "7037a8d7e5b5878de831444a469f60f1019791ad69c223c6082439e72f2a3f0f",
+      "content_type": "application/json; charset=utf-8"
+    },
+    {
+      "query": "\"Patterson\"",
+      "returned_documents": 15,
+      "index_total": 17,
+      "index_page_hits": 17,
+      "url": "https://cooper.theunsolved.net/api/search?q=%22Patterson%22&limit=100",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22Patterson%22&limit=100",
+      "retrieved_utc": "2026-12-03T15:24:48+00:00",
+      "http_status": 200,
+      "bytes": 26980,
+      "sha256": "121cff470b3d5ce9ba645f8c90631750058b58708584015323ed05f32ed2da7c",
+      "content_type": "application/json; charset=utf-8"
+    }
+  ],
+  "appeal_source": "Audit 009 locked ap71to07.zip (SHA-256 53af858b0884e5b7b683410f24a331dc78a86655fb2fa052842670f1cc444bc0). In 1,414,913 appeals rows, zero have the complete originating key DCIRC=10, DDIST=88, DOFFICE=2, DDOCKET=7300151. Missing or miscoded keys can hide an appeal."
+}

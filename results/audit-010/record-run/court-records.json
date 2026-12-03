@@ -1,0 +1,114 @@
+{
+  "fjc_civil": {
+    "data_rows": 2820279,
+    "utah_1973_paterson_or_patterson": [
+      {
+        "AMTREC": "0",
+        "CASENAME": "PATERSON CO V HOBART MFG CO",
+        "CIRCUIT": "10",
+        "DEMANDED": "0",
+        "DISP": "-9",
+        "DISTRICT": "88",
+        "DOCKET": "7300099",
+        "FILEDATE": "03/23/1973",
+        "JUDGMENT": "-9",
+        "JURIS": "3",
+        "NOJ": "-9",
+        "NOS": "410",
+        "OFFICE": "2",
+        "ORIGIN": "1",
+        "PROCPROG": "5",
+        "TAPEYEAR": "1974",
+        "TERMDATE": "02/13/1974",
+        "line": 1954863
+      },
+      {
+        "AMTREC": "0",
+        "CASENAME": "PATTERSON V USA",
+        "CIRCUIT": "10",
+        "DEMANDED": "0",
+        "DISP": "-9",
+        "DISTRICT": "88",
+        "DOCKET": "7300151",
+        "FILEDATE": "05/07/1973",
+        "JUDGMENT": "-9",
+        "JURIS": "2",
+        "NOJ": "-9",
+        "NOS": "380",
+        "OFFICE": "2",
+        "ORIGIN": "1",
+        "PROCPROG": "4",
+        "TAPEYEAR": "1974",
+        "TERMDATE": "10/17/1973",
+        "line": 1954893
+      }
+    ],
+    "utah_dockets_filed_on_reported_may_21": [
+      "7300171",
+      "7300172",
+      "7300173"
+    ],
+    "utah_rows_filed_1973": 450
+  },
+  "nara_civil": {
+    "filings": {
+      "data_rows": 98560,
+      "record": {
+        "amount_demanded_raw": "    ",
+        "caption": "PATTERSON V USA",
+        "filing_date_mmddyy": "050773",
+        "jurisdiction": "2",
+        "key": "108821730151",
+        "line": 98331,
+        "nature_of_suit_raw": "38 ",
+        "raw_record": "108821730151050773238   1              PATTERSON V USA                                                   "
+      }
+    },
+    "pending": {
+      "data_rows": 101333,
+      "record": {
+        "amount_demanded_raw": "    ",
+        "caption": "PATTERSON V USA",
+        "filing_date_mmddyy": "050773",
+        "jurisdiction": "2",
+        "key": "108821730151",
+        "line": 101168,
+        "nature_of_suit_raw": "38 ",
+        "raw_record": "108821730151050773238   1              PATTERSON V USA                                                   "
+      }
+    },
+    "terminations": {
+      "data_rows": 97633,
+      "record": {
+        "amount_demanded_raw": "    ",
+        "caption": "PATTERSON V USA",
+        "closed_mmddyy": "101773",
+        "disposition": " ",
+        "filing_date_mmddyy": "050773",
+        "jurisdiction": "2",
+        "key": "108821730151",
+        "line": 97304,
+        "nature_of_judgment": " ",
+        "nature_of_suit_raw": "38 ",
+        "party_favored": " ",
+        "procedural_progress": "4",
+        "raw_record": "108821730151050773238 1              PATTERSON V USA                         1017734   8804     73110005 "
+      }
+    }
+  },
+  "nara_criminal_filing": {
+    "data_rows": 65368,
+    "record": {
+      "Control Key District": "1088",
+      "Control Key Docket Number Number": "00033",
+      "Control Key Docket Number Year": "72",
+      "Control Key Office": "2",
+      "Date Case Filed": "7204",
+      "Defendant Name": "MCCOY RICHARD F JR",
+      "Defendant Number": "01",
+      "Major Offense Code": "9993",
+      "line": 65178
+    }
+  },
+  "selected_civil_tsv_line": 1954893
+}

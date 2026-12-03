@@ -1,0 +1,381 @@
+{
+  "review_date_utc": "2026-12-03",
+  "baseline_git": "52eed616982d6dd0241b3b50339f158cb53a6eab",
+  "inputs": {
+    "civil": {
+      "name": "civil.zip",
+      "description": "FJC Civil Cases Cumulative File, statistical years 1970–1987",
+      "member": "Civil 1970 to 1987.txt",
+      "url": "https://www.fjc.gov/sites/default/files/idb/textfiles/Civil%201970%20to%201987.zip",
+      "final_url": "https://www.fjc.gov/sites/default/files/idb/textfiles/Civil%201970%20to%201987.zip",
+      "retrieved_utc": "2026-12-03T15:22:38+00:00",
+      "http_status": 200,
+      "bytes": 65188069,
+      "sha256": "61e37eb20b4b68d33f0f1e9d2797580f47c1d3e019f78ec94b991957a478f931",
+      "content_type": "application/zip"
+    },
+    "filings": {
+      "name": "RG116.CIVFILE.C73.txt",
+      "description": "Utah civil case in the 1972–73 filings file",
+      "catalog_id": 874244,
+      "url": "https://catalog.archives.gov/medialz/electronic-records/rg-116/DSF/RG116.CIVFILE.C73.txt",
+      "final_url": "https://catalog.archives.gov/medialz/electronic-records/rg-116/DSF/RG116.CIVFILE.C73.txt",
+      "retrieved_utc": "2026-12-03T15:30:33+00:00",
+      "http_status": 200,
+      "bytes": 10545920,
+      "sha256": "4d2c21c190408c19b57bfb5d935d83e1ee2999d86cfb60fc0cbf1b3e5f48a919",
+      "content_type": "text/plain"
+    },
+    "pending": {
+      "name": "RG116.CIVPEND.C73.txt",
+      "description": "Utah civil case in the 1972–73 pending file",
+      "catalog_id": 874183,
+      "url": "https://catalog.archives.gov/medialz/electronic-records/rg-116/DSF/RG116.CIVPEND.C73.txt",
+      "final_url": "https://catalog.archives.gov/medialz/electronic-records/rg-116/DSF/RG116.CIVPEND.C73.txt",
+      "retrieved_utc": "2026-12-03T15:30:33+00:00",
+      "http_status": 200,
+      "bytes": 10842631,
+      "sha256": "98694a2b436a50a98eba7744c21d2a8f75b3780f0f8b526412b8153b19e4e017",
+      "content_type": "text/plain"
+    },
+    "terminations": {
+      "name": "RG116.CIVTERM.C74.txt",
+      "description": "Utah civil case in the 1973–74 terminations file",
+      "catalog_id": 874196,
+      "url": "https://catalog.archives.gov/medialz/electronic-records/rg-116/DSF/RG116.CIVTERM.C74.txt",
+      "final_url": "https://catalog.archives.gov/medialz/electronic-records/rg-116/DSF/RG116.CIVTERM.C74.txt",
+      "retrieved_utc": "2026-12-03T15:30:33+00:00",
+      "http_status": 200,
+      "bytes": 10446731,
+      "sha256": "167a3ba12af665a02eca4c067071d76fd9398236a5f21788b8d0ffbb6b011cff",
+      "content_type": "text/plain"
+    },
+    "criminal": {
+      "name": "RG116.CRMFILE.C72.txt",
+      "description": "Original criminal filing data for July 1971–June 1972",
+      "catalog_id": 874211,
+      "url": "https://catalog.archives.gov/medialz/electronic-records/rg-116/DSF/RG116.CRMFILE.C72.txt",
+      "final_url": "https://catalog.archives.gov/medialz/electronic-records/rg-116/DSF/RG116.CRMFILE.C72.txt",
+      "retrieved_utc": "2026-12-03T15:32:08+00:00",
+      "http_status": 200,
+      "bytes": 10786521,
+      "sha256": "de8f3ebf08cc4c0ffebec194b12ad1e1df53ee77212ca7af8985d6cab0cd79d0",
+      "content_type": "text/plain"
+    },
+    "raw_code": {
+      "name": "raw-new.pdf",
+      "description": "NARA reference copy of the Administrative Office civil record layouts and suit codes",
+      "url": "https://catalog.archives.gov/medialz/electronic-records/rg-116/DSF/404_1DP.pdf",
+      "final_url": "https://catalog.archives.gov/medialz/electronic-records/rg-116/DSF/404_1DP.pdf",
+      "retrieved_utc": "2026-12-03T15:29:33+00:00",
+      "http_status": 200,
+      "bytes": 2255500,
+      "sha256": "4f0277ea7b2f257b2538f67ec79bedef00ed81de4e386de142d34bf7bd8de284",
+      "content_type": "application/pdf"
+    },
+    "idb_code": {
+      "name": "codebook.pdf",
+      "description": "Federal Judicial Center historical civil codebook, August 26, 1988",
+      "url": "https://www.fjc.gov/sites/default/files/idb/codebooks/Civil%20Codebook%201970-1987.pdf",
+      "final_url": "https://www.fjc.gov/sites/default/files/idb/codebooks/Civil%20Codebook%201970-1987.pdf",
+      "retrieved_utc": "2026-12-03T15:22:33+00:00",
+      "http_status": 200,
+      "bytes": 196526,
+      "sha256": "136ab7aa441b216c648d6e3dd7a30be2e91412e8461d447014df940ffd717216",
+      "content_type": "application/pdf"
+    },
+    "vault110": {
+      "name": "fbi-roll.pdf",
+      "description": "FBI Vault, D.B. Cooper Part 110",
+      "same_source_as": "results/audit-007/sources.json, part 110",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-part-110/at_download/file",
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-part-110/at_download/file",
+      "retrieved_utc": "2026-12-03T15:34:56+00:00",
+      "http_status": 200,
+      "bytes": 40387001,
+      "sha256": "3b0473ccd839c9a6ff5c79463528d8d2e2717f4e1e88b941b1eb9eac9098c5d5",
+      "content_type": "application/pdf"
+    }
+  },
+  "reading_pages": [
+    {
+      "part": "vault110",
+      "page": 492,
+      "record": "April 19, 1972 Salt Lake City teletype, first page (DB COOPER-50196)."
+    },
+    {
+      "part": "vault110",
+      "page": 493,
+      "record": "Second page names Robert Larry Patterson and reports the January flight (DB COOPER-50197)."
+    },
+    {
+      "part": "raw_code",
+      "page": 3,
+      "record": "Civil filing and pending field positions."
+    },
+    {
+      "part": "raw_code",
+      "page": 4,
+      "record": "Civil termination field positions through termination judge."
+    },
+    {
+      "part": "raw_code",
+      "page": 29,
+      "record": "Historical suit code 380, other personal property damage."
+    },
+    {
+      "part": "idb_code",
+      "page": 10,
+      "record": "FJC docket format, date and jurisdiction."
+    },
+    {
+      "part": "idb_code",
+      "page": 14,
+      "record": "Demand in thousands and zero for missing."
+    },
+    {
+      "part": "idb_code",
+      "page": 15,
+      "record": "Historical treatment of demands under $1,000."
+    },
+    {
+      "part": "idb_code",
+      "page": 16,
+      "record": "Case caption and termination date."
+    },
+    {
+      "part": "idb_code",
+      "page": 19,
+      "record": "Historical disposition availability and procedural progress."
+    },
+    {
+      "part": "idb_code",
+      "page": 21,
+      "record": "Nature of judgment availability, amount received and historical treatment of amounts under $1,000."
+    },
+    {
+      "part": "idb_code",
+      "page": 22,
+      "record": "Party favored unavailable for SY70–78."
+    }
+  ],
+  "contemporary_press": {
+    "description": "The Salt Lake Tribune, May 22, 1973, NewspaperArchive page 14, public OCR for the report of the Patterson suit.",
+    "url": "https://newspaperarchive.com/salt-lake-tribune-may-22-1973-p-14/",
+    "final_url": "https://newspaperarchive.com/salt-lake-tribune-may-22-1973-p-14/",
+    "retrieved_utc": "2026-12-03T15:28:42+00:00",
+    "http_status": 200,
+    "bytes": 107530,
+    "sha256": "fbac3a8ca374675682b6adc6550c8a7f32f3d3086784ec5920107cbeb72224f3",
+    "content_type": "text/html; charset=utf-8",
+    "normalized_ocr_sha256": "5a5eada5b86e547ff09b5eb5d78b4ec2526dae183e4207d676c287182ac38f43",
+    "normalized_ocr_characters": 13569,
+    "normalization": "HTML-decode the text of the span inside the ocr-txt div, collapse whitespace to single spaces and strip its ends. Column order and figures are imperfect.",
+    "repeat_download": {
+      "url": "https://newspaperarchive.com/salt-lake-tribune-may-22-1973-p-14/",
+      "final_url": "https://newspaperarchive.com/salt-lake-tribune-may-22-1973-p-14/",
+      "retrieved_utc": "2026-12-03T15:34:54+00:00",
+      "http_status": 200,
+      "bytes": 107530,
+      "sha256": "4c6ecabda28d1259d7d00b383dd2bcfe07b39bfc8b6fd1905f2b008823a3f906",
+      "content_type": "text/html; charset=utf-8"
+    }
+  },
+  "other_consulted_sources": [
+    {
+      "description": "Eric’s Roots, March 27, 2023, led to the press search. Its May 21 filing date, claimed $535 and expressly assumed dismissal are assessed separately.",
+      "url": "https://ericroots.wordpress.com/2023/03/27/captain-jerry-hearn-the-hero-of-flight-855/",
+      "final_url": "https://ericroots.wordpress.com/2023/03/27/captain-jerry-hearn-the-hero-of-flight-855/",
+      "retrieved_utc": "2026-12-03T15:34:54+00:00",
+      "http_status": 200,
+      "bytes": 219328,
+      "sha256": "e47348a69af801f8d78a03e02c9298eeb16762588f414c130b7b7f5710f9ec72",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    {
+      "description": "Deseret News, February 21, 1992, separately reports Karen McCoy’s purchase testimony.",
+      "url": "https://www.deseret.com/1992/2/21/18969058/mccoy-s-widow-admits-helping-in-72-hijacking/",
+      "final_url": "https://www.deseret.com/1992/2/21/18969058/mccoy-s-widow-admits-helping-in-72-hijacking/",
+      "retrieved_utc": "2026-12-03T15:34:55+00:00",
+      "http_status": 200,
+      "bytes": 175185,
+      "sha256": "8006281168e1ed0b659fa8e22050a334b7c3631066e0499a8b30b91eac28abf1",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "description": "United States Parachute Association retrospective on the United 855 case; it mentions a borrowed rig but supplies no exhibit cross-reference.",
+      "url": "https://www.uspa.org/uspa-news/skyjackerthe-richard-mccoy-jr-story",
+      "final_url": "https://www.uspa.org/uspa-news/skyjackerthe-richard-mccoy-jr-story",
+      "retrieved_utc": "2026-12-03T15:21:59+00:00",
+      "http_status": 200,
+      "bytes": 145036,
+      "sha256": "e67132601614bfd7aa065e498cc2922eb1e0579d94069f20f3280d3c621a6aef",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "description": "FBI case history identifies the supplied parachute found outdoors near Provo.",
+      "url": "https://www.fbi.gov/history/cases-and-criminals/richard-floyd-mccoy-jr",
+      "final_url": "https://www.fbi.gov/history/cases-and-criminals/richard-floyd-mccoy-jr",
+      "retrieved_utc": "2026-12-03T15:22:35+00:00",
+      "http_status": 200,
+      "bytes": 52353,
+      "sha256": "c836428faada823c6814f6786b3632ccc883bd44aa3711bff9eeedfa3119e66b",
+      "content_type": "text/html;charset=utf-8"
+    },
+    {
+      "description": "Utah federal court’s records guide puts the earliest public PACER civil dockets in July 1989.",
+      "url": "https://www.utd.uscourts.gov/how-obtain-copies-court-documents",
+      "final_url": "https://www.utd.uscourts.gov/how-obtain-copies-court-documents",
+      "retrieved_utc": "2026-12-03T15:25:08+00:00",
+      "http_status": 200,
+      "bytes": 34486,
+      "sha256": "870c0024f0c21352f64f75cf4017457685fc4d6d419b132d590c1c1c20407756",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "description": "Federal Judicial Center data release page.",
+      "url": "https://www.fjc.gov/research/idb/civil-cases-filed-and-terminated-sy-1970-through-sy-1987",
+      "final_url": "https://www.fjc.gov/research/idb/civil-cases-filed-and-terminated-sy-1970-through-sy-1987",
+      "retrieved_utc": "2026-12-03T15:22:01+00:00",
+      "http_status": 200,
+      "bytes": 51570,
+      "sha256": "c4c39d956076263f6c3a7a4d523ae44f984b6a68bfbeb35c07fb6ad04d9fc01e",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "description": "FJC biographical directory gives the Utah judge’s name as Aldon Junior Anderson.",
+      "url": "https://www.fjc.gov/history/judges/anderson-aldon-junior",
+      "final_url": "https://www.fjc.gov/history/judges/anderson-aldon-junior",
+      "retrieved_utc": "2026-12-03T15:34:56+00:00",
+      "http_status": 200,
+      "bytes": 47340,
+      "sha256": "7367d3394f9197f037fe69613ca7018835cce9e4edd840647dc13d935adb5fd3",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "description": "NARA FY22 Q2 accessions list for the Utah civil files, including two 1973-only batches and a 1972–73 batch.",
+      "url": "https://www.archives.gov/research/accessions/2022-quarter-2",
+      "final_url": "https://www.archives.gov/research/accessions/2022-quarter-2",
+      "retrieved_utc": "2026-12-03T15:24:03+00:00",
+      "http_status": 200,
+      "bytes": 215366,
+      "sha256": "f1daf25bf0c65429365c0abca0cd400199592520938793424ae86a344f598e0f",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "description": "NARA FY23 Q4 also identifies the Utah civil docket books transfer.",
+      "url": "https://www.archives.gov/research/accessions",
+      "final_url": "https://www.archives.gov/research/accessions",
+      "retrieved_utc": "2026-12-03T15:24:24+00:00",
+      "http_status": 200,
+      "bytes": 6944644,
+      "sha256": "baefcc99b1aeff0f2e8aea7184e3f2476c43f8acfa095a6b61fa65bf995f664a",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "description": "NARA technical specifications, accessed as a secondary check on counts. The catalog object metadata listed 251,465 bytes for this PDF, while the delivered file was 283,498 bytes. The four data payloads matched their own catalog byte counts.",
+      "url": "https://catalog.archives.gov/medialz/electronic-records/rg-116/DSF/DSF_TSS404.pdf",
+      "final_url": "https://catalog.archives.gov/medialz/electronic-records/rg-116/DSF/DSF_TSS404.pdf",
+      "retrieved_utc": "2026-12-03T15:30:33+00:00",
+      "http_status": 200,
+      "bytes": 283498,
+      "sha256": "4c67d3feda322c9b34e6e67dd60034d7c29d5e9b37945bc59d2d8871621dd896",
+      "content_type": "application/pdf"
+    }
+  ],
+  "nara_series": {
+    "civil-docket-catalog": {
+      "description": "NARA series-level description and custodial unit",
+      "url": "https://catalog.archives.gov/proxy/records/search?naId_is=659965641&limit=1",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?naId_is=659965641&limit=1",
+      "retrieved_utc": "2026-12-03T15:25:08+00:00",
+      "http_status": 200,
+      "bytes": 4675,
+      "sha256": "d8468d168d5f7d99ee023d62b1a5a1706854110ee62356b1b326f872a1bd0f6a",
+      "content_type": "application/json; charset=utf-8",
+      "naId": 659965641,
+      "title": "Civil Dockets",
+      "inclusiveStartDate": {
+        "year": 1938,
+        "logicalDate": "1938-01-01"
+      },
+      "inclusiveEndDate": {
+        "year": 1989,
+        "logicalDate": "1989-12-31"
+      },
+      "arrangement": "Arranged numerically by case number.",
+      "accessRestriction": {
+        "status": "Unrestricted"
+      },
+      "scopeAndContentNote": "This series consists of dockets, which record the papers filed and proceedings held in civil cases heard by the Northern and Central Divisions of the U.S. District Court for the District of Utah. Generally, each docket lists the case number, name(s) of the plaintiff(s) and defendant(s), names of the attorneys, the basis of the court action, the dates and amounts of cash received and disbursed for both the plaintiff and defendant, abstract of costs, remarks, date of all filings and proceedings in the case, and a list of the clerk's fees.",
+      "custodial_unit": "National Archives at Denver",
+      "accession_numbers_relevant_to_search": [
+        "TR-0021-2023-1275"
+      ]
+    },
+    "civil-files-catalog": {
+      "description": "NARA series-level description and custodial unit",
+      "url": "https://catalog.archives.gov/proxy/records/search?naId_is=2679331&limit=1",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?naId_is=2679331&limit=1",
+      "retrieved_utc": "2026-12-03T15:25:08+00:00",
+      "http_status": 200,
+      "bytes": 8967,
+      "sha256": "6f733bdec7291faab14611f300437f874eb026d8a2e4ed481e9b83ba9dda48af",
+      "content_type": "application/json; charset=utf-8",
+      "naId": 2679331,
+      "title": "Civil Case Files",
+      "inclusiveStartDate": {
+        "year": 1938,
+        "logicalDate": "1938-01-01"
+      },
+      "inclusiveEndDate": {
+        "year": 1997,
+        "logicalDate": "1997-12-31"
+      },
+      "arrangement": "Arranged numerically by case number.",
+      "accessRestriction": {
+        "note": "Some case files contain materials that are sealed under court order.",
+        "specificAccessRestrictions": [
+          {
+            "restriction": "Other"
+          }
+        ],
+        "status": "Restricted - Partly"
+      },
+      "scopeAndContentNote": "This series contains papers filed in civil proceedings which may include petitions, bills of complaint, transcripts of testimony and of record, writs, answers, depositions, exhibits, motions, court orders, decrees, findings of fact and conclusions of law, cross-petitions, affidavits, decisions, writs of error, notices, summonses, mandates, pleas, praecipes, subpoenas, and other related papers. Information and papers relating to any appeal of a case to a higher court might be also found in the case file.",
+      "custodial_unit": "National Archives at Denver",
+      "accession_numbers_relevant_to_search": [
+        "TR-0021-2019-0234",
+        "TR-0021-2021-0027",
+        "TR-0021-2019-1184",
+        "TR-0021-2020-0372"
+      ]
+    }
+  },
+  "nara_data_objects": {
+    "874244": {
+      "title": "Civil Court Filings, July 1972 - June 1973",
+      "object_id": "289871081",
+      "filename": "RG116.CIVFILE.C73.txt",
+      "listed_bytes": 10545920
+    },
+    "874196": {
+      "title": "Civil Court Terminations, July 1973 - June 1974",
+      "object_id": "289582524",
+      "filename": "RG116.CIVTERM.C74.txt",
+      "listed_bytes": 10446731
+    },
+    "874183": {
+      "title": "Civil Court Pending File, July 1972 - June 1973",
+      "object_id": "289575047",
+      "filename": "RG116.CIVPEND.C73.txt",
+      "listed_bytes": 10842631
+    },
+    "874211": {
+      "title": "Criminal Court Filings, July 1971 - June 1972",
+      "object_id": "289583279",
+      "filename": "RG116.CRMFILE.C72.txt",
+      "listed_bytes": 10786521
+    }
+  }
+}
