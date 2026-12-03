@@ -1,0 +1,1338 @@
+{
+  "review_utc": "2026-12-03",
+  "baseline_git_commit": "acbda16887dc4dcb7366b8b2ed17b53d727a1db2",
+  "page_convention": "PDF source and extract pages count from 1. Printed case-file identifiers are transcribed from the scans.",
+  "volumes": [
+    {
+      "part": 16,
+      "name": "part-016.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2016/at_download/file",
+      "retrieved_utc": "2026-12-03T03:34:14.592767+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2016/at_download/file",
+      "bytes": 18361382,
+      "sha256": "ffb4538b5db71c31f235e5661490fd17900caf7be4ac34934a5681f41ff7e2b9",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": 23,
+      "name": "part-023.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2023/at_download/file",
+      "retrieved_utc": "2026-12-03T03:30:21.684859+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2023/at_download/file",
+      "bytes": 10552093,
+      "sha256": "9eeb5df64394712a2e8c99e77ea15d98a3c822abe7d98c019f1d9a19d019c6a9",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": 24,
+      "name": "part-024.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2024/at_download/file",
+      "retrieved_utc": "2026-12-03T03:27:09.611212+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2024/at_download/file",
+      "bytes": 30280758,
+      "sha256": "5be7d90893725b71e4407fa75b01ef7970cc5b3f002e36ba0c3439a8192c646b",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": 25,
+      "name": "part-025.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2025/at_download/file",
+      "retrieved_utc": "2026-12-03T03:30:21.684148+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2025/at_download/file",
+      "bytes": 18293362,
+      "sha256": "f5f75364d2705468c2f454e32a8d9406417d0359b821077a55776ee4a13032dc",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": 27,
+      "name": "part-027.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2027/at_download/file",
+      "retrieved_utc": "2026-12-03T03:27:09.610512+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2027/at_download/file",
+      "bytes": 21103493,
+      "sha256": "f7a01f0a1e2947e44d5755ad5807f269f23c855540788f75a2a1b98d4446ee23",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": 34,
+      "name": "part-034.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2034/at_download/file",
+      "retrieved_utc": "2026-12-03T03:34:14.594065+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2034/at_download/file",
+      "bytes": 21348150,
+      "sha256": "ce58c0a7c197b61b5ac9d423267bd4d8f71768c5fba719a974f78d9620721edd",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": 47,
+      "name": "part-047.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2047/at_download/file",
+      "retrieved_utc": "2026-12-03T03:34:14.594520+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2047/at_download/file",
+      "bytes": 19110132,
+      "sha256": "8f9892866aeb031dbb77bfa8cf99fddc88dbad69e1495a10e775d580b5cc27f1",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": 52,
+      "name": "part-052.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2052/at_download/file",
+      "retrieved_utc": "2026-12-03T03:34:14.593563+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2052/at_download/file",
+      "bytes": 15365871,
+      "sha256": "e8e6d4f101107e44243b17a02613e629785339178a5973c3251b2107809cada3",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": 61,
+      "name": "part-061.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2061/at_download/file",
+      "retrieved_utc": "2026-12-03T03:37:17.885320+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2061/at_download/file",
+      "bytes": 19764773,
+      "sha256": "0d482e7e3a41021975a0452a5f2d9ea4519e2b9b88d2ecfd34e2e22a753b9fff",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": 62,
+      "name": "part-062.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2062/at_download/file",
+      "retrieved_utc": "2026-12-03T03:36:03.816250+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2062/at_download/file",
+      "bytes": 94185612,
+      "sha256": "4b885d1cdec17b49615c2dc5a05f00b8210c788086d05aa45280b22edcdc59bd",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": 110,
+      "name": "part-110.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-part-110/at_download/file",
+      "requested_utc": "2026-12-03T02:34:34.261617+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-part-110/at_download/file",
+      "content_type": "application/pdf",
+      "bytes": 40387001,
+      "sha256": "3b0473ccd839c9a6ff5c79463528d8d2e2717f4e1e88b941b1eb9eac9098c5d5"
+    },
+    {
+      "part": 112,
+      "name": "part-112.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-skyjacking-part-112.pdf/at_download/file",
+      "requested_utc": "2026-12-03T02:40:50.442753+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-skyjacking-part-112.pdf/at_download/file",
+      "content_type": "application/pdf",
+      "bytes": 24950082,
+      "sha256": "fd87a4e5269afde2ce598332c5e1eaea1611232ccb8ab2c9ae3009ff0cb679ce"
+    }
+  ],
+  "reading_copies": {
+    "mccoy-records.pdf": [
+      {
+        "part": 110,
+        "page": 513,
+        "printed_id": "DB Cooper-50224",
+        "record": "April 12 Seattle teletype summarizing all nine photo displays."
+      },
+      {
+        "part": 24,
+        "page": 315,
+        "printed_id": "DB Cooper-7715",
+        "record": "April 12 Minneapolis photo-series report, first page."
+      },
+      {
+        "part": 24,
+        "page": 316,
+        "printed_id": "DB Cooper-7716",
+        "record": "Minneapolis report, conclusion and eye-color observation."
+      },
+      {
+        "part": 24,
+        "page": 323,
+        "printed_id": "DB Cooper-7723",
+        "record": "Seattle file memo describing the two resemblance accounts and flight-day time window."
+      },
+      {
+        "part": 24,
+        "page": 321,
+        "printed_id": "DB Cooper-7721",
+        "record": "Other April 12 Seattle memo detailing variation among three reactions."
+      },
+      {
+        "part": 110,
+        "page": 472,
+        "printed_id": "DB Cooper-50157",
+        "record": "April 27 Director-to-Seattle latent-print comparison with McCoy."
+      },
+      {
+        "part": 110,
+        "page": 473,
+        "printed_id": "DB Cooper-50158",
+        "record": "April 27 disposition of eleven cards bearing thirteen transparent lifts."
+      },
+      {
+        "part": 112,
+        "page": 65,
+        "printed_id": "DB Cooper-7110",
+        "record": "Scene report summarizing ashtray and aircraft-surface fingerprint examinations."
+      },
+      {
+        "part": 23,
+        "page": 165,
+        "printed_id": "DB Cooper-7317",
+        "record": "March 8 laboratory examination of Q40 necktie and Q41 clip."
+      },
+      {
+        "part": 24,
+        "page": 493,
+        "printed_id": "DB Cooper-7907",
+        "record": "April 13 transmittal of three Polaroids of the recovered necktie and clasp."
+      },
+      {
+        "part": 27,
+        "page": 338,
+        "printed_id": "DB Cooper-9417",
+        "record": "June 29 interview recording a similar tie and clasp."
+      },
+      {
+        "part": 27,
+        "page": 336,
+        "printed_id": "DB Cooper-9415",
+        "record": "June 29 interview of a second witness about the McCoy household, first page."
+      },
+      {
+        "part": 27,
+        "page": 337,
+        "printed_id": "DB Cooper-9416",
+        "record": "Second interview, continuation including recollection of ties and clasps."
+      },
+      {
+        "part": 27,
+        "page": 339,
+        "printed_id": "DB Cooper-9418",
+        "record": "July 3 interview recording the three family photographs and the gift tie."
+      },
+      {
+        "part": 27,
+        "page": 319,
+        "printed_id": "DB Cooper-9398",
+        "record": "BYU attendance inquiry and missing written attendance record for a Wednesday class."
+      },
+      {
+        "part": 27,
+        "page": 320,
+        "printed_id": "DB Cooper-9399",
+        "record": "BYU attendance for the Tuesday/Thursday class."
+      },
+      {
+        "part": 27,
+        "page": 353,
+        "printed_id": "DB Cooper-9432",
+        "record": "Interview with a Thanksgiving guest about McCoy in Provo."
+      },
+      {
+        "part": 27,
+        "page": 329,
+        "printed_id": "DB Cooper-9408",
+        "record": "Dated gasoline charges and Cedar City station operators’ qualification."
+      },
+      {
+        "part": 25,
+        "page": 35,
+        "printed_id": "DB Cooper-8009",
+        "record": "April 20 investigative status on flight-day whereabouts, charges and a collect call."
+      }
+    ],
+    "hair-records.pdf": [
+      {
+        "part": 112,
+        "page": 63,
+        "printed_id": "DB Cooper-7108",
+        "record": "November 25 Reno collection from the rear of a seat identified by a flight attendant."
+      },
+      {
+        "part": 16,
+        "page": 66,
+        "printed_id": "DB Cooper-4370",
+        "record": "December 9, 1971 laboratory examination distinguishing Q1 ashtray contents and Q2 towel."
+      },
+      {
+        "part": 16,
+        "page": 67,
+        "printed_id": "DB Cooper-4371",
+        "record": "December 9 laboratory transmittal recording mounting of the hairs from Q2."
+      },
+      {
+        "part": 25,
+        "page": 33,
+        "printed_id": "DB Cooper-8007",
+        "record": "Seattle memorandum proposing a McCoy comparison, with inconsistent April 1972 dates."
+      },
+      {
+        "part": 61,
+        "page": 68,
+        "printed_id": "DB Cooper-25224",
+        "record": "Los Angeles copy of April 19, 1974 microscopy report, marked 763 and referring to exhibit 1A56."
+      },
+      {
+        "part": 61,
+        "page": 70,
+        "printed_id": "DB Cooper-25226",
+        "record": "Los Angeles copy of April 19, 1974 administrative transmittal, marked 764 and referring to 1A56."
+      },
+      {
+        "part": 61,
+        "page": 73,
+        "printed_id": "DB Cooper-25231",
+        "record": "Los Angeles April 30 forwarding message for the misrouted slide."
+      },
+      {
+        "part": 47,
+        "page": 227,
+        "printed_id": "DB Cooper-19547",
+        "record": "1984 laboratory receipt from Las Vegas of the slide from PC-H3225 MC, separate Jackson K9 sample."
+      },
+      {
+        "part": 47,
+        "page": 228,
+        "printed_id": "DB Cooper-19548",
+        "record": "1984 laboratory result and intended return of the slide to Las Vegas."
+      },
+      {
+        "part": 52,
+        "page": 16,
+        "printed_id": "DB Cooper-21615",
+        "record": "February 19, 2002 Seattle inquiry about the slide and Las Vegas receipt records."
+      },
+      {
+        "part": 52,
+        "page": 34,
+        "printed_id": "DB Cooper-21635",
+        "record": "July 23, 2002 Los Angeles transmittal of files and exhibits in two boxes."
+      },
+      {
+        "part": 52,
+        "page": 35,
+        "printed_id": "DB Cooper-21636",
+        "record": "Los Angeles qualifies the possible identification of the slide in Volume 6, 1A56."
+      },
+      {
+        "part": 52,
+        "page": 36,
+        "printed_id": "DB Cooper-21637",
+        "record": "Los Angeles asks its evidence unit to search and Seattle to acknowledge receipt."
+      },
+      {
+        "part": 62,
+        "page": 11,
+        "printed_id": "DB Cooper-26086",
+        "record": "Los Angeles exhibit register, row 56, April 23, 1974 cross-reference to serial 764."
+      },
+      {
+        "part": 62,
+        "page": 10,
+        "printed_id": "DB Cooper-26085",
+        "record": "FD-5 dated August 30, 2002 for 1A56, handwritten transfer to 1B evidence."
+      }
+    ]
+  },
+  "additional_official_pages": [
+    {
+      "part": 25,
+      "page": 232,
+      "record": "April 27 laboratory report on the author of the signature on Q42, a carbon invoice dated November 25 and 26."
+    },
+    {
+      "part": 110,
+      "page": 399,
+      "record": "August 24 interview with Karen McCoy, normal routine and stated uncertainty for November 24."
+    },
+    {
+      "part": 110,
+      "page": 400,
+      "record": "Continuation of Karen McCoy interview about the Thanksgiving trip."
+    },
+    {
+      "part": 110,
+      "page": 423,
+      "record": "Duplicate June 29 interview names Mildred R. Burns and identifies the family relationship."
+    },
+    {
+      "part": 110,
+      "page": 424,
+      "record": "Parallel July 3 interview copy on the three family photographs."
+    },
+    {
+      "part": 110,
+      "page": 482,
+      "record": "Seattle copy of proposed April McCoy hair comparison with the agent named."
+    },
+    {
+      "part": 34,
+      "page": 186,
+      "record": "Parallel Seattle file copy of April 19, 1974 report on Q2 and known K7."
+    },
+    {
+      "part": 34,
+      "page": 187,
+      "record": "Parallel Seattle file copy of April 19 transmittal distinguishing the two return destinations."
+    },
+    {
+      "part": 34,
+      "page": 215,
+      "record": "Parallel copy of April 30 Los Angeles forwarding message."
+    }
+  ],
+  "web_sources": [
+    {
+      "role": "Current FBI Cooper case history and status of McCoy.",
+      "url": "https://www.fbi.gov/history/cases-and-criminals/db-cooper-hijacking",
+      "retrieved_utc": "2026-12-03T03:26:36.991059+00:00",
+      "http_status": 200,
+      "final_url": "https://www.fbi.gov/history/cases-and-criminals/db-cooper-hijacking",
+      "bytes": 52030,
+      "sha256": "9c74fb2f4429c6cf1ea3fbadac0a51e878d64c1f9e0c1cd90fdca244e091aea2",
+      "content_type": "text/html"
+    },
+    {
+      "role": "FBI case history of the separate United Flight 855 crime and magazine print.",
+      "url": "https://www.fbi.gov/history/cases-and-criminals/richard-floyd-mccoy-jr",
+      "retrieved_utc": "2026-12-03T03:26:36.991449+00:00",
+      "http_status": 200,
+      "final_url": "https://www.fbi.gov/history/cases-and-criminals/richard-floyd-mccoy-jr",
+      "bytes": 52353,
+      "sha256": "4a0eb6619f6bf84a72bc0fd1db879e03393929c58318d63ced8d9dca7ceb1aa6",
+      "content_type": "text/html"
+    },
+    {
+      "role": "Third-party FOIA tracker, source of the Q2/1A56 lead and self-reported request status.",
+      "url": "https://thoughtsinthevortex.com/foia/",
+      "retrieved_utc": "2026-12-03T03:34:17.438730+00:00",
+      "http_status": 200,
+      "final_url": "https://thoughtsinthevortex.com/foia/",
+      "bytes": 93221,
+      "sha256": "6d9e43a6faf2051f971c4a13216a2b0dd22613a97e49527c6d08b8ae000caa99",
+      "content_type": "text/html"
+    },
+    {
+      "role": "Third-party background on the 1971, 1984 and July 2002 record trail.",
+      "url": "https://thoughtsinthevortex.com/r/splitting-hairs-slides/read/",
+      "retrieved_utc": "2026-12-03T03:44:22.215553+00:00",
+      "http_status": 200,
+      "final_url": "https://thoughtsinthevortex.com/r/splitting-hairs-slides/read/",
+      "bytes": 141246,
+      "sha256": "c7b9603583f72c3dda095ad3e0723fca5e7b0d5a8407fbbdd46df6304a9f49ab",
+      "content_type": "text/html"
+    },
+    {
+      "role": "Attempt to retrieve a March 28, 2008 secondary newspaper account. Failed at the publisher.",
+      "url": "https://newsnet.byu.edu/pdf/du20080328.pdf",
+      "retrieved_utc": "2026-12-03T03:29:21.271966+00:00",
+      "error": "HTTP Error 503: Service Unavailable",
+      "http_status": 503
+    },
+    {
+      "role": "Retry of the newspaper URL with a download query. Failed.",
+      "url": "https://newsnet.byu.edu/pdf/du20080328.pdf?download=1",
+      "retrieved_utc": "2026-12-03T03:32:27.564263+00:00",
+      "error": "HTTP Error 503: Service Unavailable",
+      "http_status": 503
+    }
+  ],
+  "discovery": {
+    "provider": "The Unsolved, D. B. Cooper files, third-party text search of released scans.",
+    "scope": "Selected target queries, first response page at offset zero. Totals and document groupings belong to the index. OCR, redactions and unreleased or unindexed documents limit any negative result. FBI scan pages supply the evidence.",
+    "queries": [
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22McCoy%22+%22photographs%22+%22clasp%22",
+        "retrieved_utc": "2026-12-03T03:29:57.165732+00:00",
+        "http_status": 200,
+        "bytes": 1857,
+        "sha256": "3858d2720167736d599b80f1ac227952a7abf17ed638525637ac9f8c1fb3d227",
+        "query": "\"McCoy\" \"photographs\" \"clasp\"",
+        "total": 1,
+        "page_hits": 1,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-94:180-182"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22Mc+Coy%22+%22photographs%22+%22clasp%22",
+        "retrieved_utc": "2026-12-03T03:29:57.296392+00:00",
+        "http_status": 200,
+        "bytes": 35239,
+        "sha256": "0284252333d41dc3447de5fdb467e1c5389496a331686c7cc3ca4f6cfa76112b",
+        "query": "\"Mc Coy\" \"photographs\" \"clasp\"",
+        "total": 23,
+        "page_hits": 23,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-25:016-018",
+          "Cooper-Part-110:492-493",
+          "Cooper-Part-26:527-527",
+          "Cooper-Part-27:339-339",
+          "Cooper-Part-110:424-424",
+          "Cooper-Part-110:423-423",
+          "Cooper-Part-110:389-389",
+          "Cooper-Part-66:189-189",
+          "Cooper-Part-24:493-493",
+          "Cooper-Part-66:190-190",
+          "Cooper-Part-94:144-144"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22no+tie+clasp%22",
+        "retrieved_utc": "2026-12-03T03:29:57.305456+00:00",
+        "http_status": 200,
+        "bytes": 3172,
+        "sha256": "9f34dbd07a5b3f1f5a751d1fc5906037a30f948b11aaa95c9d6fb4260385b165",
+        "query": "\"no tie clasp\"",
+        "total": 2,
+        "page_hits": 2,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-27:339-339",
+          "Cooper-Part-110:424-424"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22tie%22+%22groom%22+%22McCoy%22",
+        "retrieved_utc": "2026-12-03T03:29:57.453527+00:00",
+        "http_status": 200,
+        "bytes": 180,
+        "sha256": "8fa8696437166d726d09d35b9bfc1a64d39c09044afeeea1548f493e0a8d114b",
+        "query": "\"tie\" \"groom\" \"McCoy\"",
+        "total": 0,
+        "page_hits": 0,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": []
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22tie%22+%22manufactur%22+%22clasp%22",
+        "retrieved_utc": "2026-12-03T03:29:57.566626+00:00",
+        "http_status": 200,
+        "bytes": 190,
+        "sha256": "420fe585fec067b91c5449c019e6071eb2ce6c43e69b310d82e22df2d6fb4e0e",
+        "query": "\"tie\" \"manufactur\" \"clasp\"",
+        "total": 0,
+        "page_hits": 0,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": []
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22latent+prints%22+%22major+case+prints%22",
+        "retrieved_utc": "2026-12-03T03:29:57.581345+00:00",
+        "http_status": 200,
+        "bytes": 53687,
+        "sha256": "2058fb89cda4957b60315bb5148895fbbb904aacef86b86d972e9bc66b60e30e",
+        "query": "\"latent prints\" \"major case prints\"",
+        "total": 33,
+        "page_hits": 33,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-109:182-182",
+          "Cooper-Part-113:012-012",
+          "Cooper-Part-26:522-522",
+          "Cooper-Part-111:470-471",
+          "Cooper-Part-47:258-258",
+          "Cooper-Part-101:173-173",
+          "Cooper-Part-110:472-472",
+          "Cooper-Part-32:157-157",
+          "Cooper-Part-111:400-401",
+          "Cooper-Part-94:217-217",
+          "Cooper-Part-26:091-091",
+          "Cooper-Part-66:182-182",
+          "Cooper-Part-108:260-260",
+          "Cooper-Part-48:125-125",
+          "Cooper-Part-38:142-142",
+          "Cooper-Part-48:126-126",
+          "Cooper-Part-48:109-109",
+          "Cooper-Part-119:354-354",
+          "Cooper-Part-27:356-357",
+          "Cooper-Part-10:068-068",
+          "Cooper-Part-38:303-303",
+          "Cooper-Part-10:034-034",
+          "Cooper-Part-117:364-364",
+          "Cooper-Part-24:572-572",
+          "Cooper-Part-120:327-327",
+          "Cooper-Part-47:221-222",
+          "Cooper-Part-38:186-186",
+          "Cooper-Part-119:353-353",
+          "Cooper-Part-49:074-077"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22McCoy%22+%22hair+sample%22",
+        "retrieved_utc": "2026-12-03T03:34:16.825011+00:00",
+        "http_status": 200,
+        "bytes": 176,
+        "sha256": "e7491faa8db02d8a8e78ca7cd4f73190bcd70e99e41c47399001c1b75cc8613f",
+        "query": "\"McCoy\" \"hair sample\"",
+        "total": 0,
+        "page_hits": 0,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": []
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22Mc+Coy%22+%22hair+sample%22",
+        "retrieved_utc": "2026-12-03T03:34:16.922847+00:00",
+        "http_status": 200,
+        "bytes": 178,
+        "sha256": "57a6292d03b2f5a646062e6ac50a6e5b1d57bce89c929738f2efa0caf4b7ae10",
+        "query": "\"Mc Coy\" \"hair sample\"",
+        "total": 0,
+        "page_hits": 0,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": []
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22McCoy%22+%22hair+specimens%22",
+        "retrieved_utc": "2026-12-03T03:34:16.955077+00:00",
+        "http_status": 200,
+        "bytes": 182,
+        "sha256": "06ff0295aa0fc6e8dd53653573108d90d2b2185a82017e9954c219387a23c3d2",
+        "query": "\"McCoy\" \"hair specimens\"",
+        "total": 0,
+        "page_hits": 0,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": []
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22MC+COY%22+%22hair+specimens%22",
+        "retrieved_utc": "2026-12-03T03:34:17.096430+00:00",
+        "http_status": 200,
+        "bytes": 184,
+        "sha256": "7dde26cf654ae0440cfb92ba10f4171b33a0079b2bbdd09c3052e51457744ff5",
+        "query": "\"MC COY\" \"hair specimens\"",
+        "total": 0,
+        "page_hits": 0,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": []
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%221A56%22+%22slide%22",
+        "retrieved_utc": "2026-12-03T03:34:17.177407+00:00",
+        "http_status": 200,
+        "bytes": 1580,
+        "sha256": "431b2092b8ff2a41e9adc4306a2042e6c990bb3e31b9f5669722ac781287b3fc",
+        "query": "\"1A56\" \"slide\"",
+        "total": 1,
+        "page_hits": 1,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-52:034-036"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22PC-H3225%22+%22McCoy%22",
+        "retrieved_utc": "2026-12-03T03:34:17.197053+00:00",
+        "http_status": 200,
+        "bytes": 170,
+        "sha256": "fdd7ac73a849a2dde94bf7b67caa83cfb1e5df37d49ff5a57f9a24abbc3352f3",
+        "query": "\"PC-H3225\" \"McCoy\"",
+        "total": 0,
+        "page_hits": 0,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": []
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22hair+samples%22+%22Salt+Lake+City%22",
+        "retrieved_utc": "2026-12-03T03:34:17.350040+00:00",
+        "http_status": 200,
+        "bytes": 196,
+        "sha256": "3035d832560f2a78051722b0a54def53156dfdd6f425a6769bf92fa2261cede8",
+        "query": "\"hair samples\" \"Salt Lake City\"",
+        "total": 0,
+        "page_hits": 0,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": []
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22hair%22+%22major+case%22+%22suspect%22",
+        "retrieved_utc": "2026-12-03T03:34:17.438003+00:00",
+        "http_status": 200,
+        "bytes": 1777,
+        "sha256": "dd502599ccf8cad839f0ba9ce0904c31d2a136eb3cee1dac8a91462a0c510ebd",
+        "query": "\"hair\" \"major case\" \"suspect\"",
+        "total": 1,
+        "page_hits": 1,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-47:221-222"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=1A56",
+        "retrieved_utc": "2026-12-03T03:34:59.853027+00:00",
+        "http_status": 200,
+        "bytes": 4134,
+        "sha256": "ef58655ec8a1301903ed37f315df76756977fa4f1284bd8a0d3f6d9e3005d372",
+        "query": "1A56",
+        "total": 4,
+        "page_hits": 4,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-62:039-039",
+          "Cooper-Part-62:044-044",
+          "Cooper-Part-62:037-037",
+          "Cooper-Part-52:034-036"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%221A-56%22",
+        "retrieved_utc": "2026-12-03T03:34:59.853947+00:00",
+        "http_status": 200,
+        "bytes": 5341,
+        "sha256": "74c805acfd66b7535e47f67d1905ad7240c9875433421abf73afe497ccd420c8",
+        "query": "\"1A-56\"",
+        "total": 5,
+        "page_hits": 5,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-85:244-246",
+          "Cooper-Part-62:010-010",
+          "Cooper-Part-80:351-351",
+          "Cooper-Part-62:042-042"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%221A+56%22",
+        "retrieved_utc": "2026-12-03T03:34:59.854343+00:00",
+        "http_status": 200,
+        "bytes": 5341,
+        "sha256": "221faeb0f2728e3464c0b4bd9787fc21d69161f3c4a8d92c65634a1960005248",
+        "query": "\"1A 56\"",
+        "total": 5,
+        "page_hits": 5,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-85:244-246",
+          "Cooper-Part-62:010-010",
+          "Cooper-Part-80:351-351",
+          "Cooper-Part-62:042-042"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22glass+slide%22",
+        "retrieved_utc": "2026-12-03T03:34:59.854744+00:00",
+        "http_status": 200,
+        "bytes": 7459,
+        "sha256": "b1cd02a11654e50ea88f3c58d1421df3317260de02c4aa1e084cc0c9a97dcdfd",
+        "query": "\"glass slide\"",
+        "total": 5,
+        "page_hits": 5,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-34:141-141",
+          "Cooper-Part-96:112-112",
+          "Cooper-Part-52:034-036"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22glass+microscope+slide%22",
+        "retrieved_utc": "2026-12-03T03:35:00.126726+00:00",
+        "http_status": 200,
+        "bytes": 35573,
+        "sha256": "033a41df1c47f065adacb56e2f75bbddeafdc77e498a63c74231de02c6a8fe60",
+        "query": "\"glass microscope slide\"",
+        "total": 26,
+        "page_hits": 26,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-34:215-215",
+          "Cooper-Part-47:227-228",
+          "Cooper-Part-16:067-067",
+          "Cooper-Part-66:233-234",
+          "Cooper-Part-66:091-091",
+          "Cooper-Part-52:016-017",
+          "Cooper-Part-61:073-073",
+          "Cooper-Part-108:010-010",
+          "Cooper-Part-66:148-149",
+          "Cooper-Part-34:186-187",
+          "Cooper-Part-61:069-069",
+          "Cooper-Part-77:231-232",
+          "Cooper-Part-47:229-229",
+          "Cooper-Part-75:156-157",
+          "Cooper-Part-61:068-068",
+          "Cooper-Part-77:233-233",
+          "Cooper-Part-107:170-171",
+          "Cooper-Part-61:070-070"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22hair%22+%22164-497%22",
+        "retrieved_utc": "2026-12-03T03:35:00.155032+00:00",
+        "http_status": 200,
+        "bytes": 63434,
+        "sha256": "1926df87d00463fad770ac686708bb2927051b11ab9f3afd0351c9f3302f4125",
+        "query": "\"hair\" \"164-497\"",
+        "total": 513,
+        "page_hits": 40,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-34:103-105",
+          "Cooper-Part-54:335-337",
+          "Cooper-Part-91:224-226",
+          "Cooper-Part-108:389-390",
+          "Cooper-Part-59:082-083",
+          "Cooper-Part-68:031-037",
+          "Cooper-Part-62:017-018",
+          "Cooper-Part-53:436-443",
+          "Cooper-Part-64:389-391",
+          "Cooper-Part-54:341-342",
+          "Cooper-Part-16:162-164",
+          "Cooper-Part-56:111-113",
+          "Cooper-Part-102:306-307",
+          "Cooper-Part-14:232-233",
+          "Cooper-Part-16:255-256",
+          "Cooper-Part-58:049-052",
+          "Cooper-Part-17:111-112",
+          "Cooper-Part-56:004-005",
+          "Cooper-Part-55:037-038",
+          "Cooper-Part-54:406-406",
+          "Cooper-Part-60:199-199",
+          "Cooper-Part-60:190-191",
+          "Cooper-Part-112:334-335",
+          "Cooper-Part-15:103-106",
+          "Cooper-Part-58:088-089",
+          "Cooper-Part-17:196-197",
+          "Cooper-Part-54:251-253"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22hair+sample%22+%221A56%22",
+        "retrieved_utc": "2026-12-03T03:35:00.157426+00:00",
+        "http_status": 200,
+        "bytes": 1581,
+        "sha256": "25a2a9137fe0f3146b3be5c09a800ed33e78f75753564120d87e5fd0760cf502",
+        "query": "\"hair sample\" \"1A56\"",
+        "total": 1,
+        "page_hits": 1,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-52:034-036"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22PC-H3225%22",
+        "retrieved_utc": "2026-12-03T03:35:00.287823+00:00",
+        "http_status": 200,
+        "bytes": 8491,
+        "sha256": "f944cfe3811e60eb8abb325b092b13b245464526f32de515f115b6d584c316e6",
+        "query": "\"PC-H3225\"",
+        "total": 5,
+        "page_hits": 5,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-16:066-066",
+          "Cooper-Part-47:227-228",
+          "Cooper-Part-16:067-067",
+          "Cooper-Part-66:233-234"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22hair%22+%22returned%22+%222002%22",
+        "retrieved_utc": "2026-12-03T03:35:00.393600+00:00",
+        "http_status": 200,
+        "bytes": 3499,
+        "sha256": "7438ce0734cc26ac91c594e200e069ef010246d47745a9bb49d796cf9d79fce2",
+        "query": "\"hair\" \"returned\" \"2002\"",
+        "total": 3,
+        "page_hits": 3,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-66:091-091",
+          "Cooper-Part-52:016-017"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22hair%22+%22received%22+%222002%22",
+        "retrieved_utc": "2026-12-03T03:35:00.582206+00:00",
+        "http_status": 200,
+        "bytes": 7172,
+        "sha256": "e7839cc5f1fefc45bad231f47df61ca3e75b64d0396151193b1a21d94e1182ea",
+        "query": "\"hair\" \"received\" \"2002\"",
+        "total": 5,
+        "page_hits": 5,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-66:091-091",
+          "Cooper-Part-52:016-017",
+          "Cooper-Part-52:058-058",
+          "Cooper-Part-52:012-013"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%2240918030%22",
+        "retrieved_utc": "2026-12-03T03:35:00.617930+00:00",
+        "http_status": 200,
+        "bytes": 3256,
+        "sha256": "1a002aba0a16cee8125a10b0bc31b8ee700db31b6280c616a6c75ac1c149858e",
+        "query": "\"40918030\"",
+        "total": 2,
+        "page_hits": 2,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-47:229-229",
+          "Cooper-Part-47:227-228"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22164-497-764%22",
+        "retrieved_utc": "2026-12-03T03:37:17.251331+00:00",
+        "http_status": 200,
+        "bytes": 156,
+        "sha256": "1a2d8dc81dc1133856e1fa47714855279882aa8dafc7ef9ac1b02c731c71ada3",
+        "query": "\"164-497-764\"",
+        "total": 0,
+        "page_hits": 0,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": []
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22497-764%22",
+        "retrieved_utc": "2026-12-03T03:37:17.252053+00:00",
+        "http_status": 200,
+        "bytes": 148,
+        "sha256": "06e785e403be0a4bd670554e2d98aee38e8e36bb6094c257c3b4629392c13dbc",
+        "query": "\"497-764\"",
+        "total": 0,
+        "page_hits": 0,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": []
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22164+497%22+%22764%22",
+        "retrieved_utc": "2026-12-03T03:37:17.252555+00:00",
+        "http_status": 200,
+        "bytes": 1498,
+        "sha256": "5db1f218ba68dacd26993192622856b56fbcb67202416067ab8d144e639eff06",
+        "query": "\"164 497\" \"764\"",
+        "total": 1,
+        "page_hits": 1,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-62:011-011"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22ser+764%22",
+        "retrieved_utc": "2026-12-03T03:37:17.253043+00:00",
+        "http_status": 200,
+        "bytes": 2533,
+        "sha256": "ccbc38cdcd99bab820f75af9894f3cbbcd7ce69c89cdf4d5eca50bfa356f2cca",
+        "query": "\"ser 764\"",
+        "total": 2,
+        "page_hits": 2,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-62:010-010",
+          "Cooper-Part-62:011-011"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%221B%22+%22hair+fibers%22",
+        "retrieved_utc": "2026-12-03T03:37:17.534837+00:00",
+        "http_status": 200,
+        "bytes": 1322,
+        "sha256": "677d41cd0509d557a3ae5d44e7af5c0d4f085fb2c14652601c447ddcdabc22e5",
+        "query": "\"1B\" \"hair fibers\"",
+        "total": 1,
+        "page_hits": 1,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-62:010-010"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%221B%22+%221A56%22",
+        "retrieved_utc": "2026-12-03T03:37:17.540321+00:00",
+        "http_status": 200,
+        "bytes": 156,
+        "sha256": "1898d113d7bb35164a7a7329560f91d9a0c3f66a7d650c30c4136fa2bb03d230",
+        "query": "\"1B\" \"1A56\"",
+        "total": 0,
+        "page_hits": 0,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": []
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%221B%22+%22hair+sample%22",
+        "retrieved_utc": "2026-12-03T03:37:17.579815+00:00",
+        "http_status": 200,
+        "bytes": 12925,
+        "sha256": "f3cebbabf453522ccf323c6f83e5fbefe298c9abe8cc9edd04509bff0ebd0a44",
+        "query": "\"1B\" \"hair sample\"",
+        "total": 9,
+        "page_hits": 9,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-47:227-228",
+          "Cooper-Part-77:163-163",
+          "Cooper-Part-77:275-276",
+          "Cooper-Part-77:277-277",
+          "Cooper-Part-61:069-069",
+          "Cooper-Part-61:068-068",
+          "Cooper-Part-34:186-187",
+          "Cooper-Part-77:206-208",
+          "Cooper-Part-107:170-171"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22hair%22+%228%2F30%2F02%22",
+        "retrieved_utc": "2026-12-03T03:37:17.613180+00:00",
+        "http_status": 200,
+        "bytes": 1311,
+        "sha256": "2cf77d8a3bcced01d648e0a003b35261e6db1460be94f9ac31c9303749ce6e9c",
+        "query": "\"hair\" \"8/30/02\"",
+        "total": 1,
+        "page_hits": 1,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-62:010-010"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%221B%22+%22PC-H3225%22",
+        "retrieved_utc": "2026-12-03T03:37:17.776216+00:00",
+        "http_status": 200,
+        "bytes": 3652,
+        "sha256": "9846e0d33911553a2242a825fef6219fd5426e8a67114f37d145ac0caae94474",
+        "query": "\"1B\" \"PC-H3225\"",
+        "total": 2,
+        "page_hits": 2,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-16:066-066",
+          "Cooper-Part-66:233-234"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%221B%22+%22hair%22+%22Los+Angeles%22",
+        "retrieved_utc": "2026-12-03T03:37:17.829207+00:00",
+        "http_status": 200,
+        "bytes": 6277,
+        "sha256": "56a5ab62c1fa13d3ea7976fddb9e695d77097abe5ff298f582a82227444a7410",
+        "query": "\"1B\" \"hair\" \"Los Angeles\"",
+        "total": 4,
+        "page_hits": 4,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-61:069-069",
+          "Cooper-Part-61:068-068",
+          "Cooper-Part-34:186-187",
+          "Cooper-Part-107:170-171"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22hair%22+%22slide%22+%22evidence%22",
+        "retrieved_utc": "2026-12-03T03:37:47.906479+00:00",
+        "http_status": 200,
+        "bytes": 19729,
+        "sha256": "b95c21736d4bc115a969f2a931abe9fb09059bb9a76268259b4f20e1ecd00bd9",
+        "query": "\"hair\" \"slide\" \"evidence\"",
+        "total": 15,
+        "page_hits": 15,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-78:228-278",
+          "Cooper-Part-95:260-278",
+          "Cooper-Part-76:073-113",
+          "Cooper-Part-66:091-091",
+          "Cooper-Part-52:016-017",
+          "Cooper-Part-47:227-228",
+          "Cooper-Part-110:279-279",
+          "Cooper-Part-77:231-232",
+          "Cooper-Part-112:065-069",
+          "Cooper-Part-52:034-036",
+          "Cooper-Part-77:233-233"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%221B+evidence%22+%22slide%22",
+        "retrieved_utc": "2026-12-03T03:37:47.907136+00:00",
+        "http_status": 200,
+        "bytes": 176,
+        "sha256": "b7c698f4085888856f3da6e090b1cd2de86b9e84c9727bc918268468718b3264",
+        "query": "\"1B evidence\" \"slide\"",
+        "total": 0,
+        "page_hits": 0,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": []
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22hair%22+%22glass+slides%22",
+        "retrieved_utc": "2026-12-03T03:37:47.907546+00:00",
+        "http_status": 200,
+        "bytes": 2604,
+        "sha256": "34a55feae107f8e06ea33ebccd37f55450c3de1a6a66ff3e305357b20ba0cbcd",
+        "query": "\"hair\" \"glass slides\"",
+        "total": 2,
+        "page_hits": 2,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-62:010-010",
+          "Cooper-Part-62:011-011"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%228%2F30%2F02%22+%22evidence%22",
+        "retrieved_utc": "2026-12-03T03:37:47.907985+00:00",
+        "http_status": 200,
+        "bytes": 1333,
+        "sha256": "461bf50468992076d102ce5739aa1b3a7847ab63b5e44161572039c243b53dad",
+        "query": "\"8/30/02\" \"evidence\"",
+        "total": 1,
+        "page_hits": 1,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-62:010-010"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%2208%2F30%2F2002%22+%22evidence%22",
+        "retrieved_utc": "2026-12-03T03:37:48.221860+00:00",
+        "http_status": 200,
+        "bytes": 180,
+        "sha256": "134187cb388fdc8fc7e5d5d989b100ffc1cbc02b81fb3b559dcbf7c4530fb7b0",
+        "query": "\"08/30/2002\" \"evidence\"",
+        "total": 0,
+        "page_hits": 0,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": []
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%2207%2F23%2F2002%22+%22received%22",
+        "retrieved_utc": "2026-12-03T03:37:48.224322+00:00",
+        "http_status": 200,
+        "bytes": 1526,
+        "sha256": "47229a3db16b45524438e311bd7abb5b6ca95265825b2b8026a8cdc5d8b25d31",
+        "query": "\"07/23/2002\" \"received\"",
+        "total": 1,
+        "page_hits": 1,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-52:034-036"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22hair+fibers%22+%22764%22",
+        "retrieved_utc": "2026-12-03T03:37:48.235472+00:00",
+        "http_status": 200,
+        "bytes": 2580,
+        "sha256": "8e620229a7ed89d2f21d80c7417548d375f7e1aef6643eeb83733348d1177136",
+        "query": "\"hair fibers\" \"764\"",
+        "total": 2,
+        "page_hits": 2,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-62:010-010",
+          "Cooper-Part-62:011-011"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%228%2F30%2F2002%22+%22hair%22",
+        "retrieved_utc": "2026-12-03T03:37:48.331785+00:00",
+        "http_status": 200,
+        "bytes": 170,
+        "sha256": "42b7d21d8dbe6bda67849325f49ff7dac1a7d2a7bd30da2330c5f3d571eff903",
+        "query": "\"8/30/2002\" \"hair\"",
+        "total": 0,
+        "page_hits": 0,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": []
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22microscope+slide%22+%22evidence%22",
+        "retrieved_utc": "2026-12-03T03:37:48.482016+00:00",
+        "http_status": 200,
+        "bytes": 7388,
+        "sha256": "2dd1f86b9a4190b2a840532f5968311f6c584eead37d51c09ee8666c42ecbb45",
+        "query": "\"microscope slide\" \"evidence\"",
+        "total": 6,
+        "page_hits": 6,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-66:091-091",
+          "Cooper-Part-52:016-017",
+          "Cooper-Part-47:227-228",
+          "Cooper-Part-77:231-232",
+          "Cooper-Part-77:233-233"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22glass+slide%22+%221B%22",
+        "retrieved_utc": "2026-12-03T03:41:52.819508+00:00",
+        "http_status": 200,
+        "bytes": 170,
+        "sha256": "10849eef70211e1beded95fe6b8f3dc4544c717f64d959f34f4045c1d94000f0",
+        "query": "\"glass slide\" \"1B\"",
+        "total": 0,
+        "page_hits": 0,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": []
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22microscope+slide%22+%221B%22",
+        "retrieved_utc": "2026-12-03T03:41:52.820288+00:00",
+        "http_status": 200,
+        "bytes": 7695,
+        "sha256": "ff8aac9b3fa9931fd3c79a2d01245f28d42f918cd865e33dfa3d14b6b13c69a3",
+        "query": "\"microscope slide\" \"1B\"",
+        "total": 5,
+        "page_hits": 5,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-47:227-228",
+          "Cooper-Part-61:069-069",
+          "Cooper-Part-61:068-068",
+          "Cooper-Part-34:186-187",
+          "Cooper-Part-107:170-171"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22slide%22+%22barcode%22",
+        "retrieved_utc": "2026-12-03T03:41:52.820751+00:00",
+        "http_status": 200,
+        "bytes": 168,
+        "sha256": "deb4e2656161c0fab206af33fdae0d16e1ea31b383ceb19dd0b360a98e2dadc4",
+        "query": "\"slide\" \"barcode\"",
+        "total": 0,
+        "page_hits": 0,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": []
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22hair%22+%22evidence+control%22",
+        "retrieved_utc": "2026-12-03T03:41:52.821145+00:00",
+        "http_status": 200,
+        "bytes": 8030,
+        "sha256": "243373a60d5f5625b46f0ccb3c1e093f0eef4e5aa11cbe6f462c99628f696fe5",
+        "query": "\"hair\" \"evidence control\"",
+        "total": 6,
+        "page_hits": 6,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-77:206-208",
+          "Cooper-Part-77:220-222",
+          "Cooper-Part-77:211-211",
+          "Cooper-Part-77:223-223",
+          "Cooper-Part-77:199-200"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%221B%22+%22hair+slide%22",
+        "retrieved_utc": "2026-12-03T03:41:53.208622+00:00",
+        "http_status": 200,
+        "bytes": 168,
+        "sha256": "c17db8181c7957f4acef03fbc88ead2284b00ff9d6f0788fbd9b3f9af8053095",
+        "query": "\"1B\" \"hair slide\"",
+        "total": 0,
+        "page_hits": 0,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": []
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22164-497%22+%221B%22+%22hair%22",
+        "retrieved_utc": "2026-12-03T03:41:53.221957+00:00",
+        "http_status": 200,
+        "bytes": 180,
+        "sha256": "a31756725c6176f8090ebe07d650866a50bf1e32b734c76544575a04daff4475",
+        "query": "\"164-497\" \"1B\" \"hair\"",
+        "total": 0,
+        "page_hits": 0,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": []
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%22764%22+%221B%22+%22hair%22",
+        "retrieved_utc": "2026-12-03T03:41:53.223629+00:00",
+        "http_status": 200,
+        "bytes": 1350,
+        "sha256": "c1b86e551c3ec4df7ca08304a3380ac9b692d405f58248e9932af08fd7b30b7f",
+        "query": "\"764\" \"1B\" \"hair\"",
+        "total": 1,
+        "page_hits": 1,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": [
+          "Cooper-Part-62:010-010"
+        ]
+      },
+      {
+        "url": "https://cooper.theunsolved.net/api/search?q=%221A56%22+%22receipt%22",
+        "retrieved_utc": "2026-12-03T03:41:53.363235+00:00",
+        "http_status": 200,
+        "bytes": 166,
+        "sha256": "4288eed878dacf60923ef7e938479b24f4fd3a63b276bedf438b9e10ce407fa8",
+        "query": "\"1A56\" \"receipt\"",
+        "total": 0,
+        "page_hits": 0,
+        "offset": 0,
+        "limit": 40,
+        "returned_document_ids": []
+      }
+    ]
+  }
+}

@@ -2,7 +2,11 @@
 
 An independent investigation of the published particle data from D. B. Cooper's tie. The project preserves source evidence, reproduces table-level findings, and develops tests that can distinguish competing material explanations.
 
-**Current milestone — Audit 006 locates the microscope frames needed to test both leading candidates.**
+**Current milestone — Audit 007 traces the McCoy eyewitness evidence and an aircraft-seat hair slide.**
+
+On April 12, 1972, the FBI reported that none of nine witnesses identified McCoy from his photograph. All three flight attendants shown a photo series were quite certain he was a different man. Two Seattle witnesses saw a strong likeness and would not eliminate him. A separate records trail leads to an August 30, 2002 entry transferring Los Angeles exhibit **1A56** to **1B evidence**. Its 1974 cross-reference covers both the questioned seat-towel slide and a comparison sample. The receiving inventory and original labels could distinguish them. Cooper's identity remains unresolved. [McCoy evidence review](docs/AUDIT-007.md) · [Slide records and unsent request](docs/hair-slide-007.md) · [34 source pages and verification](results/audit-007/VALIDATION.md)
+
+**Tie microscopy — Audit 006 locates the frames needed to test both leading candidates.**
 
 The two later detections are in S2 field **1494**. The three neighboring particles common to both placements span legacy field **19**, MAGFIELD# **73–74**, and S2 fields **1494–1495**. A scan of all six released workbooks found no embedded microscope image or acquisition link. The field appendix gives exact rows and coordinates for the custodian. [Audit 006 and unsent field appendix](docs/AUDIT-006.md) · [Verification and reproduction](results/audit-006/VALIDATION.md)
 
@@ -54,6 +58,9 @@ See [Audit 004](docs/AUDIT-004.md), the [complete candidate dossier](results/aud
 | [`docs/AUDIT-006.md`](docs/AUDIT-006.md) | Original-image field locators and public workbook asset inventory |
 | [`docs/parachute-006.md`](docs/parachute-006.md) | Reno exhibit inventory, identification-card photos and outstanding transfer records |
 | [`results/audit-006/`](results/audit-006/) | Workbook inventory, raw field locators, three FBI scan pages and verification |
+| [`docs/AUDIT-007.md`](docs/AUDIT-007.md) | Contemporary McCoy photo comparisons, prints, clothing and flight-day whereabouts |
+| [`docs/hair-slide-007.md`](docs/hair-slide-007.md) | Seat-towel slide, 1974 lab routing, 2002 transfer to 1B evidence and unsent request |
+| [`results/audit-007/`](results/audit-007/) | Two FBI reading copies, volume hashes, public search records and validation |
 | [`docs/RESEARCH-LOG.md`](docs/RESEARCH-LOG.md) | Completed work and next evidence milestone |
 
 ## Reproduce the analysis
@@ -181,6 +188,18 @@ diff -r results/audit-006/workbook-run runs/workbook-assets-replay
 ```
 
 The [validation record](results/audit-006/VALIDATION.md) includes the independent locator checks and instructions for rebuilding the historical PDF extract.
+
+### Audit 007 historical records
+
+From the Python environment above, rebuild the two reading copies from the twelve public FBI volumes. The first run downloads 334 MB. Each output page is checked against its source scan using a second PDF engine.
+
+```bash
+python -m pip install pypdf==6.21.4 PyMuPDF==1.26.6
+PYTHONPATH=src python research/audit007_records.py --cache runs/vault-007 --output runs/records-007
+diff -r results/audit-007/record-run runs/records-007
+```
+
+The [source register](results/audit-007/sources.json) gives the original Vault part, PDF page, printed identifier and archive URL for each scan. The [validation record](results/audit-007/VALIDATION.md) explains search coverage and missing records.
 
 ## Interpretation rules
 

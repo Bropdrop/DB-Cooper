@@ -1,0 +1,407 @@
+{
+  "scope": "Second search on December 3, 2026 for an explicit 1B successor, including property-form terminology. Same discovery provider and limitations as sources.json. A number or word in an index title alone cannot cross-reference the exhibits.",
+  "queries": [
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22file%22+%221A56%22",
+      "retrieved_utc": "2026-12-03T03:48:00.831284+00:00",
+      "http_status": 200,
+      "bytes": 2612,
+      "sha256": "412e583b50c2f2af99ea0833dcbf1689bd21fb98a436b028a17bc29238f4287f",
+      "query": "\"file\" \"1A56\"",
+      "offset": 0,
+      "limit": 40,
+      "total": 2,
+      "page_hits": 2,
+      "returned_document_ids": [
+        "Cooper-Part-62:037-037",
+        "Cooper-Part-52:034-036"
+      ]
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%2208%2F30%2F2002%22+NORJAK",
+      "retrieved_utc": "2026-12-03T03:48:00.832206+00:00",
+      "http_status": 200,
+      "bytes": 168,
+      "sha256": "3e22398e3d706e2171aa8fb5a4488905c6d0920c98db4f8c790208a982f93f30",
+      "query": "\"08/30/2002\" NORJAK",
+      "offset": 0,
+      "limit": 40,
+      "total": 0,
+      "page_hits": 0,
+      "returned_document_ids": []
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%228%2F30%2F02%22+%221B%22",
+      "retrieved_utc": "2026-12-03T03:48:00.832622+00:00",
+      "http_status": 200,
+      "bytes": 1321,
+      "sha256": "5525edfee5bdcb6665280f0d6839126af3797987c85c75a1d2d420dda64add37",
+      "query": "\"8/30/02\" \"1B\"",
+      "offset": 0,
+      "limit": 40,
+      "total": 1,
+      "page_hits": 1,
+      "returned_document_ids": [
+        "Cooper-Part-62:010-010"
+      ]
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22glass%22+%22FD-192%22",
+      "retrieved_utc": "2026-12-03T03:48:00.833044+00:00",
+      "http_status": 200,
+      "bytes": 166,
+      "sha256": "0e77e4ab3d344f2454395290b5b7cdcbef17fdb5e9d2f256d1cde7b70031ad7b",
+      "query": "\"glass\" \"FD-192\"",
+      "offset": 0,
+      "limit": 40,
+      "total": 0,
+      "page_hits": 0,
+      "returned_document_ids": []
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22microscope%22+%22FD-192%22",
+      "retrieved_utc": "2026-12-03T03:48:01.249162+00:00",
+      "http_status": 200,
+      "bytes": 176,
+      "sha256": "ba28739b1a6761faae7816d7a82ed1c2cafa235ce57a9c0211ce06388cd4ab51",
+      "query": "\"microscope\" \"FD-192\"",
+      "offset": 0,
+      "limit": 40,
+      "total": 0,
+      "page_hits": 0,
+      "returned_document_ids": []
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22microscope%22+%22FD-340%22",
+      "retrieved_utc": "2026-12-03T03:48:01.252523+00:00",
+      "http_status": 200,
+      "bytes": 176,
+      "sha256": "f439eefd2e2050cbd1f456697c703c53dc3cd9974834b75984c971247d4b64f6",
+      "query": "\"microscope\" \"FD-340\"",
+      "offset": 0,
+      "limit": 40,
+      "total": 0,
+      "page_hits": 0,
+      "returned_document_ids": []
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22microscope%22+%22property+received%22",
+      "retrieved_utc": "2026-12-03T03:48:01.262587+00:00",
+      "http_status": 200,
+      "bytes": 198,
+      "sha256": "4be5b24751e93b63223f57cc07358bbb92d0b41269faceb3cb01fcc524349824",
+      "query": "\"microscope\" \"property received\"",
+      "offset": 0,
+      "limit": 40,
+      "total": 0,
+      "page_hits": 0,
+      "returned_document_ids": []
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22hair%22+%22Seattle%22+%22FD-192%22",
+      "retrieved_utc": "2026-12-03T03:48:01.290566+00:00",
+      "http_status": 200,
+      "bytes": 5697,
+      "sha256": "9b8771b426a6799a5976443f25e3234dccc27f54beebc2836c566a8986d36596",
+      "query": "\"hair\" \"Seattle\" \"FD-192\"",
+      "offset": 0,
+      "limit": 40,
+      "total": 4,
+      "page_hits": 4,
+      "returned_document_ids": [
+        "Cooper-Part-52:220-220",
+        "Cooper-Part-52:221-221",
+        "Cooper-Part-77:283-285",
+        "Cooper-Part-77:286-286"
+      ]
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%221A-56%22+%22evidence%22",
+      "retrieved_utc": "2026-12-03T03:48:01.558243+00:00",
+      "http_status": 200,
+      "bytes": 2431,
+      "sha256": "b9a0e7151b78f47f676115e7b9a46d9898df48897eba0887569c3c1e539c05b6",
+      "query": "\"1A-56\" \"evidence\"",
+      "offset": 0,
+      "limit": 40,
+      "total": 2,
+      "page_hits": 2,
+      "returned_document_ids": [
+        "Cooper-Part-62:010-010",
+        "Cooper-Part-85:244-246"
+      ]
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%221-B%22+%22glass+slide%22",
+      "retrieved_utc": "2026-12-03T03:48:01.561456+00:00",
+      "http_status": 200,
+      "bytes": 172,
+      "sha256": "1cdd68a346ed9619fd49af74fd81ca6dc686de2eb7c24a1a9da5321aa16a53a0",
+      "query": "\"1-B\" \"glass slide\"",
+      "offset": 0,
+      "limit": 40,
+      "total": 0,
+      "page_hits": 0,
+      "returned_document_ids": []
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22hair%22+%221B%22+%22Seattle%22+%222002%22",
+      "retrieved_utc": "2026-12-03T03:48:01.625514+00:00",
+      "http_status": 200,
+      "bytes": 198,
+      "sha256": "51279a58571fcce1fbf0cbe74b054f84aa7d841a5a6f9c2dac12b8f941177c65",
+      "query": "\"hair\" \"1B\" \"Seattle\" \"2002\"",
+      "offset": 0,
+      "limit": 40,
+      "total": 0,
+      "page_hits": 0,
+      "returned_document_ids": []
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22bulky+exhibit%22+%22hair%22+%22slide%22",
+      "retrieved_utc": "2026-12-03T03:48:01.668711+00:00",
+      "http_status": 200,
+      "bytes": 198,
+      "sha256": "1a3becc52661ed36ca06d95757da4f60ce4221f30c4036b2e938520fd65696bf",
+      "query": "\"bulky exhibit\" \"hair\" \"slide\"",
+      "offset": 0,
+      "limit": 40,
+      "total": 0,
+      "page_hits": 0,
+      "returned_document_ids": []
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%221A56%22+%22transferred%22",
+      "retrieved_utc": "2026-12-03T03:48:01.860659+00:00",
+      "http_status": 200,
+      "bytes": 174,
+      "sha256": "feed5006561ea3e75f124b317150401ebd9fe3a6686412d37f5ea1beeac71918",
+      "query": "\"1A56\" \"transferred\"",
+      "offset": 0,
+      "limit": 40,
+      "total": 0,
+      "page_hits": 0,
+      "returned_document_ids": []
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22evidence%22&year=2002&office=Seattle&limit=100",
+      "retrieved_utc": "2026-12-03T03:49:37.924163+00:00",
+      "http_status": 200,
+      "bytes": 9503,
+      "sha256": "e10a6c1a46e0bcde24053290e208103295bbe0d993dedb31c927cd4eaacb43fc",
+      "query": "\"evidence\"",
+      "filters": {
+        "type": "",
+        "year": "2002",
+        "office": "Seattle"
+      },
+      "offset": 0,
+      "limit": 40,
+      "total": 8,
+      "page_hits": 8,
+      "returned_document_ids": [
+        "Cooper-Part-52:046-046",
+        "Cooper-Part-66:091-091",
+        "Cooper-Part-52:016-017",
+        "Cooper-Part-90:011-011",
+        "Cooper-Part-62:010-010",
+        "Cooper-Part-52:049-050"
+      ]
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22property%22&year=2002&office=Seattle&limit=100",
+      "retrieved_utc": "2026-12-03T03:49:37.925117+00:00",
+      "http_status": 200,
+      "bytes": 161,
+      "sha256": "7f12acf250729672f8760a9297461498d38ac89cfbd22edae2212ee0175ef719",
+      "query": "\"property\"",
+      "filters": {
+        "type": "",
+        "year": "2002",
+        "office": "Seattle"
+      },
+      "offset": 0,
+      "limit": 40,
+      "total": 0,
+      "page_hits": 0,
+      "returned_document_ids": []
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%221B%22&year=2002&office=&limit=100",
+      "retrieved_utc": "2026-12-03T03:49:37.925819+00:00",
+      "http_status": 200,
+      "bytes": 2830,
+      "sha256": "b021e699514f28f28dd2c36c82f5fbc69c7ef0fc663417909789d8b0c0a1428f",
+      "query": "\"1B\"",
+      "filters": {
+        "type": "",
+        "year": "2002",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "total": 2,
+      "page_hits": 2,
+      "returned_document_ids": [
+        "Cooper-Part-62:010-010",
+        "Cooper-Part-52:046-046"
+      ]
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22glass%22&year=2002&office=&limit=100",
+      "retrieved_utc": "2026-12-03T03:49:37.926333+00:00",
+      "http_status": 200,
+      "bytes": 5919,
+      "sha256": "1d8124c1644a3d05e8d4c248d63ab7c087d9238d554617da9f441f486af5ef7d",
+      "query": "\"glass\"",
+      "filters": {
+        "type": "",
+        "year": "2002",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "total": 5,
+      "page_hits": 5,
+      "returned_document_ids": [
+        "Cooper-Part-62:010-010",
+        "Cooper-Part-66:091-091",
+        "Cooper-Part-52:016-017",
+        "Cooper-Part-52:034-036"
+      ]
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22evidence+control%22&year=2002&office=&limit=100",
+      "retrieved_utc": "2026-12-03T03:49:38.705609+00:00",
+      "http_status": 200,
+      "bytes": 9663,
+      "sha256": "d7765d7d13075cdf9c35521ed5b04156c3780a76dd8c191151d3a0d56fee7efe",
+      "query": "\"evidence control\"",
+      "filters": {
+        "type": "",
+        "year": "2002",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "total": 7,
+      "page_hits": 7,
+      "returned_document_ids": [
+        "Cooper-Part-52:046-046",
+        "Cooper-Part-52:037-037",
+        "Cooper-Part-52:034-036"
+      ]
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22receipt%22&year=2002&office=Seattle&limit=100",
+      "retrieved_utc": "2026-12-03T03:49:38.706126+00:00",
+      "http_status": 200,
+      "bytes": 1094,
+      "sha256": "abea795b77da08db9024da5702ad9fa87b46838aa4c94bd78af2e79c5d31ac91",
+      "query": "\"receipt\"",
+      "filters": {
+        "type": "",
+        "year": "2002",
+        "office": "Seattle"
+      },
+      "offset": 0,
+      "limit": 40,
+      "total": 1,
+      "page_hits": 1,
+      "returned_document_ids": [
+        "Cooper-Part-90:011-011"
+      ]
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22hair%22&year=2002&office=&limit=100",
+      "retrieved_utc": "2026-12-03T03:49:38.826522+00:00",
+      "http_status": 200,
+      "bytes": 9429,
+      "sha256": "10c6197ca4579308ec511fbc77f5739142ee4650d4e0ece45a46eafbecae9497",
+      "query": "\"hair\"",
+      "filters": {
+        "type": "",
+        "year": "2002",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "total": 7,
+      "page_hits": 7,
+      "returned_document_ids": [
+        "Cooper-Part-62:010-010",
+        "Cooper-Part-52:034-036",
+        "Cooper-Part-66:091-091",
+        "Cooper-Part-52:016-017",
+        "Cooper-Part-52:012-013",
+        "Cooper-Part-52:058-058"
+      ]
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%221A%22&year=2002&office=Los+Angeles&limit=100",
+      "retrieved_utc": "2026-12-03T03:49:38.860465+00:00",
+      "http_status": 200,
+      "bytes": 6125,
+      "sha256": "67bce45dd85642c1b3e1f5d4d17bee0b88b8448cdfe73ccae2e6c15282647871",
+      "query": "\"1A\"",
+      "filters": {
+        "type": "",
+        "year": "2002",
+        "office": "Los Angeles"
+      },
+      "offset": 0,
+      "limit": 40,
+      "total": 5,
+      "page_hits": 5,
+      "returned_document_ids": [
+        "Cooper-Part-52:034-036",
+        "Cooper-Part-52:037-037"
+      ]
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22FD-192%22&year=2002&office=&limit=100",
+      "retrieved_utc": "2026-12-03T03:49:39.053952+00:00",
+      "http_status": 200,
+      "bytes": 150,
+      "sha256": "22ca9836a6b2867695cd2717a47181c6969b7e67c3bc4d2804107026acf9ae3c",
+      "query": "\"FD-192\"",
+      "filters": {
+        "type": "",
+        "year": "2002",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "total": 0,
+      "page_hits": 0,
+      "returned_document_ids": []
+    }
+  ],
+  "original_pages_checked": {
+    "vault_part": 52,
+    "source_sha256": "e8e6d4f101107e44243b17a02613e629785339178a5973c3251b2107809cada3",
+    "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2052/at_download/file",
+    "pages": [
+      {
+        "source_page": 37,
+        "printed_id": "DB Cooper-21638",
+        "finding": "Duplicate July 23 Los Angeles cover communication for the files forwarded to Seattle."
+      },
+      {
+        "source_page": 46,
+        "printed_id": "DB Cooper-21649",
+        "finding": "September 26, 2002 Seattle Evidence Control Center memo on a different Omaha submission consisting of a skull, bone and rock. Explicitly describes a search for a 1B number and entry in ACS."
+      },
+      {
+        "source_page": 220,
+        "printed_id": "DB Cooper-21892",
+        "finding": "Seattle 1B28 describes a hair brush acquired August 21, 2006 and entered August 30, 2006."
+      },
+      {
+        "source_page": 221,
+        "printed_id": "DB Cooper-21893",
+        "finding": "Seattle 1B27 describes hair samples acquired August 21, 2006 and entered August 30, 2006. The source and part of the description are redacted. No 1A56, serial 764, 1971 lab number or slide is listed."
+      }
+    ]
+  }
+}

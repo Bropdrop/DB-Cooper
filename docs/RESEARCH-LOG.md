@@ -74,6 +74,18 @@ Examined every package member of all six locked workbooks and searched all 44 wo
 
 The December 21, 1971 property inventory and the Seattle case report record **226 and 60-9707 together** for the back parachute recovered at Reno. The officer's description of 226 as a type and 9/57 as a serial differs from the photographed identification card presented by Hayden in 2011, which places 226 under serial and September 1957 under date of manufacture. The Reno aircraft-search account and the inventory disagree about the maker associated with 60-9707. The evidence supplies no verified serial for the missing rig or the modern find. [Historical pages and photographs](parachute-006.md)
 
-## Next evidence milestone
+## Next evidence milestone after Audit 006
 
 The first tie comparison requires the original legacy 19/74 and S2 1494/1 frames, followed by the adjacent frames for the third common landmark. Match neighboring features with the target masked and use the scale and segmentation records to determine whether the leading detections resolve separately. The acquisition-indexed S1 spectrum remains necessary for the chemical question. For the parachute, the missing Steinthal card and historical release and accession records could test the Reno-to-Hayden chain. The modern claim separately requires the dated Richmond intake and return documents and component identifiers. The request packet remains unsent.
+
+## 2026-12-03 — Audit 007
+
+Checked remote `main` at `acbda16887dc4dcb7366b8b2ed17b53d727a1db2` before advancing the identity inquiry. The April 12, 1972 Seattle summary counted nine witnesses who had seen McCoy's photo and no positive identifications. All three flight attendants in the Minneapolis report distinguished him from Cooper. Two Seattle witnesses reported a strong likeness. An April 27 latent-print message reports a nonmatch to McCoy without identifying the donor of the compared impressions. Dated records of class attendance and Thanksgiving activities fall on either side of the flight, and the family interviews describe a similar tie and clasp. No individual is identified by this evidence. [McCoy evidence review](AUDIT-007.md) · [19-page reading copy](../results/audit-007/record-run/mccoy-records.pdf)
+
+Traced the proposed McCoy hair comparison to an April 1972 Seattle memo. No corresponding accession or result naming McCoy was located. A 1974 report distinguishes the slide containing hairs from the Q2 towel from known K7 hairs. The 1984 lab report records the seat slide arriving from Las Vegas. July 2002 Los Angeles correspondence identified its volume 6, 1A56 as a possible match. An August 30 charge-out records a transfer of that exhibit to 1B evidence. Its cross-reference to serial 764 leads to a transmittal that lists both Q2 and K7. Two 2006 Seattle property cards for hair samples and a hairbrush carry no cross-reference to this transfer. [Slide chronology and unsent request](hair-slide-007.md) · [15-page reading copy](../results/audit-007/record-run/hair-records.pdf)
+
+Two runs, including one with an empty download cache, produced byte-identical reading copies and manifests. All 34 pages matched the grayscale renderings of the official originals. All 50 existing tests passed. No outside correspondence was sent. [Sources, searches and verification](../results/audit-007/VALIDATION.md)
+
+## Next evidence milestone after Audit 007
+
+Locate the 1B property entry for **LA 164-497, volume 6, 1A56**, the August 30, 2002 transfer and the linked labels. Test each label against the 1971 **PC-H3225 MC / Q2** and 1974 **K7** descriptions. For the proposed McCoy comparison, look for a known-sample accession and signed examination result. The microscope-frame and parachute records specified after Audit 006 remain open on their respective investigations.
