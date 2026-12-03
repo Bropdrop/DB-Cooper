@@ -1,0 +1,306 @@
+{
+  "review_utc": "2026-12-03",
+  "FBI_pages": [
+    {
+      "identifier": "DB Cooper-7109",
+      "source_page_1_based": 64,
+      "extract_page_1_based": 1,
+      "description": "Aircraft search, dated November 26 with November 24 on-location entry.",
+      "full_volume": {
+        "url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-skyjacking-part-112.pdf/at_download/file",
+        "requested_utc": "2026-12-03T02:40:50.442753+00:00",
+        "final_url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-skyjacking-part-112.pdf/at_download/file",
+        "content_type": "application/pdf",
+        "bytes": 24950082,
+        "sha256": "fd87a4e5269afde2ce598332c5e1eaea1611232ccb8ab2c9ae3009ff0cb679ce",
+        "status": 200
+      },
+      "grayscale_144dpi": {
+        "width": 1198,
+        "height": 1554,
+        "pixel_sha256": "199db992df4a22e6f7d4a4e9eee84c16ce988c654655d4637d6cdef656a76d3a"
+      }
+    },
+    {
+      "identifier": "DB Cooper-26940",
+      "source_page_1_based": 130,
+      "extract_page_1_based": 2,
+      "description": "FD-192 bulky exhibit inventory dated December 21, 1971.",
+      "full_volume": {
+        "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2064/at_download/file",
+        "requested_utc": "2026-12-03T02:39:35.303897+00:00",
+        "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2064/at_download/file",
+        "content_type": "application/pdf",
+        "bytes": 22249154,
+        "sha256": "06e3028132b20f8642579f03ecd0d2b3d92008516cdb96c55aa5025a3e137ec3",
+        "status": 200
+      },
+      "grayscale_144dpi": {
+        "width": 1164,
+        "height": 1528,
+        "pixel_sha256": "9a16256ae3cfaae161bba49020a3c2e15ec6145a2a6cf67e2532851255d6019f"
+      }
+    },
+    {
+      "identifier": "DB Cooper-606",
+      "source_page_1_based": 298,
+      "extract_page_1_based": 3,
+      "description": "Seattle case report, printed page 312, sections E and F.",
+      "full_volume": {
+        "url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-part-110/at_download/file",
+        "requested_utc": "2026-12-03T02:34:34.261617+00:00",
+        "final_url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-part-110/at_download/file",
+        "content_type": "application/pdf",
+        "bytes": 40387001,
+        "sha256": "3b0473ccd839c9a6ff5c79463528d8d2e2717f4e1e88b941b1eb9eac9098c5d5",
+        "status": 200
+      },
+      "grayscale_144dpi": {
+        "width": 1200,
+        "height": 1562,
+        "pixel_sha256": "cf499ef169c6c241fcf2070fc6487ba8004a17ba7762e7ff10cf8f1e860e4f2f"
+      }
+    }
+  ],
+  "extract": {
+    "file": "reno-pages.pdf",
+    "sha256": "f509d574d68b1f99e094aa750c965219515caf781d80cefa9715a36d1866db0d",
+    "bytes": 221904,
+    "construction": "pypdf 6.21.4 PdfWriter(), add_page for each source PDF page in listed order; write to a new binary file. No added metadata.",
+    "visual_check": "Compared source and extract pixel bytes with PyMuPDF 1.26.6 at 2x, grayscale, alpha=False."
+  },
+  "public_sources": [
+    {
+      "description": "Bruce A. Smith inspection report and original image links, published October 25, 2011.",
+      "url": "https://themountainnewswa.net/2011/10/25/db-cooper-case-heats-up-again-with-controversy-over-parachutes/",
+      "requested_utc": "2026-12-03T03:05:14.671580+00:00",
+      "status": 200,
+      "final_url": "https://themountainnewswa.net/2011/10/25/db-cooper-case-heats-up-again-with-controversy-over-parachutes/",
+      "bytes": 209999,
+      "sha256": "af908f0044ef9491642a10eeabd498557cbc7e46a4557a2b3f4173238819ca0c",
+      "content_type": "text/html"
+    },
+    {
+      "description": "Identification card in the published 2011 Hayden inspection.",
+      "url": "https://themountainnewswa.net/wp-content/uploads/2011/10/dbc-parachutes-hayden-card-pararchute-identification-4.jpg",
+      "requested_utc": "2026-12-03T03:05:14.672679+00:00",
+      "status": 200,
+      "final_url": "https://themountainnewswa.net/wp-content/uploads/2011/10/dbc-parachutes-hayden-card-pararchute-identification-4.jpg",
+      "bytes": 998803,
+      "sha256": "f9d1c354ab47e5bd764588a79ee4ed72c666504fa8cc699062b34cd5bd68fedd",
+      "content_type": "image/jpeg",
+      "pixel_dimensions": [
+        2592,
+        1944
+      ]
+    },
+    {
+      "description": "Packing record in the published 2011 Hayden inspection.",
+      "url": "https://themountainnewswa.net/wp-content/uploads/2011/10/dbc-parachutes-hayden-rigging-card-cossey-signature-3.jpg",
+      "requested_utc": "2026-12-03T03:05:14.673149+00:00",
+      "status": 200,
+      "final_url": "https://themountainnewswa.net/wp-content/uploads/2011/10/dbc-parachutes-hayden-rigging-card-cossey-signature-3.jpg",
+      "bytes": 1028624,
+      "sha256": "b9e3fa660ed519cba808922c6314057841c772c153f96ddbf96b38079d28e986",
+      "content_type": "image/jpeg",
+      "pixel_dimensions": [
+        2592,
+        1944
+      ]
+    },
+    {
+      "description": "Sewn Pioneer Quick Fit harness label in the published 2011 Hayden inspection.",
+      "url": "https://themountainnewswa.net/wp-content/uploads/2011/10/dbc-parachutes-hayden-label-pioneer-manuf-31.jpg",
+      "requested_utc": "2026-12-03T03:08:43.191566+00:00",
+      "status": 200,
+      "final_url": "https://themountainnewswa.net/wp-content/uploads/2011/10/dbc-parachutes-hayden-label-pioneer-manuf-31.jpg",
+      "bytes": 1508282,
+      "sha256": "fdc814c82712d3db24aa068705fa9ef49fad9d8258f859159f645fc12fccc828",
+      "content_type": "image/jpeg",
+      "pixel_dimensions": [
+        2592,
+        1944
+      ]
+    },
+    {
+      "description": "Follow-up discussion. Later narrative and comments are leads only.",
+      "url": "https://themountainnewswa.net/2021/07/29/db-cooper-fbi-documentation-on-the-parachutes-gets-another-review/",
+      "requested_utc": "2026-12-03T03:05:14.673602+00:00",
+      "status": 200,
+      "final_url": "https://themountainnewswa.net/2021/07/29/db-cooper-fbi-documentation-on-the-parachutes-gets-another-review/",
+      "bytes": 325547,
+      "sha256": "e7a3ea6e4dcdde8ba975e83362dae9061617686c116b3f5b0d4a204d6132fa1f",
+      "content_type": "text/html"
+    },
+    {
+      "description": "Subsequent blog discussion, including reader comments. No primary voucher located in it.",
+      "url": "https://themountainnewswa.net/2021/11/24/db-cooper-and-me-are-swimming-upstream-at-amazon/",
+      "requested_utc": "2026-12-03T03:12:28.811378+00:00",
+      "status": 200,
+      "final_url": "https://themountainnewswa.net/2021/11/24/db-cooper-and-me-are-swimming-upstream-at-amazon/",
+      "bytes": 255128,
+      "sha256": "c1d0fbcc469fde5fba5a7290f13dc1865a78cc92b4eb48035472043c49f176fc",
+      "content_type": "text/html"
+    },
+    {
+      "description": "Public museum interview transcript about the exhibition. No parachute packing record located.",
+      "url": "https://wshs-collections.s3.us-west-2.amazonaws.com/2013.5.5.2.pdf",
+      "requested_utc": "2026-12-03T03:14:43.837209+00:00",
+      "status": 200,
+      "final_url": "https://wshs-collections.s3.us-west-2.amazonaws.com/2013.5.5.2.pdf",
+      "bytes": 80180,
+      "sha256": "f49fa5042127df51d301122d18890507a013ce415e314b5c80b98be406800c62",
+      "content_type": "application/pdf"
+    },
+    {
+      "description": "Library of Congress guide linking the museum collections search.",
+      "url": "https://guides.loc.gov/washington-state-guide/external-websites",
+      "requested_utc": "2026-12-03T03:13:35.957989+00:00",
+      "status": 200,
+      "final_url": "https://guides.loc.gov/washington-state-guide/external-websites",
+      "bytes": 49915,
+      "sha256": "7f8b2d623434d8accbba92eac7a316ae6dc3be91619cfed0e7bfc1d08b2a1ae2",
+      "content_type": "text/html"
+    },
+    {
+      "description": "Museum collection search landing page inaccessible on direct retrieval.",
+      "url": "https://www.washingtonhistory.org/research/collections-search/",
+      "requested_utc": "2026-12-03T03:12:28.812111+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "description": "Forum lead returned 404 on direct retrieval. Original FBI form obtained through the searchable index.",
+      "url": "https://www.thedbcooperforum.com/db-cooper/clues-documents-and-evidence-about-the-case/7515/",
+      "requested_utc": "2026-12-03T03:05:14.674493+00:00",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "description": "Syndicated museum-caption page returned 402 on direct retrieval. No accession record verified here.",
+      "url": "https://www.mrt.com/local/seattle-history/article/47-years-on-The-hunt-for-D-B-Cooper-never-ends-13413034.php",
+      "requested_utc": "2026-12-03T03:13:35.959111+00:00",
+      "error": "HTTP Error 402: Payment Required"
+    },
+    {
+      "description": "January 31, 2021 blog article contrasting the two numbers.",
+      "url": "https://themountainnewswa.net/2021/01/31/db-cooper-parachute-conundrum-still-unresolved/",
+      "requested_utc": "2026-12-03T02:39:35.305425+00:00",
+      "final_url": "https://themountainnewswa.net/2021/01/31/db-cooper-parachute-conundrum-still-unresolved/",
+      "content_type": "text/html",
+      "bytes": 158158,
+      "sha256": "e296f37148782bf4590cf96c92e2e8c09a1f3b6e9dc17d1c9378fb81869892b2",
+      "status": 200
+    }
+  ],
+  "index_queries": [
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=Steinthal",
+      "requested_utc": "2026-12-03T03:09:19.586194+00:00",
+      "status": 200,
+      "final_url": "https://cooper.theunsolved.net/api/search?q=Steinthal",
+      "bytes": 4227,
+      "sha256": "ff27f57c3ae76ffd18d5d41674261a02e3a67adec311002292cf96389136de0a",
+      "content_type": "application/json",
+      "query": "Steinthal",
+      "raw_page_hits": 3,
+      "result_groups_returned": 2
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=60-9707",
+      "requested_utc": "2026-12-03T03:09:19.586843+00:00",
+      "status": 200,
+      "final_url": "https://cooper.theunsolved.net/api/search?q=60-9707",
+      "bytes": 15572,
+      "sha256": "987b0726331a6933d654e017b3798532f8a5c75e3272201d58088fe458db6b8f",
+      "content_type": "application/json",
+      "query": "60-9707",
+      "raw_page_hits": 10,
+      "result_groups_returned": 5
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=inspection+and+packing+data",
+      "requested_utc": "2026-12-03T03:09:19.587296+00:00",
+      "status": 200,
+      "final_url": "https://cooper.theunsolved.net/api/search?q=inspection+and+packing+data",
+      "bytes": 2944,
+      "sha256": "6396ddb9e04046f79fec984e615a2d27ef8bdd27fd79a3da4f553d86ffb0aeb8",
+      "content_type": "application/json",
+      "query": "inspection and packing data",
+      "raw_page_hits": 2,
+      "result_groups_returned": 1
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=integral+part+of+this+chute",
+      "requested_utc": "2026-12-03T03:09:19.587868+00:00",
+      "status": 200,
+      "final_url": "https://cooper.theunsolved.net/api/search?q=integral+part+of+this+chute",
+      "bytes": 4539,
+      "sha256": "dcb6ba1e5b72c6d5317d040fbe445ada25f5e77f65cea89dbef8e9bdefa2112b",
+      "content_type": "application/json",
+      "query": "integral part of this chute",
+      "raw_page_hits": 3,
+      "result_groups_returned": 2
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=Hayden+parachute+returned",
+      "requested_utc": "2026-12-03T03:10:25.959818+00:00",
+      "status": 200,
+      "final_url": "https://cooper.theunsolved.net/api/search?q=Hayden+parachute+returned",
+      "bytes": 176,
+      "sha256": "a5e07e9008934e428aa5e6ad47e8fb6432ae386a84e05ce5f3d621fe7d25e3b3",
+      "content_type": "application/json",
+      "query": "Hayden parachute returned",
+      "raw_page_hits": 0,
+      "result_groups_returned": 0
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22return+of+the+parachute%22",
+      "requested_utc": "2026-12-03T03:10:25.960461+00:00",
+      "status": 200,
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22return+of+the+parachute%22",
+      "bytes": 180,
+      "sha256": "e264627f50abcf54845c38bdcba9618bf27bbfb84ea8ec1f0aaa59bf1edd4990",
+      "content_type": "application/json",
+      "query": "\"return of the parachute\"",
+      "raw_page_hits": 0,
+      "result_groups_returned": 0
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22return+of+his+parachute%22",
+      "requested_utc": "2026-12-03T03:10:25.961000+00:00",
+      "status": 200,
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22return+of+his+parachute%22",
+      "bytes": 180,
+      "sha256": "ca7bcb014556d0b057435d71979965b26f14fbf8724216fb5acb14644ae57a26",
+      "content_type": "application/json",
+      "query": "\"return of his parachute\"",
+      "raw_page_hits": 0,
+      "result_groups_returned": 0
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22packing+cards%22",
+      "requested_utc": "2026-12-03T03:10:25.961609+00:00",
+      "status": 200,
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22packing+cards%22",
+      "bytes": 160,
+      "sha256": "10e4417bff54c20aaccc602433d634a8b8c494e7abd373c33a8f774cd1ec4712",
+      "content_type": "application/json",
+      "query": "\"packing cards\"",
+      "raw_page_hits": 0,
+      "result_groups_returned": 0
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22Hayden%22",
+      "requested_utc": "2026-12-03T03:10:26.300549+00:00",
+      "status": 200,
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22Hayden%22",
+      "bytes": 16596,
+      "sha256": "58a28d594b3751d849f684f0448d5f7b37585f9fced8bfec4ffb3ff3e1b120df",
+      "content_type": "application/json",
+      "query": "\"Hayden\"",
+      "raw_page_hits": 9,
+      "result_groups_returned": 8
+    }
+  ],
+  "search_limits": "The third-party case-file transcription index was used to locate official page images. Grouped copies and textual repetitions are not independent inspections. A zero hit is limited to that index and query. Web searches combined 226, 60-9707, Hayden, Steinthal, packing card, December 21 1971, and the Washington State Historical Society collection. No public image of the second period identification card or itemized Hayden or modern release voucher was verified here. See Audit 005 for the separate modern claim search and intake/return chronology.",
+  "photo_source_scope": "Inspected the original-size JPEGs linked by the publisher. Published title, captions and reporter supply the association with the equipment shown by Hayden in 2011. JPEG hashes do not establish 1971 custody."
+}

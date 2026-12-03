@@ -2,13 +2,17 @@
 
 An independent investigation of the published particle data from D. B. Cooper's tie. The project preserves source evidence, reproduces table-level findings, and develops tests that can distinguish competing material explanations.
 
-**Current milestone — Audit 005 finds a stable tie-particle neighborhood and a change in its nearest candidate.**
+**Current milestone — Audit 006 locates the microscope frames needed to test both leading candidates.**
+
+The two later detections are in S2 field **1494**. The three neighboring particles common to both placements span legacy field **19**, MAGFIELD# **73–74**, and S2 fields **1494–1495**. A scan of all six released workbooks found no embedded microscope image or acquisition link. The field appendix gives exact rows and coordinates for the custodian. [Audit 006 and unsent field appendix](docs/AUDIT-006.md) · [Verification and reproduction](results/audit-006/VALIDATION.md)
 
 For legacy **675F / 4160**, four of five tested registrations put **S2 169932** first. A local correction using 62 surrounding anchors puts **169931** first. All four original candidates point back to 4160 when searched against every legacy position. Among nine nearby landmarks, the stricter tolerance favors 169932 and the wider tolerance favors 169931. Only 169932 has positive exported Ag and S in that neighborhood and an S1 Hg–Ag label. Physical correspondence remains unresolved. [Audit 005](docs/AUDIT-005.md) · [Results and validation](results/audit-005/VALIDATION.md) · [Unsent image and spectra request](docs/request-005.md)
 
 ![Five registration results and four local landmark comparisons](results/audit-005/figures/candidate-sensitivity.svg)
 
 The independent **McCoy/Gryder parachute review** compares the reporting with seven pages from the FBI files. Two dated accounts disagree about a chest-pack attachment, the reported handover year remains disputed, and the public record supplies no authenticated match to Flight 305. The FBI case history continues to say McCoy was ruled out. [Parachute review](docs/parachute-005.md) · [Historical records, seven-page PDF](results/audit-005/parachute/historical-pages.pdf)
+
+A December 1971 FBI inventory puts **226 and 60-9707 on the same Reno exhibit record**. The 2011 photograph of Hayden's Pioneer card places 226 under serial number, while the inventory calls it a type. The evidence concerns the recovered back parachute. The missing rig and the modern find still lack a shared, authenticated identifier. [Card and component comparison](docs/parachute-006.md) · [Three FBI scans](results/audit-006/parachute/reno-pages.pdf)
 
 ## Tie findings through Audit 004
 
@@ -47,6 +51,9 @@ See [Audit 004](docs/AUDIT-004.md), the [complete candidate dossier](results/aud
 | [`results/audit-005/`](results/audit-005/) | Registration sensitivity, landmark pairs, archive inventory, parachute source records and validation |
 | [`docs/AUDIT-005.md`](docs/AUDIT-005.md) | Forward and reverse queries, local controls and the remaining particle identification test |
 | [`docs/parachute-005.md`](docs/parachute-005.md) | Independent study of the reported McCoy equipment and contemporaneous descriptions |
+| [`docs/AUDIT-006.md`](docs/AUDIT-006.md) | Original-image field locators and public workbook asset inventory |
+| [`docs/parachute-006.md`](docs/parachute-006.md) | Reno exhibit inventory, identification-card photos and outstanding transfer records |
+| [`results/audit-006/`](results/audit-006/) | Workbook inventory, raw field locators, three FBI scan pages and verification |
 | [`docs/RESEARCH-LOG.md`](docs/RESEARCH-LOG.md) | Completed work and next evidence milestone |
 
 ## Reproduce the analysis
@@ -162,6 +169,18 @@ python research/plot_audit005.py \
 ```
 
 See the [completed verification](results/audit-005/VALIDATION.md), [particle-source search](docs/recovery-005.md) and [separate parachute source inventory](results/audit-005/parachute/sources.json).
+
+### Audit 006 workbook and field inspection
+
+Use the six locked workbooks from the acquisition steps above. The Audit 005 landmark list is in the repository.
+
+```bash
+PYTHONPATH=src python research/audit006_assets.py \
+  --sources data --legacy-sources runs/legacy-sources --output runs/workbook-assets-replay
+diff -r results/audit-006/workbook-run runs/workbook-assets-replay
+```
+
+The [validation record](results/audit-006/VALIDATION.md) includes the independent locator checks and instructions for rebuilding the historical PDF extract.
 
 ## Interpretation rules
 

@@ -1,0 +1,449 @@
+{
+  "workbooks": [
+    {
+      "drawing_and_comment_parts": {},
+      "external_relationships": [],
+      "media_or_embedding_parts": [],
+      "native_or_image_text_basenames": {},
+      "part_content_types": {
+        "[Content_Types].xml": "application/xml",
+        "_rels/.rels": "application/vnd.openxmlformats-package.relationships+xml",
+        "docProps/app.xml": "application/vnd.openxmlformats-officedocument.extended-properties+xml",
+        "docProps/core.xml": "application/vnd.openxmlformats-package.core-properties+xml",
+        "xl/_rels/workbook.xml.rels": "application/vnd.openxmlformats-package.relationships+xml",
+        "xl/sharedStrings.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.sharedStrings+xml",
+        "xl/styles.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml",
+        "xl/theme/theme1.xml": "application/vnd.openxmlformats-officedocument.theme+xml",
+        "xl/workbook.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml",
+        "xl/worksheets/sheet1.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"
+      },
+      "relationship_types": {
+        "core-properties": 1,
+        "extended-properties": 1,
+        "officeDocument": 1,
+        "sharedStrings": 1,
+        "styles": 1,
+        "theme": 1,
+        "worksheet": 1
+      },
+      "source": {
+        "bytes": 120088676,
+        "name": "JFO-71-2439-s001.xlsx",
+        "sha256": "562da27eba2784a59bc69cb6205a82bf0c1592a1d07bc76280313f83794e15fa",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13534876.1/JFO-71-2439-s001.xlsx?md5=1b8fecbc846d4c228a444ae9ed625284"
+      },
+      "worksheets": {
+        "data": "xl/worksheets/sheet1.xml"
+      },
+      "xml_counts": {
+        "drawing": 0,
+        "f": 0,
+        "hyperlink": 0,
+        "is": 0,
+        "legacyDrawing": 0,
+        "link_formulas": 0,
+        "oleObject": 0,
+        "picture": 0,
+        "text_url_occurrences": 0
+      }
+    },
+    {
+      "drawing_and_comment_parts": {},
+      "external_relationships": [],
+      "media_or_embedding_parts": [],
+      "native_or_image_text_basenames": {},
+      "part_content_types": {
+        "[Content_Types].xml": "application/xml",
+        "_rels/.rels": "application/vnd.openxmlformats-package.relationships+xml",
+        "docProps/app.xml": "application/vnd.openxmlformats-officedocument.extended-properties+xml",
+        "docProps/core.xml": "application/vnd.openxmlformats-package.core-properties+xml",
+        "xl/_rels/workbook.xml.rels": "application/vnd.openxmlformats-package.relationships+xml",
+        "xl/sharedStrings.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.sharedStrings+xml",
+        "xl/styles.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml",
+        "xl/theme/theme1.xml": "application/vnd.openxmlformats-officedocument.theme+xml",
+        "xl/workbook.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml",
+        "xl/worksheets/sheet1.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"
+      },
+      "relationship_types": {
+        "core-properties": 1,
+        "extended-properties": 1,
+        "officeDocument": 1,
+        "sharedStrings": 1,
+        "styles": 1,
+        "theme": 1,
+        "worksheet": 1
+      },
+      "source": {
+        "bytes": 20727,
+        "name": "JFO-71-2439-s002.xlsx",
+        "sha256": "12d36b49432833227de75c279d60efd3690fdf68db243510ffae9ce7fe37ac4c",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13534876.1/JFO-71-2439-s002.xlsx?md5=86ea4afb617f22301b90ce851f9f2336"
+      },
+      "worksheets": {
+        "Sheet1": "xl/worksheets/sheet1.xml"
+      },
+      "xml_counts": {
+        "drawing": 0,
+        "f": 0,
+        "hyperlink": 0,
+        "is": 0,
+        "legacyDrawing": 0,
+        "link_formulas": 0,
+        "oleObject": 0,
+        "picture": 0,
+        "text_url_occurrences": 0
+      }
+    },
+    {
+      "drawing_and_comment_parts": {},
+      "external_relationships": [],
+      "media_or_embedding_parts": [],
+      "native_or_image_text_basenames": {
+        "559Fg.hdz": 1,
+        "560Fg.hdz": 1,
+        "MA-16-550-566F.hdz": 1
+      },
+      "part_content_types": {
+        "[Content_Types].xml": "application/xml",
+        "_rels/.rels": "application/vnd.openxmlformats-package.relationships+xml",
+        "docProps/app.xml": "application/vnd.openxmlformats-officedocument.extended-properties+xml",
+        "docProps/core.xml": "application/vnd.openxmlformats-package.core-properties+xml",
+        "xl/_rels/workbook.xml.rels": "application/vnd.openxmlformats-package.relationships+xml",
+        "xl/calcChain.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.calcChain+xml",
+        "xl/sharedStrings.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.sharedStrings+xml",
+        "xl/styles.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml",
+        "xl/theme/theme1.xml": "application/vnd.openxmlformats-officedocument.theme+xml",
+        "xl/workbook.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml",
+        "xl/worksheets/sheet1.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet2.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet3.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet4.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"
+      },
+      "relationship_types": {
+        "calcChain": 1,
+        "core-properties": 1,
+        "extended-properties": 1,
+        "officeDocument": 1,
+        "sharedStrings": 1,
+        "styles": 1,
+        "theme": 1,
+        "worksheet": 4
+      },
+      "source": {
+        "bytes": 6339193,
+        "name": "ma-16-550-summary01.xlsx",
+        "sha256": "5f5e925255e57214184da0df688d6399da4459034290b44300f0047751296348",
+        "url": "https://norjak.org/wp-content/uploads/2023/07/ma-16-550-summary01.xlsx"
+      },
+      "worksheets": {
+        "MA-16-550-559F": "xl/worksheets/sheet2.xml",
+        "MA-16-550-560F": "xl/worksheets/sheet3.xml",
+        "MA-16-550-566F": "xl/worksheets/sheet4.xml",
+        "SUMMARY": "xl/worksheets/sheet1.xml"
+      },
+      "xml_counts": {
+        "drawing": 0,
+        "f": 204,
+        "hyperlink": 0,
+        "is": 0,
+        "legacyDrawing": 0,
+        "link_formulas": 0,
+        "oleObject": 0,
+        "picture": 0,
+        "text_url_occurrences": 0
+      }
+    },
+    {
+      "drawing_and_comment_parts": {},
+      "external_relationships": [],
+      "media_or_embedding_parts": [],
+      "native_or_image_text_basenames": {
+        "644Fg.hdz": 1,
+        "645Fg.hdz": 1,
+        "646Fg.hdz": 1,
+        "647Fg.hdz": 1,
+        "664Fg.hdz": 1,
+        "665Fg.hdz": 1,
+        "666Fg.hdz": 1,
+        "667Fg.hdz": 1,
+        "668Fg.hdz": 1,
+        "669Fg.hdz": 1,
+        "670Fg.hdz": 1,
+        "671Fg.hdz": 1,
+        "672Fg.hdz": 1,
+        "673Fg.hdz": 1,
+        "674Fg.hdz": 1,
+        "675Fg.hdz": 1
+      },
+      "part_content_types": {
+        "[Content_Types].xml": "application/xml",
+        "_rels/.rels": "application/vnd.openxmlformats-package.relationships+xml",
+        "docProps/app.xml": "application/vnd.openxmlformats-officedocument.extended-properties+xml",
+        "docProps/core.xml": "application/vnd.openxmlformats-package.core-properties+xml",
+        "xl/_rels/workbook.xml.rels": "application/vnd.openxmlformats-package.relationships+xml",
+        "xl/calcChain.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.calcChain+xml",
+        "xl/sharedStrings.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.sharedStrings+xml",
+        "xl/styles.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml",
+        "xl/theme/theme1.xml": "application/vnd.openxmlformats-officedocument.theme+xml",
+        "xl/workbook.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml",
+        "xl/worksheets/sheet1.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet10.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet11.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet12.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet13.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet14.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet15.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet16.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet17.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet2.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet3.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet4.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet5.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet6.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet7.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet8.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet9.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"
+      },
+      "relationship_types": {
+        "calcChain": 1,
+        "core-properties": 1,
+        "extended-properties": 1,
+        "officeDocument": 1,
+        "sharedStrings": 1,
+        "styles": 1,
+        "theme": 1,
+        "worksheet": 17
+      },
+      "source": {
+        "bytes": 42860164,
+        "name": "ma-16-550-summary02.xlsx",
+        "sha256": "4b26fd9c839ddc567f11cc9bd6db7d39f39e8436740894b15a13e308fe7d97a0",
+        "url": "https://norjak.org/wp-content/uploads/2023/07/ma-16-550-summary02.xlsx"
+      },
+      "worksheets": {
+        "MA-16-550-644F": "xl/worksheets/sheet2.xml",
+        "MA-16-550-645F": "xl/worksheets/sheet3.xml",
+        "MA-16-550-646F": "xl/worksheets/sheet4.xml",
+        "MA-16-550-647F": "xl/worksheets/sheet5.xml",
+        "MA-16-550-664F": "xl/worksheets/sheet6.xml",
+        "MA-16-550-665F": "xl/worksheets/sheet7.xml",
+        "MA-16-550-666F": "xl/worksheets/sheet8.xml",
+        "MA-16-550-667F": "xl/worksheets/sheet9.xml",
+        "MA-16-550-668F": "xl/worksheets/sheet10.xml",
+        "MA-16-550-669F": "xl/worksheets/sheet11.xml",
+        "MA-16-550-670F": "xl/worksheets/sheet12.xml",
+        "MA-16-550-671F": "xl/worksheets/sheet13.xml",
+        "MA-16-550-672F": "xl/worksheets/sheet14.xml",
+        "MA-16-550-673F": "xl/worksheets/sheet15.xml",
+        "MA-16-550-674F": "xl/worksheets/sheet16.xml",
+        "MA-16-550-675F": "xl/worksheets/sheet17.xml",
+        "SUMMARY": "xl/worksheets/sheet1.xml"
+      },
+      "xml_counts": {
+        "drawing": 0,
+        "f": 1173,
+        "hyperlink": 0,
+        "is": 0,
+        "legacyDrawing": 0,
+        "link_formulas": 0,
+        "oleObject": 0,
+        "picture": 0,
+        "text_url_occurrences": 0
+      }
+    },
+    {
+      "drawing_and_comment_parts": {
+        "xl/comments1.xml": {
+          "comment": 2
+        },
+        "xl/drawings/vmlDrawing1.vml": {
+          "VML_Note": 2
+        }
+      },
+      "external_relationships": [],
+      "media_or_embedding_parts": [],
+      "native_or_image_text_basenames": {
+        "MA-16-550-566F.hdz": 1
+      },
+      "part_content_types": {
+        "[Content_Types].xml": "application/xml",
+        "_rels/.rels": "application/vnd.openxmlformats-package.relationships+xml",
+        "docProps/app.xml": "application/vnd.openxmlformats-officedocument.extended-properties+xml",
+        "docProps/core.xml": "application/vnd.openxmlformats-package.core-properties+xml",
+        "xl/_rels/workbook.xml.rels": "application/vnd.openxmlformats-package.relationships+xml",
+        "xl/calcChain.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.calcChain+xml",
+        "xl/comments1.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.comments+xml",
+        "xl/drawings/vmlDrawing1.vml": "application/vnd.openxmlformats-officedocument.vmlDrawing",
+        "xl/sharedStrings.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.sharedStrings+xml",
+        "xl/styles.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml",
+        "xl/theme/theme1.xml": "application/vnd.openxmlformats-officedocument.theme+xml",
+        "xl/workbook.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml",
+        "xl/worksheets/_rels/sheet3.xml.rels": "application/vnd.openxmlformats-package.relationships+xml",
+        "xl/worksheets/sheet1.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet2.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet3.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet4.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"
+      },
+      "relationship_types": {
+        "calcChain": 1,
+        "comments": 1,
+        "core-properties": 1,
+        "extended-properties": 1,
+        "officeDocument": 1,
+        "sharedStrings": 1,
+        "styles": 1,
+        "theme": 1,
+        "vmlDrawing": 1,
+        "worksheet": 4
+      },
+      "source": {
+        "bytes": 6812430,
+        "name": "mccrone500-series.xlsx",
+        "sha256": "e4707f8f86679c2dcae7ba72050719502cf4dc5497ff5bf9d8b4c70ec8636efc",
+        "url": "https://norjak.org/wp-content/uploads/2023/07/mccrone500-series.xlsx"
+      },
+      "worksheets": {
+        "MA-16-550-559F": "xl/worksheets/sheet2.xml",
+        "MA-16-550-560F": "xl/worksheets/sheet3.xml",
+        "MA-16-550-566F": "xl/worksheets/sheet4.xml",
+        "SUMMARY": "xl/worksheets/sheet1.xml"
+      },
+      "xml_counts": {
+        "drawing": 0,
+        "f": 204,
+        "hyperlink": 0,
+        "is": 0,
+        "legacyDrawing": 1,
+        "link_formulas": 0,
+        "oleObject": 0,
+        "picture": 0,
+        "text_url_occurrences": 0
+      }
+    },
+    {
+      "drawing_and_comment_parts": {
+        "xl/comments1.xml": {
+          "comment": 1
+        },
+        "xl/comments2.xml": {
+          "comment": 1
+        },
+        "xl/comments3.xml": {
+          "comment": 2
+        },
+        "xl/comments4.xml": {
+          "comment": 1
+        },
+        "xl/drawings/drawing1.xml": {
+          "sp": 1,
+          "text_box": 1
+        },
+        "xl/drawings/vmlDrawing1.vml": {
+          "VML_Note": 1
+        },
+        "xl/drawings/vmlDrawing2.vml": {
+          "VML_Note": 1
+        },
+        "xl/drawings/vmlDrawing3.vml": {
+          "VML_Note": 2
+        },
+        "xl/drawings/vmlDrawing4.vml": {
+          "VML_Note": 1
+        }
+      },
+      "external_relationships": [],
+      "media_or_embedding_parts": [],
+      "native_or_image_text_basenames": {},
+      "part_content_types": {
+        "[Content_Types].xml": "application/xml",
+        "_rels/.rels": "application/vnd.openxmlformats-package.relationships+xml",
+        "docProps/app.xml": "application/vnd.openxmlformats-officedocument.extended-properties+xml",
+        "docProps/core.xml": "application/vnd.openxmlformats-package.core-properties+xml",
+        "xl/_rels/workbook.xml.rels": "application/vnd.openxmlformats-package.relationships+xml",
+        "xl/comments1.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.comments+xml",
+        "xl/comments2.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.comments+xml",
+        "xl/comments3.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.comments+xml",
+        "xl/comments4.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.comments+xml",
+        "xl/drawings/drawing1.xml": "application/vnd.openxmlformats-officedocument.drawing+xml",
+        "xl/drawings/vmlDrawing1.vml": "application/vnd.openxmlformats-officedocument.vmlDrawing",
+        "xl/drawings/vmlDrawing2.vml": "application/vnd.openxmlformats-officedocument.vmlDrawing",
+        "xl/drawings/vmlDrawing3.vml": "application/vnd.openxmlformats-officedocument.vmlDrawing",
+        "xl/drawings/vmlDrawing4.vml": "application/vnd.openxmlformats-officedocument.vmlDrawing",
+        "xl/sharedStrings.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.sharedStrings+xml",
+        "xl/styles.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml",
+        "xl/theme/theme1.xml": "application/vnd.openxmlformats-officedocument.theme+xml",
+        "xl/workbook.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml",
+        "xl/worksheets/_rels/sheet1.xml.rels": "application/vnd.openxmlformats-package.relationships+xml",
+        "xl/worksheets/_rels/sheet10.xml.rels": "application/vnd.openxmlformats-package.relationships+xml",
+        "xl/worksheets/_rels/sheet4.xml.rels": "application/vnd.openxmlformats-package.relationships+xml",
+        "xl/worksheets/_rels/sheet8.xml.rels": "application/vnd.openxmlformats-package.relationships+xml",
+        "xl/worksheets/_rels/sheet9.xml.rels": "application/vnd.openxmlformats-package.relationships+xml",
+        "xl/worksheets/sheet1.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet10.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet11.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet12.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet13.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet14.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet15.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet16.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet17.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet2.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet3.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet4.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet5.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet6.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet7.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet8.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml",
+        "xl/worksheets/sheet9.xml": "application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"
+      },
+      "relationship_types": {
+        "comments": 4,
+        "core-properties": 1,
+        "drawing": 1,
+        "extended-properties": 1,
+        "officeDocument": 1,
+        "sharedStrings": 1,
+        "styles": 1,
+        "theme": 1,
+        "vmlDrawing": 4,
+        "worksheet": 17
+      },
+      "source": {
+        "bytes": 46081960,
+        "name": "mccrone-600-series.xlsx",
+        "sha256": "b0ea58f8d64945fd1162e9f6f2fd3d41fbe6933b652ccdae6857fb8f40543e3c",
+        "url": "https://norjak.org/wp-content/uploads/2023/07/mccrone-600-series.xlsx"
+      },
+      "worksheets": {
+        "MA-16-550-644F": "xl/worksheets/sheet2.xml",
+        "MA-16-550-645F": "xl/worksheets/sheet3.xml",
+        "MA-16-550-646F": "xl/worksheets/sheet4.xml",
+        "MA-16-550-647F": "xl/worksheets/sheet5.xml",
+        "MA-16-550-664F": "xl/worksheets/sheet6.xml",
+        "MA-16-550-665F": "xl/worksheets/sheet7.xml",
+        "MA-16-550-666F": "xl/worksheets/sheet8.xml",
+        "MA-16-550-667F": "xl/worksheets/sheet9.xml",
+        "MA-16-550-668F": "xl/worksheets/sheet10.xml",
+        "MA-16-550-669F": "xl/worksheets/sheet11.xml",
+        "MA-16-550-670F": "xl/worksheets/sheet12.xml",
+        "MA-16-550-671F": "xl/worksheets/sheet13.xml",
+        "MA-16-550-672F": "xl/worksheets/sheet14.xml",
+        "MA-16-550-673F": "xl/worksheets/sheet15.xml",
+        "MA-16-550-674F": "xl/worksheets/sheet16.xml",
+        "MA-16-550-675F": "xl/worksheets/sheet17.xml",
+        "SUMMARY": "xl/worksheets/sheet1.xml"
+      },
+      "xml_counts": {
+        "drawing": 1,
+        "f": 0,
+        "hyperlink": 0,
+        "is": 0,
+        "legacyDrawing": 4,
+        "link_formulas": 0,
+        "oleObject": 0,
+        "picture": 0,
+        "text_url_occurrences": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "dependencies_sha256": {
+    "data/legacy/source_lock.json": "97406553ed9e1d6e67c8deabbf89cebfd2981fdfdf69c1c5f8e738eebb34e467",
+    "research/audit006_assets.py": "a88ff5d42db6db805f9a36eefe7db37418460822f86801cd73d3fb5e14454f97",
+    "results/audit-005/neighborhood-run/landmarks.json": "e1529798c7bd551fbe2ae8e2f6525ca217f3107d776dcafad526296ec8a76d29",
+    "results/audit-005/neighborhood-run/manifest.json": "2b5c7f56e544306a8d125614d5171ab9e211cb511078c90515493b830ac94a5a",
+    "source_lock.json": "1a3a76245adc5ee706ffea2a96d15a354cae0b5a9d64e2abe3e3bc3f604a27b8",
+    "src/cooper_tie/pipeline.py": "509ecfadb403abb0556477c51abc68677b942d308da05da444fac26457aff7c2",
+    "src/cooper_tie/sources.py": "6368263b399169e7435d55fc6b5b138048a63705b06bfecbec79cc7a563761df",
+    "src/cooper_tie/workbooks.py": "fd49abbe574f2dd48df51d594efbe4deb16881574376e16c8f40fb6d5f7e78b0"
+  },
+  "outputs": {
+    "field-locators.json": {
+      "bytes": 4441,
+      "sha256": "3bf38678d7f2152b000af1ba151182451a3b2600cf35f024a5c9111b16a15d96"
+    },
+    "packages.json": {
+      "bytes": 21871,
+      "sha256": "7b7d79f3e6cf88822f288fc826f4646012ea9d0bf7e55f2aa9ed113bf08d4dd0"
+    }
+  }
+}

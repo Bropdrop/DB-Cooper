@@ -64,6 +64,16 @@ The timed-out archive query completed on retry. A 1,267-URL original-host archiv
 
 Reviewed the original reporting, reported December 2025 return and subsequent November 29, 2026 claimant interview. Seven pages from four FBI Vault PDFs document the supplied and recovered equipment, the 1971 no-D-rings description, and the contrary 1972 attachment-point account. The historical card number 60-9707 is recorded for an unopened back chute left aboard. The reported September 2023 versus 2024 handover discrepancy and the histories of the modern components remain unresolved. The FBI continues to list McCoy as ruled out. [Review](parachute-005.md) · [Historical page extract](../results/audit-005/parachute/historical-pages.pdf)
 
-## Next evidence milestone
+## Next evidence milestone after Audit 005
 
 Compare original legacy field 19 and later field 1494 with the common landmarks 4124/169990, 4158/169936 and 4168/169950. Resolve both close later detections in the same field and map any S1 spectra to a dated acquisition. For the parachute, the separate documentary targets are the signed, itemized intake and return records, original component labels, and pre-flight packing or repair records for the missing back rig. External requests remain unsent.
+
+## 2026-12-03 — Audit 006
+
+Examined every package member of all six locked workbooks and searched all 44 worksheets for images, acquisition filenames and links. The 675F source basename survives as text. No target imagery was recovered. The derivative drawings contain seven cell notes and one text box. A raw-row extraction places the two leaders and two shared landmarks in S2 field 1494 and legacy 19/74. The third shared landmark uses S2 1495 and legacy 19/73. The two additional neighbors for the 169931 placement are in S2 1466. All 16 selected raw rows checked independently and the outputs replayed byte for byte. All 50 tests passed. [Field appendix and request](AUDIT-006.md) · [Validation](../results/audit-006/VALIDATION.md)
+
+The December 21, 1971 property inventory and the Seattle case report record **226 and 60-9707 together** for the back parachute recovered at Reno. The officer's description of 226 as a type and 9/57 as a serial differs from the photographed identification card presented by Hayden in 2011, which places 226 under serial and September 1957 under date of manufacture. The Reno aircraft-search account and the inventory disagree about the maker associated with 60-9707. The evidence supplies no verified serial for the missing rig or the modern find. [Historical pages and photographs](parachute-006.md)
+
+## Next evidence milestone
+
+The first tie comparison requires the original legacy 19/74 and S2 1494/1 frames, followed by the adjacent frames for the third common landmark. Match neighboring features with the target masked and use the scale and segmentation records to determine whether the leading detections resolve separately. The acquisition-indexed S1 spectrum remains necessary for the chemical question. For the parachute, the missing Steinthal card and historical release and accession records could test the Reno-to-Hayden chain. The modern claim separately requires the dated Richmond intake and return documents and component identifiers. The request packet remains unsent.
