@@ -1,0 +1,57 @@
+{
+  "airport-sweep": [
+    {
+      "end_character_exclusive": 15039,
+      "start_character": 14999,
+      "subject": "local correction"
+    },
+    {
+      "end_character_exclusive": 15104,
+      "start_character": 15080,
+      "subject": "flare chutes"
+    }
+  ],
+  "crew": [
+    {
+      "end_character_exclusive": 3132,
+      "start_character": 3099,
+      "subject": "pilot opinion"
+    },
+    {
+      "end_character_exclusive": 3337,
+      "start_character": 3309,
+      "subject": "copilot observation"
+    }
+  ],
+  "trial-tribune": [
+    {
+      "end_character_exclusive": 20373,
+      "start_character": 20298,
+      "subject": "Springville exhibit"
+    }
+  ],
+  "utah-testimony": [
+    {
+      "end_character_exclusive": 11834,
+      "start_character": 11791,
+      "subject": "Burns testimony"
+    },
+    {
+      "end_character_exclusive": 11904,
+      "start_character": 11856,
+      "subject": "failure of intended use"
+    }
+  ],
+  "utah-trial": [
+    {
+      "end_character_exclusive": 12649,
+      "start_character": 12605,
+      "subject": "testimony on supply"
+    },
+    {
+      "end_character_exclusive": 12695,
+      "start_character": 12661,
+      "subject": "reported recovery"
+    }
+  ]
+}

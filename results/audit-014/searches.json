@@ -1,0 +1,1511 @@
+{
+  "checked_utc": "2026-12-03",
+  "index": "Third-party full-text NORJAK index used for discovery. Statements in the report were checked against the original FBI PDF pages. Totals come from the server. A query may match duplicate file copies. Only the first returned window is logged.",
+  "index_searches": [
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%2248e7639%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%2248e7639%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:27:23+00:00",
+      "http_status": 200,
+      "bytes": 6568,
+      "sha256": "336b57f3f6ec36a6c66393d4c258aa51b0029d91e4eb1429f564c8c9a79d907b",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"48e7639\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 4,
+      "reported_page_hits": 4,
+      "returned_groups": 3
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%2249-205%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%2249-205%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:27:23+00:00",
+      "http_status": 200,
+      "bytes": 3242,
+      "sha256": "a1fe8f8d6ef2111d9abe0dd42fc845f036d9de374c54cecbf8c5ee38cfd234a9",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"49-205\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 2,
+      "reported_page_hits": 2,
+      "returned_groups": 1
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22reno%22+%22backpack%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22reno%22+%22backpack%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:32:18+00:00",
+      "http_status": 200,
+      "bytes": 26259,
+      "sha256": "617f2ceb2e53f666b0754543f27f3547a32d91685f789aecc0f01c359481995d",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"parachute\" \"reno\" \"backpack\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 15,
+      "reported_page_hits": 15,
+      "returned_groups": 11
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22reno%22+%22found%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22reno%22+%22found%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:32:18+00:00",
+      "http_status": 200,
+      "bytes": 65427,
+      "sha256": "0a4ce20717fe96b344f413450bf531c82228d707a2c8b7d1abc2fd7c2e127468",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"parachute\" \"reno\" \"found\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 202,
+      "reported_page_hits": 40,
+      "returned_groups": 27
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22bear+creek%22+%22parachute%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22bear+creek%22+%22parachute%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:36:35+00:00",
+      "http_status": 200,
+      "bytes": 4339,
+      "sha256": "46bf91c3c2ab78c750bd52aa4868ae2990ddd1a1fcf25eca2cb8194723e29680",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"bear creek\" \"parachute\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 2,
+      "reported_page_hits": 2,
+      "returned_groups": 2
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22dog+valley%22+%22clamp%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22dog+valley%22+%22clamp%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:34:04+00:00",
+      "http_status": 200,
+      "bytes": 174,
+      "sha256": "9ff08f13afdc4fc330ec39ddecae56808cefbc2e6c1272ac1e95848c93fc1eec",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"dog valley\" \"clamp\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 0,
+      "reported_page_hits": 0,
+      "returned_groups": 0
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22bucks+lake%22+%22parachute%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22bucks+lake%22+%22parachute%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:36:35+00:00",
+      "http_status": 200,
+      "bytes": 4339,
+      "sha256": "a6fb7446ebf0ce37d637482ae7dd8a3cbba534578cc052ed9272a241d74e5052",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"bucks lake\" \"parachute\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 2,
+      "reported_page_hits": 2,
+      "returned_groups": 2
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22canopy+pack%22+%22cossey%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22canopy+pack%22+%22cossey%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:36:35+00:00",
+      "http_status": 200,
+      "bytes": 178,
+      "sha256": "e8348bf2a7a50182e89e172ce0ff9eaaa49c146ca8f1e699710d454fae6410e1",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"canopy pack\" \"cossey\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 0,
+      "reported_page_hits": 0,
+      "returned_groups": 0
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22carson+city%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22carson+city%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:32:18+00:00",
+      "http_status": 200,
+      "bytes": 9514,
+      "sha256": "b4494ec5eea67fd96f51f01df5136b89dd1defcfa5b757a5ee4300da28610348",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"parachute\" \"carson city\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 6,
+      "reported_page_hits": 6,
+      "returned_groups": 5
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22cossey%22+%22return%22+%22reno%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22cossey%22+%22return%22+%22reno%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:35:08+00:00",
+      "http_status": 200,
+      "bytes": 214,
+      "sha256": "76fe725d02491691e5ec4c530dbf13818cce1d1b88dc9d9773eb460607c52110",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"parachute\" \"cossey\" \"return\" \"reno\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 0,
+      "reported_page_hits": 0,
+      "returned_groups": 0
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22plumas+county%22+%22parachute%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22plumas+county%22+%22parachute%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:36:34+00:00",
+      "http_status": 200,
+      "bytes": 10111,
+      "sha256": "82aad0bb22344377d727cb30c975a39839479ccc325bd475a2e1ef2852c174dc",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"plumas county\" \"parachute\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 6,
+      "reported_page_hits": 6,
+      "returned_groups": 3
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22washoe+county%22+%22custody%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22washoe+county%22+%22custody%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:27:23+00:00",
+      "http_status": 200,
+      "bytes": 3618,
+      "sha256": "e70891a59bad0e76a81b30db9ddf5bcf7a891f679deceaaa6036b52a34da2781",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"washoe county\" \"custody\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 2,
+      "reported_page_hits": 2,
+      "returned_groups": 2
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22utah+county%22+%22parachute%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22utah+county%22+%22parachute%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:32:18+00:00",
+      "http_status": 200,
+      "bytes": 184,
+      "sha256": "edd7b99d85beb10a9b4ce70804744d7e875577bf684fe5c12e436c1dbf9fdc48",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"utah county\" \"parachute\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 0,
+      "reported_page_hits": 0,
+      "returned_groups": 0
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22dog+valley%22+%22return%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22dog+valley%22+%22return%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:35:08+00:00",
+      "http_status": 200,
+      "bytes": 176,
+      "sha256": "6abb6ad72f6e4e0ef95b49b6744769716ce0be73d45e4cabe8994da64bfbe88f",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"dog valley\" \"return\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 0,
+      "reported_page_hits": 0,
+      "returned_groups": 0
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22canopy+pack%22+%22pioneer%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22canopy+pack%22+%22pioneer%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:36:35+00:00",
+      "http_status": 200,
+      "bytes": 180,
+      "sha256": "509f9d10b273652771f5a227f24c571983ca571c2e8c71ea54fe9badbf2243a6",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"canopy pack\" \"pioneer\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 0,
+      "reported_page_hits": 0,
+      "returned_groups": 0
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22dog+valley%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22dog+valley%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:34:04+00:00",
+      "http_status": 200,
+      "bytes": 18160,
+      "sha256": "73741ad2e71ca8abbc8101f35faeb2967c6048bb6a0f1643c1f05cc10c2071ff",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"parachute\" \"dog valley\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 10,
+      "reported_page_hits": 10,
+      "returned_groups": 7
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22sacramento%22+%22return%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22sacramento%22+%22return%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:35:08+00:00",
+      "http_status": 200,
+      "bytes": 5275,
+      "sha256": "aac32e5e0a37c742f18e6748a08161adc4b74bce15dfa04b907f5bd659c8057a",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"parachute\" \"sacramento\" \"return\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 3,
+      "reported_page_hits": 3,
+      "returned_groups": 3
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22sierraville%22+%22reno%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22sierraville%22+%22reno%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:34:04+00:00",
+      "http_status": 200,
+      "bytes": 7120,
+      "sha256": "c4c7ad7162adf420587500c39929fe04a10dc9308dcabaf444a8bcbec019cb39",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"parachute\" \"sierraville\" \"reno\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 4,
+      "reported_page_hits": 4,
+      "returned_groups": 4
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22dog+valley%22+%22cossey%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22dog+valley%22+%22cossey%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:34:04+00:00",
+      "http_status": 200,
+      "bytes": 204,
+      "sha256": "b54efd64335ab6064fe5cabde25e67539330cb1d2af7955c3c4cd9700844e386",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"parachute\" \"dog valley\" \"cossey\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 0,
+      "reported_page_hits": 0,
+      "returned_groups": 0
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22plumas%22+%22seattle%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22plumas%22+%22seattle%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:36:35+00:00",
+      "http_status": 200,
+      "bytes": 14065,
+      "sha256": "5af41337b18924199563d7c341b4dd529609c5ea99c422766dfbbf86aa3a281e",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"parachute\" \"plumas\" \"seattle\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 8,
+      "reported_page_hits": 8,
+      "returned_groups": 4
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22irving%22+%22nevada%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22irving%22+%22nevada%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:27:23+00:00",
+      "http_status": 200,
+      "bytes": 8822,
+      "sha256": "2fa32b84602370647db240887a7db89de28ea87d12b7a467a88235397d7c95e2",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"parachute\" \"irving\" \"nevada\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 5,
+      "reported_page_hits": 5,
+      "returned_groups": 4
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22irving+airchute%22+%22farrell%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22irving+airchute%22+%22farrell%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:34:03+00:00",
+      "http_status": 200,
+      "bytes": 3823,
+      "sha256": "3dfce0e9141580b71b76f86b55dce0680fe355564ec15b700e14fa7088433759",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"irving airchute\" \"farrell\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 2,
+      "reported_page_hits": 2,
+      "returned_groups": 1
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22115590%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22115590%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:27:23+00:00",
+      "http_status": 200,
+      "bytes": 6680,
+      "sha256": "d0df18e90b8872844591515aa076c910e5c9119c99ee4f2ab6097889418bef72",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"115590\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 4,
+      "reported_page_hits": 4,
+      "returned_groups": 3,
+      "returned_document_ids": [
+        "Cooper-Part-25:110-110",
+        "Cooper-Part-25:109-109",
+        "Cooper-Part-110:464-464"
+      ]
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22lemmon+valley%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22lemmon+valley%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:26:00+00:00",
+      "http_status": 200,
+      "bytes": 6643,
+      "sha256": "8a93a40f8f4691b706f547c532322109d075868b038ba2e99be28e3c017eec0a",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"lemmon valley\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 4,
+      "reported_page_hits": 4,
+      "returned_groups": 3,
+      "returned_document_ids": [
+        "Cooper-Part-25:110-110",
+        "Cooper-Part-25:109-109",
+        "Cooper-Part-110:464-464"
+      ]
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22serial+number%22+%22nevada%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22serial+number%22+%22nevada%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:26:00+00:00",
+      "http_status": 200,
+      "bytes": 16203,
+      "sha256": "58bef6f9d6e7fa429612a95e25145355e7942f91d8c684994b8b84247e3b6e8f",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"parachute\" \"serial number\" \"nevada\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 9,
+      "reported_page_hits": 9,
+      "returned_groups": 4
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22camp%22+%22reno%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22camp%22+%22reno%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:32:17+00:00",
+      "http_status": 200,
+      "bytes": 1856,
+      "sha256": "aa3d579422b18f92c36332032eb2c58b38bb13c0e3c1b6971056cce7bb466e2f",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"parachute\" \"camp\" \"reno\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 1,
+      "reported_page_hits": 1,
+      "returned_groups": 1
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22reno%22+%22october%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22reno%22+%22october%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:32:17+00:00",
+      "http_status": 200,
+      "bytes": 33643,
+      "sha256": "2c87c8c2256782233e41066f1bb9db8a14c47e5217e4669db58a0b4d808a1ca2",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"parachute\" \"reno\" \"october\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 19,
+      "reported_page_hits": 19,
+      "returned_groups": 9
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22nevada%22+%22october%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22nevada%22+%22october%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:32:17+00:00",
+      "http_status": 200,
+      "bytes": 29821,
+      "sha256": "e9c87fe99f4d0c395ae028568197958f35b608d4634cfc36fbf0fa055b942a18",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"parachute\" \"nevada\" \"october\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 17,
+      "reported_page_hits": 17,
+      "returned_groups": 7
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22orange%22+%22reno%22+%22parachute%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22orange%22+%22reno%22+%22parachute%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:32:17+00:00",
+      "http_status": 200,
+      "bytes": 64922,
+      "sha256": "b10cd9db9137dfe09b03d3bb94e9e01a85dffae9f76936761871713a46a82398",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"orange\" \"reno\" \"parachute\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 39,
+      "reported_page_hits": 39,
+      "returned_groups": 26
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22susanville%22+%22orange%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22susanville%22+%22orange%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:35:08+00:00",
+      "http_status": 200,
+      "bytes": 204,
+      "sha256": "edef44e96c217bb6ec8be9bdb863f38fd1916167d0b7ddc5c0504ba7719cd700",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"parachute\" \"susanville\" \"orange\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 0,
+      "reported_page_hits": 0,
+      "returned_groups": 0
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22hijacking%22+%22lemmOn+valley%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22hijacking%22+%22lemmOn+valley%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:27:23+00:00",
+      "http_status": 200,
+      "bytes": 188,
+      "sha256": "0bff6cce0b8e92de96e4f8c75d0ec815db908823049279b9a6c28ea8c67ef709",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"hijacking\" \"lemmOn valley\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 0,
+      "reported_page_hits": 0,
+      "returned_groups": 0
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22outskirts+of+reno%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22outskirts+of+reno%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:34:03+00:00",
+      "http_status": 200,
+      "bytes": 3779,
+      "sha256": "a7a9f36fd7c1eb8c21b0b74a55deb2797809dbcfd8e29620bc27e942dbab50e7",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"parachute\" \"outskirts of reno\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 2,
+      "reported_page_hits": 2,
+      "returned_groups": 1
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22found%22+%22parachute%22+%22utah%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22found%22+%22parachute%22+%22utah%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:26:00+00:00",
+      "http_status": 200,
+      "bytes": 5270,
+      "sha256": "2005b3f45cde3b4ea2e556ebc260f2b1aa04308de5ba9f624d0fe3e6621764b5",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"found\" \"parachute\" \"utah\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 3,
+      "reported_page_hits": 3,
+      "returned_groups": 3
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22clamp%22+%22found%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22clamp%22+%22found%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:35:09+00:00",
+      "http_status": 200,
+      "bytes": 5048,
+      "sha256": "f7a8fb502a1b4107be8382fe8217e9931b7e7a6231bfed0234e9652df4bd0e8e",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"parachute\" \"clamp\" \"found\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 3,
+      "reported_page_hits": 3,
+      "returned_groups": 2
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22reno%22+%22april%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22reno%22+%22april%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:26:00+00:00",
+      "http_status": 200,
+      "bytes": 8816,
+      "sha256": "fdb0ffdd660e8708393c4cfee54f8fcedbbd454fa16b250d91375e2cb2b4b11c",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"parachute\" \"reno\" \"april\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 5,
+      "reported_page_hits": 5,
+      "returned_groups": 4
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22earl+cossey%22+%22near+reno%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22earl+cossey%22+%22near+reno%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:27:23+00:00",
+      "http_status": 200,
+      "bytes": 5061,
+      "sha256": "45c95482ff62bd6d95ca31d9e6b8a93504fcbad2022af5b627a159982a37f710",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"parachute\" \"earl cossey\" \"near reno\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 3,
+      "reported_page_hits": 3,
+      "returned_groups": 2
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22chute%22+%22utah%22+%22provo%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22chute%22+%22utah%22+%22provo%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:32:18+00:00",
+      "http_status": 200,
+      "bytes": 182,
+      "sha256": "ebed26cfe840391f5fab63ffd3a6b0a766a5ac47e489104313e6c0919666c183",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"chute\" \"utah\" \"provo\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 0,
+      "reported_page_hits": 0,
+      "returned_groups": 0
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22clamp%22+%22sacramento%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22clamp%22+%22sacramento%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:36:35+00:00",
+      "http_status": 200,
+      "bytes": 202,
+      "sha256": "684b9e4fed0d4e359f1e2ed9391799b94944766ab8f12008ad4f0701d31d9b58",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"parachute\" \"clamp\" \"sacramento\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 0,
+      "reported_page_hits": 0,
+      "returned_groups": 0
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22115590%22+%22receipt%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22115590%22+%22receipt%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:35:08+00:00",
+      "http_status": 200,
+      "bytes": 3604,
+      "sha256": "3753d2a5418c9ff8f54b68d1a860a64c6c0f4fe28499b08619c24649c6553560",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"115590\" \"receipt\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 2,
+      "reported_page_hits": 2,
+      "returned_groups": 2,
+      "returned_document_ids": [
+        "Cooper-Part-25:110-110",
+        "Cooper-Part-110:464-464"
+      ]
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22orange%22+%22shroud+lines%22+%22found%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22orange%22+%22shroud+lines%22+%22found%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:32:18+00:00",
+      "http_status": 200,
+      "bytes": 11488,
+      "sha256": "369972ca3823bd633e899b2e40f7855333975f17d02e6a1a735734e9914f324a",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"orange\" \"shroud lines\" \"found\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 7,
+      "reported_page_hits": 7,
+      "returned_groups": 4
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22springville%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22springville%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:26:00+00:00",
+      "http_status": 200,
+      "bytes": 5184,
+      "sha256": "81d84f607ca8cb770b9373a3e422b7a5275ec177669deac3dc7c65b09a883678",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"springville\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 3,
+      "reported_page_hits": 3,
+      "returned_groups": 3
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22stevens%22+%22parachutes%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22stevens%22+%22parachutes%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:26:00+00:00",
+      "http_status": 200,
+      "bytes": 178,
+      "sha256": "fac5521ef6ffee0ae2fd6d134946e111f01ee0e89ab12a57365ee9ae681983a5",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"stevens\" \"parachutes\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 0,
+      "reported_page_hits": 0,
+      "returned_groups": 0
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22sub+516%22+%22parachute%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22sub+516%22+%22parachute%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:36:34+00:00",
+      "http_status": 200,
+      "bytes": 9941,
+      "sha256": "4776e5888771a7c50a1ab03d19c1e81d0b8c71367ebc967c3a57e0c74b7dbd0c",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"sub 516\" \"parachute\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 6,
+      "reported_page_hits": 6,
+      "returned_groups": 5,
+      "returned_document_ids": [
+        "Cooper-Part-28:309-310",
+        "Cooper-Part-114:124-124",
+        "Cooper-Part-114:122-122",
+        "Cooper-Part-28:406-406",
+        "Cooper-Part-28:262-263"
+      ]
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22sub+520%22+%22parachute%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22sub+520%22+%22parachute%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:36:34+00:00",
+      "http_status": 200,
+      "bytes": 9083,
+      "sha256": "f1a8992dd37126369ff3dfdfc20dfb95fa7b1a7d0bd32d2d67cf03a50aa3db62",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"sub 520\" \"parachute\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 5,
+      "reported_page_hits": 5,
+      "returned_groups": 3,
+      "returned_document_ids": [
+        "Cooper-Part-28:374-374",
+        "Cooper-Part-113:334-334",
+        "Cooper-Part-28:265-266"
+      ]
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22sub+d%22+%22parachute%22+%22las+vegas%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22sub+d%22+%22parachute%22+%22las+vegas%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:32:18+00:00",
+      "http_status": 200,
+      "bytes": 14900,
+      "sha256": "f8bbf0498b48e50559b7a7f4bbcec0de8a93e96c0021ac7a0983a4288b865e0b",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"sub d\" \"parachute\" \"las vegas\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 9,
+      "reported_page_hits": 9,
+      "returned_groups": 9
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22springville%22+%22culvert%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22springville%22+%22culvert%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:27:23+00:00",
+      "http_status": 200,
+      "bytes": 180,
+      "sha256": "8f51e0e97876993f5f18859bec8d0419921e1a0f1fe375533151195b7274d22b",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"springville\" \"culvert\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 0,
+      "reported_page_hits": 0,
+      "returned_groups": 0,
+      "returned_document_ids": []
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22susanville%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22susanville%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:35:08+00:00",
+      "http_status": 200,
+      "bytes": 4981,
+      "sha256": "8d92cd95c32ed1dca08bbd46ca63464366eb6eb7b59bed1292afb3dd6d1472ff",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"parachute\" \"susanville\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 3,
+      "reported_page_hits": 3,
+      "returned_groups": 3
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22shelter%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22shelter%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:27:23+00:00",
+      "http_status": 200,
+      "bytes": 7138,
+      "sha256": "14ca6c9d89d815cc659f2900ead468b92d84df68429657df0dae2c5d39c4781c",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"parachute\" \"shelter\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 4,
+      "reported_page_hits": 4,
+      "returned_groups": 3
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22tent%22+%22nevada%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22tent%22+%22nevada%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:27:23+00:00",
+      "http_status": 200,
+      "bytes": 3363,
+      "sha256": "3711b614541f1acb6354e6f45088b5e66ab2d991b3e0213681849404e416a3d9",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"parachute\" \"tent\" \"nevada\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 2,
+      "reported_page_hits": 2,
+      "returned_groups": 1
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%226%3A15+pm%22+%22parachute%22+%22reno%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%226%3A15+pm%22+%22parachute%22+%22reno%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:34:03+00:00",
+      "http_status": 200,
+      "bytes": 3799,
+      "sha256": "87aa4210d08873079031853a88989420ee593e347446de60c617f6f5901978b9",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"6:15 pm\" \"parachute\" \"reno\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 2,
+      "reported_page_hits": 2,
+      "returned_groups": 1
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22packing%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22packing%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:26:00+00:00",
+      "http_status": 200,
+      "bytes": 168,
+      "sha256": "45719e158d1f2c2c424377205881704f0674d6817ab8d461afe4b1ed2fdb1e63",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"mccoy\" \"packing\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 0,
+      "reported_page_hits": 0,
+      "returned_groups": 0
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22provo+airport%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22provo+airport%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:36:35+00:00",
+      "http_status": 200,
+      "bytes": 188,
+      "sha256": "88fe551a766a9888d5b341fa0251007e58c6ab23ac5b05b40e25186864c08e41",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"parachute\" \"provo airport\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 0,
+      "reported_page_hits": 0,
+      "returned_groups": 0
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22washoe+county%22+%22parachute%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22washoe+county%22+%22parachute%22&limit=40",
+      "retrieved_utc": "2026-12-03T22:26:00+00:00",
+      "http_status": 200,
+      "bytes": 6770,
+      "sha256": "36f3d4beb229d0c58411547beb6161b4ec12f225af378a59811cbf09be97e99c",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"washoe county\" \"parachute\"",
+      "filters": {
+        "type": "",
+        "year": "",
+        "office": ""
+      },
+      "offset": 0,
+      "limit": 40,
+      "reported_total": 4,
+      "reported_page_hits": 4,
+      "returned_groups": 3
+    }
+  ],
+  "catalog_and_access_attempts": {
+    "archive": {
+      "url": "https://newspapers.lib.utah.edu/",
+      "final_url": "https://newspapers.lib.utah.edu/",
+      "retrieved_utc": "2026-12-03T22:24:14+00:00",
+      "http_status": 418,
+      "bytes": 2813,
+      "sha256": "92c00ddffef5a5131773450fcef75b35d09fcaf48992185de4a8f393782ab64e",
+      "content_type": "application/octet-stream,text/html",
+      "finding": "Public Utah Digital Newspapers entry point returned HTTP 418 in this environment."
+    },
+    "county-digital": {
+      "url": "https://digitalnewspapers.org/newspaper/?paper=Springville+Herald",
+      "final_url": "https://newspapers.lib.utah.edu/search?facet_paper=%22Springville+Herald%22",
+      "retrieved_utc": "2026-12-03T22:24:40+00:00",
+      "http_status": 418,
+      "bytes": 2813,
+      "sha256": "92c00ddffef5a5131773450fcef75b35d09fcaf48992185de4a8f393782ab64e",
+      "content_type": "application/octet-stream,text/html",
+      "finding": "Springville Herald title filter at Utah Digital Newspapers returned HTTP 418."
+    },
+    "spring-lib": {
+      "url": "https://www.springvilleutah.gov/library/resources/local-history/",
+      "final_url": "https://www.springvilleutah.gov/library/resources/local-history/",
+      "retrieved_utc": "2026-12-03T22:24:14+00:00",
+      "http_status": 200,
+      "bytes": 44846,
+      "sha256": "c0fad25134b72802c307d30d25d2b56c8bb8c03c3a40847776211ed3ff83838a",
+      "content_type": "text/html; charset=UTF-8",
+      "finding": "Springville Public Library lists the Springville Herald title for 1924–2008."
+    },
+    "grant": {
+      "url": "https://archives.utah.gov/2017/12/15/ushrab-grant-adds-newspapers-online/",
+      "final_url": "https://archives.utah.gov/2017/12/15/ushrab-grant-adds-newspapers-online/",
+      "retrieved_utc": "2026-12-03T22:24:14+00:00",
+      "http_status": 200,
+      "bytes": 182798,
+      "sha256": "9673a21d28b999075ddee27233748abca6f0653183410500f63c692cae511eff",
+      "content_type": "text/html; charset=UTF-8",
+      "finding": "Utah State Archives describes the addition of Springville weekly issues for 1970–2008."
+    },
+    "spring-0413": {
+      "url": "https://newspaperarchive.com/springville-herald-apr-13-1972-p-1/",
+      "final_url": "https://newspaperarchive.com/search/location/us/ut/springville/springville-herald/",
+      "retrieved_utc": "2026-12-03T22:24:40+00:00",
+      "http_status": 200,
+      "bytes": 128051,
+      "sha256": "47e607591dd057c0a16ab203e1f9a3b9d30f9f4dfd8fee04728a1d76ab68a6c5",
+      "content_type": "text/html; charset=utf-8",
+      "finding": "The April 13, 1972 issue URL redirected to the title search page. No issue text verified at this address."
+    },
+    "cityclips": {
+      "url": "https://archives.utah.gov/research/inventories/series/30341/",
+      "final_url": "https://archives.utah.gov/research/inventories/series/30341/",
+      "retrieved_utc": "2026-12-03T22:30:11+00:00",
+      "http_status": 200,
+      "bytes": 146725,
+      "sha256": "c57b951f3777e795adc18b2bbac2cedb0850173a4b5a2b0c0e75f1f232160fa8",
+      "content_type": "text/html; charset=UTF-8",
+      "finding": "Official series inventory, municipal administration. Box 11 lists the 1970–1972 albums. No article-level McCoy entry established."
+    },
+    "provo-lib": {
+      "url": "https://www.provolibrary.gov/provolibrary/magazinesnewspapers",
+      "final_url": "https://www.provolibrary.gov/provolibrary/magazinesnewspapers",
+      "retrieved_utc": "2026-12-03T22:24:14+00:00",
+      "http_status": 403,
+      "bytes": 118,
+      "sha256": "58bf2215b395dcac74c009aa98701854e43cbe54a1cd3a95fee6a647ca9910d4",
+      "content_type": "text/html",
+      "finding": "Library newspaper list unavailable at this URL (403)."
+    },
+    "byuphotos": {
+      "url": "https://archives.lib.byu.edu/repositories/ltpsc/resources/upb_mss3341",
+      "final_url": "https://archives.lib.byu.edu/repositories/ltpsc/resources/upb_mss3341",
+      "retrieved_utc": "2026-12-03T22:30:12+00:00",
+      "http_status": 403,
+      "bytes": 6210,
+      "sha256": "81a2c66ec261f06a9e41a5d5a507188ef95dd6b1b93ddc9dd21ee57f4786231a",
+      "content_type": "text/html; charset=UTF-8",
+      "finding": "BYU catalog request for MSS 3341 returned 403. No photograph or exhibit match verified."
+    },
+    "ritter-fjc": {
+      "url": "https://www.fjc.gov/node/1386971",
+      "final_url": "https://www.fjc.gov/node/1386971",
+      "retrieved_utc": "2026-12-03T22:44:09+00:00",
+      "http_status": 200,
+      "bytes": 48153,
+      "sha256": "c680b6ab59c5f134e9936f24733407b3809b8788609d4bab7346d30dfcce3ac3",
+      "content_type": "text/html; charset=utf-8",
+      "finding": "University of Utah restricted 1918–1977 Ritter papers include case material. No item-level entry for this trial located."
+    },
+    "idaho-year": {
+      "url": "https://tfpl.org/newspaper/collection/TN/1972",
+      "final_url": "https://tfpl.org/newspaper/collection/TN/1972",
+      "retrieved_utc": "2026-12-03T22:32:38+00:00",
+      "http_status": 200,
+      "bytes": 156141,
+      "sha256": "cf733bae7516680c76fa5ff8c798523d4cda55235d6376f7718a5f06a6a0f0a4",
+      "content_type": "text/html; charset=utf-8",
+      "finding": "Twin Falls Public Library newspaper collection provided dated issue links."
+    },
+    "idaho-0628": {
+      "url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF289/PDF/1972_06_28.pdf",
+      "final_url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF289/PDF/1972_06_28.pdf",
+      "retrieved_utc": "2026-12-03T22:24:40+00:00",
+      "http_status": 404,
+      "bytes": 236,
+      "sha256": "37cf68b8271f5f8f68cfff8bcfc1bf35602af8ea1396cc06bb13bbc99a99c478",
+      "content_type": "application/xml",
+      "finding": "Guessed June 28 filename using the April naming series returned 404. Correct dated issue link was found in the library index."
+    },
+    "ia-provo": {
+      "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28%22Daily+Herald%22%29+OR+title%3A%28%22Sunday+Herald%22%29%29+AND+%28subject%3AProvo+OR+description%3AProvo+OR+creator%3AProvo%29+AND+date%3A%5B1972-04-01+TO+1972-07-01%5D&fl%5B%5D=identifier&rows=50&output=json",
+      "final_url": "https://archive.org/advancedsearch.php?q=%28title%3A%28%22Daily+Herald%22%29+OR+title%3A%28%22Sunday+Herald%22%29%29+AND+%28subject%3AProvo+OR+description%3AProvo+OR+creator%3AProvo%29+AND+date%3A%5B1972-04-01+TO+1972-07-01%5D&fl%5B%5D=identifier&rows=50&output=json",
+      "retrieved_utc": "2026-12-03T22:30:47+00:00",
+      "http_status": 200,
+      "bytes": 528,
+      "sha256": "673f7850505982638c504bae0a5626bc9109cfc3ee9b1b28c29340bf626ee9df",
+      "content_type": "application/json",
+      "query": "(title:(&quot;Daily Herald&quot;) OR title:(&quot;Sunday Herald&quot;)) AND (subject:Provo OR description:Provo OR creator:Provo) AND date:[1972-04-01 TO 1972-07-01]",
+      "returned": 0
+    },
+    "ia-spring": {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Springville+Herald%22%29+AND+date%3A%5B1972-04-01+TO+1972-07-01%5D&fl%5B%5D=identifier&rows=50&output=json",
+      "final_url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Springville+Herald%22%29+AND+date%3A%5B1972-04-01+TO+1972-07-01%5D&fl%5B%5D=identifier&rows=50&output=json",
+      "retrieved_utc": "2026-12-03T22:30:47+00:00",
+      "http_status": 200,
+      "bytes": 348,
+      "sha256": "5e8454d880c8159b3df456a94ddc1ac897abaea59f494ae4fb7b8583f55541db",
+      "content_type": "application/json",
+      "query": "title:(&quot;Springville Herald&quot;) AND date:[1972-04-01 TO 1972-07-01]",
+      "returned": 0
+    }
+  },
+  "newspaper_retrievals": {
+    "id-1972_04_09.pdf": {
+      "url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF289/PDF/1972_04_09.pdf",
+      "final_url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF289/PDF/1972_04_09.pdf",
+      "retrieved_utc": "2026-12-03T22:33:30+00:00",
+      "http_status": 200,
+      "bytes": 12198738,
+      "sha256": "a9e16aeb5685f325458ffb41ca6c782ee9c6aa6c1e1648207f07f4a875538384",
+      "content_type": "application/pdf"
+    },
+    "id-1972_06_27.pdf": {
+      "url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF290/PDF/1972_06_27.pdf",
+      "final_url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF290/PDF/1972_06_27.pdf",
+      "retrieved_utc": "2026-12-03T22:33:30+00:00",
+      "http_status": 200,
+      "bytes": 4399798,
+      "sha256": "49bcdfb1753f7ae4a3b4245ca98e93a603301242c43a7bcaae48880306e33671",
+      "content_type": "application/pdf"
+    },
+    "id-1972_06_28.pdf": {
+      "url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF290/PDF/1972_06_28.pdf",
+      "final_url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF290/PDF/1972_06_28.pdf",
+      "retrieved_utc": "2026-12-03T22:33:30+00:00",
+      "http_status": 200,
+      "bytes": 5350064,
+      "sha256": "c292c9f7e6b4c9ed70c2e2a59dbf2248397afa7bb574ba7f33d8b04d9616a305",
+      "content_type": "application/pdf"
+    },
+    "id-1972_06_29.pdf": {
+      "url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF290/PDF/1972_06_29.pdf",
+      "final_url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF290/PDF/1972_06_29.pdf",
+      "retrieved_utc": "2026-12-03T22:33:31+00:00",
+      "http_status": 200,
+      "bytes": 4772439,
+      "sha256": "ee9777424a01cc021658821c21747c79ecc8cfb2e3aaf2b0a3dc6fd1b0329fb0",
+      "content_type": "application/pdf"
+    },
+    "id-1972_06_30.pdf": {
+      "url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF290/PDF/1972_06_30.pdf",
+      "final_url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF290/PDF/1972_06_30.pdf",
+      "retrieved_utc": "2026-12-03T22:33:31+00:00",
+      "http_status": 200,
+      "bytes": 4589712,
+      "sha256": "3703c032e522c58ea70bee7ae0cc0e45c9d5c46b30fd4ace62812a48543e1554",
+      "content_type": "application/pdf"
+    },
+    "provo-the-sunday-herald-apr-9-1": {
+      "url": "https://newspaperarchive.com/provo-the-sunday-herald-apr-9-1972-p-1/",
+      "final_url": "https://newspaperarchive.com/provo-the-sunday-herald-apr-09-1972-p-1/",
+      "retrieved_utc": "2026-12-03T22:25:45+00:00",
+      "http_status": 200,
+      "bytes": 109259,
+      "sha256": "dfe5ebaf6749e75fe52e369aa37ad4bd2a27301325de3b320556f768f8e8afc3",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "provo-the-sunday-herald-apr-9-2": {
+      "url": "https://newspaperarchive.com/provo-the-sunday-herald-apr-9-1972-p-2/",
+      "final_url": "https://newspaperarchive.com/provo-the-sunday-herald-apr-09-1972-p-2/",
+      "retrieved_utc": "2026-12-03T22:25:45+00:00",
+      "http_status": 200,
+      "bytes": 114059,
+      "sha256": "37559b55a5b83231e40a6ca72577b2eca75e4bf9d7386fedf8d1ee1799c42b48",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "public-preview-utah-provo-daily-herald-apr-9-1.webp": {
+      "url": "https://newspaperarchive.com/utah-provo-daily-herald-apr-09-1972-p-1-121971364-thumbnail.webp",
+      "final_url": "https://newspaperarchive.com/utah-provo-daily-herald-apr-09-1972-p-1-121971364-thumbnail.webp",
+      "retrieved_utc": "2026-12-03T22:26:49+00:00",
+      "http_status": 200,
+      "bytes": 3990,
+      "sha256": "a4afb475174d049550d948cf174d8ecdc72bac509df5773f5c86a072825a3d1b",
+      "content_type": "image/webp"
+    },
+    "public-preview-utah-provo-daily-herald-apr-9-2.webp": {
+      "url": "https://newspaperarchive.com/utah-provo-daily-herald-apr-09-1972-p-2-121971365-thumbnail.webp",
+      "final_url": "https://newspaperarchive.com/utah-provo-daily-herald-apr-09-1972-p-2-121971365-thumbnail.webp",
+      "retrieved_utc": "2026-12-03T22:26:49+00:00",
+      "http_status": 200,
+      "bytes": 3340,
+      "sha256": "9fdfa62023a43a6062d8bc962d7aa8817e5107b56b687fe5ac2e75703fdf1d9c",
+      "content_type": "image/webp"
+    },
+    "public-preview-utah-provo-daily-herald-jun-27-1.webp": {
+      "url": "https://newspaperarchive.com/utah-provo-daily-herald-jun-27-1972-p-1-121972568-thumbnail.webp",
+      "final_url": "https://newspaperarchive.com/utah-provo-daily-herald-jun-27-1972-p-1-121972568-thumbnail.webp",
+      "retrieved_utc": "2026-12-03T22:26:49+00:00",
+      "http_status": 200,
+      "bytes": 4262,
+      "sha256": "ffb55e3740ef89cb488533e220f83533d812887245f796f8bee31ccd7f4ef613",
+      "content_type": "image/webp"
+    },
+    "public-preview-utah-provo-daily-herald-jun-28-1.webp": {
+      "url": "https://newspaperarchive.com/utah-provo-daily-herald-jun-28-1972-p-1-121972578-thumbnail.webp",
+      "final_url": "https://newspaperarchive.com/utah-provo-daily-herald-jun-28-1972-p-1-121972578-thumbnail.webp",
+      "retrieved_utc": "2026-12-03T22:26:49+00:00",
+      "http_status": 200,
+      "bytes": 4630,
+      "sha256": "f2684ea93217b4b2e051525af5b803d0bab6999288c0e856fd8c0d234668f657",
+      "content_type": "image/webp"
+    },
+    "public-preview-utah-provo-daily-herald-jun-29-1.webp": {
+      "url": "https://newspaperarchive.com/utah-provo-daily-herald-jun-29-1972-p-1-121972598-thumbnail.webp",
+      "final_url": "https://newspaperarchive.com/utah-provo-daily-herald-jun-29-1972-p-1-121972598-thumbnail.webp",
+      "retrieved_utc": "2026-12-03T22:26:49+00:00",
+      "http_status": 200,
+      "bytes": 4332,
+      "sha256": "50fd6400b8952b6bb0828a4e6b2c439300c4350a2ad241fa9e9b08c0fc9c304a",
+      "content_type": "image/webp"
+    },
+    "tribune": {
+      "url": "https://newspaperarchive.com/salt-lake-tribune-jun-28-1972-p-44/",
+      "final_url": "https://newspaperarchive.com/salt-lake-tribune-jun-28-1972-p-44/",
+      "retrieved_utc": "2026-12-03T22:24:14+00:00",
+      "http_status": 200,
+      "bytes": 114340,
+      "sha256": "2dab11200cc2a21d45aea21b4948a46b2b6b31e472b881f6e29ae10d56a3c697",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "utah-provo-daily-herald-apr-10-1": {
+      "url": "https://newspaperarchive.com/utah-provo-daily-herald-apr-10-1972-p-1/",
+      "final_url": "https://newspaperarchive.com/utah-provo-daily-herald-apr-10-1972-p-1/",
+      "retrieved_utc": "2026-12-03T22:25:44+00:00",
+      "http_status": 200,
+      "bytes": 108214,
+      "sha256": "1f37155fc9edad86c712d82e7eac2dde394bad67b98f37880e62ead135b593e3",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "utah-provo-daily-herald-apr-10-2": {
+      "url": "https://newspaperarchive.com/utah-provo-daily-herald-apr-10-1972-p-2/",
+      "final_url": "https://newspaperarchive.com/utah-provo-daily-herald-apr-10-1972-p-2/",
+      "retrieved_utc": "2026-12-03T22:25:44+00:00",
+      "http_status": 200,
+      "bytes": 107520,
+      "sha256": "a063568589af40236e35d2cb73f0409f4b68fa69706e05cc248fab8ae2f7019b",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "utah-provo-daily-herald-apr-11-1": {
+      "url": "https://newspaperarchive.com/utah-provo-daily-herald-apr-11-1972-p-1/",
+      "final_url": "https://newspaperarchive.com/utah-provo-daily-herald-apr-11-1972-p-1/",
+      "retrieved_utc": "2026-12-03T22:25:44+00:00",
+      "http_status": 200,
+      "bytes": 110748,
+      "sha256": "67c7995ad503c34c9fa7f1fe30cc8e643423852c1af9fbe811baeadad3c680ee",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "utah-provo-daily-herald-apr-11-2": {
+      "url": "https://newspaperarchive.com/utah-provo-daily-herald-apr-11-1972-p-2/",
+      "final_url": "https://newspaperarchive.com/utah-provo-daily-herald-apr-11-1972-p-2/",
+      "retrieved_utc": "2026-12-03T22:25:44+00:00",
+      "http_status": 200,
+      "bytes": 109886,
+      "sha256": "ccfa19fcd5405fbe62ec1b544bf04f41ea8d785d86e4b87faca5130578def451",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "utah-provo-daily-herald-apr-8-1": {
+      "url": "https://newspaperarchive.com/utah-provo-daily-herald-apr-8-1972-p-1/",
+      "final_url": "https://newspaperarchive.com/search/location/us/ut/provo/utah-provo-daily-herald/",
+      "retrieved_utc": "2026-12-03T22:25:44+00:00",
+      "http_status": 200,
+      "bytes": 128208,
+      "sha256": "84157f84a72a3a528b79f860e15b6cf8757df2f7affb43ec40ac6f95655717ad",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "utah-provo-daily-herald-apr-8-2": {
+      "url": "https://newspaperarchive.com/utah-provo-daily-herald-apr-8-1972-p-2/",
+      "final_url": "https://newspaperarchive.com/search/location/us/ut/provo/utah-provo-daily-herald/",
+      "retrieved_utc": "2026-12-03T22:25:44+00:00",
+      "http_status": 200,
+      "bytes": 128211,
+      "sha256": "b8850aa422f4c362e827fb65c02f06296b1db9cfb13250e033397fa97f015458",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "utah-provo-daily-herald-apr-9-1": {
+      "url": "https://newspaperarchive.com/utah-provo-daily-herald-apr-9-1972-p-1/",
+      "final_url": "https://newspaperarchive.com/utah-provo-daily-herald-apr-09-1972-p-1/",
+      "retrieved_utc": "2026-12-03T22:25:44+00:00",
+      "http_status": 200,
+      "bytes": 103673,
+      "sha256": "e029931215d36ecfea7dccf8ca9b875dd4ef52155e65ba3b82ec6f8da9b77806",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "utah-provo-daily-herald-apr-9-2": {
+      "url": "https://newspaperarchive.com/utah-provo-daily-herald-apr-9-1972-p-2/",
+      "final_url": "https://newspaperarchive.com/utah-provo-daily-herald-apr-09-1972-p-2/",
+      "retrieved_utc": "2026-12-03T22:25:44+00:00",
+      "http_status": 200,
+      "bytes": 110792,
+      "sha256": "65418ea0650527c693072f1947961418d9c2e9c084bed2a7644c605b142fb5f4",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "utah-provo-daily-herald-jun-27-1": {
+      "url": "https://newspaperarchive.com/utah-provo-daily-herald-jun-27-1972-p-1/",
+      "final_url": "https://newspaperarchive.com/utah-provo-daily-herald-jun-27-1972-p-1/",
+      "retrieved_utc": "2026-12-03T22:25:44+00:00",
+      "http_status": 200,
+      "bytes": 105907,
+      "sha256": "f8ce46a56b4bb6ecef5d978b613963a5cb8e60869d1ac12fe1eaeba802755385",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "utah-provo-daily-herald-jun-27-2": {
+      "url": "https://newspaperarchive.com/utah-provo-daily-herald-jun-27-1972-p-2/",
+      "final_url": "https://newspaperarchive.com/utah-provo-daily-herald-jun-27-1972-p-2/",
+      "retrieved_utc": "2026-12-03T22:25:44+00:00",
+      "http_status": 200,
+      "bytes": 110460,
+      "sha256": "6e01a7bfde3e93eb087c06562c291679c39624bd1cc76405d7e389e40a778b4b",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "utah-provo-daily-herald-jun-28-1": {
+      "url": "https://newspaperarchive.com/utah-provo-daily-herald-jun-28-1972-p-1/",
+      "final_url": "https://newspaperarchive.com/utah-provo-daily-herald-jun-28-1972-p-1/",
+      "retrieved_utc": "2026-12-03T22:25:44+00:00",
+      "http_status": 200,
+      "bytes": 109182,
+      "sha256": "70ea367b1d02d9aa8331427b64ce116c9a02a2545ec20672c082c1d901b1e6ee",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "utah-provo-daily-herald-jun-28-2": {
+      "url": "https://newspaperarchive.com/utah-provo-daily-herald-jun-28-1972-p-2/",
+      "final_url": "https://newspaperarchive.com/utah-provo-daily-herald-jun-28-1972-p-2/",
+      "retrieved_utc": "2026-12-03T22:25:44+00:00",
+      "http_status": 200,
+      "bytes": 112286,
+      "sha256": "23891fb46092afb8406639371356c4fcd5323fbfa38c4da99cbf895d5e32a63b",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "utah-provo-daily-herald-jun-29-1": {
+      "url": "https://newspaperarchive.com/utah-provo-daily-herald-jun-29-1972-p-1/",
+      "final_url": "https://newspaperarchive.com/utah-provo-daily-herald-jun-29-1972-p-1/",
+      "retrieved_utc": "2026-12-03T22:25:45+00:00",
+      "http_status": 200,
+      "bytes": 108052,
+      "sha256": "27b47227be8bec6741bf47ee6f45a9a27a8b4c46ec98e94a7380099293e765e5",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "utah-provo-daily-herald-jun-29-2": {
+      "url": "https://newspaperarchive.com/utah-provo-daily-herald-jun-29-1972-p-2/",
+      "final_url": "https://newspaperarchive.com/utah-provo-daily-herald-jun-29-1972-p-2/",
+      "retrieved_utc": "2026-12-03T22:25:45+00:00",
+      "http_status": 200,
+      "bytes": 111779,
+      "sha256": "110a46f6f1af71374899bf0c6c8066e49089aaaf280dc243c53c0ea236fa2166",
+      "content_type": "text/html; charset=utf-8"
+    }
+  },
+  "previously_acquired_deseret_sections_checked": {
+    "j-19720628-13": {
+      "url": "https://news.google.com/newspapers?id=BmdTAAAAIBAJ&sjid=uoUDAAAAIBAJ&pg=320,6772808&img=1&zoom=3&w=2500",
+      "final_url": "https://news.google.com/newspapers?id=BmdTAAAAIBAJ&sjid=uoUDAAAAIBAJ&pg=320,6772808&img=1&zoom=3&w=2500",
+      "retrieved_utc": "2026-12-03T16:40:27+00:00",
+      "http_status": 200,
+      "bytes": 639559,
+      "sha256": "533ae19b4ca6f01ef7e79313e582b3fb9a93074d5721ede091eecf77aad1e029",
+      "content_type": "image/png"
+    },
+    "j-19720628-17": {
+      "url": "https://news.google.com/newspapers?id=BmdTAAAAIBAJ&sjid=uoUDAAAAIBAJ&pg=256,6811784&img=1&zoom=3&w=2500",
+      "final_url": "https://news.google.com/newspapers?id=BmdTAAAAIBAJ&sjid=uoUDAAAAIBAJ&pg=256,6811784&img=1&zoom=3&w=2500",
+      "retrieved_utc": "2026-12-03T16:40:28+00:00",
+      "http_status": 200,
+      "bytes": 796058,
+      "sha256": "f032974375f9b336fcab07560925f1f3a5dd501750cc71a019fa7f60330ccfdc",
+      "content_type": "image/png"
+    },
+    "j-19720629-15": {
+      "url": "https://news.google.com/newspapers?id=B2dTAAAAIBAJ&sjid=uoUDAAAAIBAJ&pg=288,7200680&img=1&zoom=3&w=2500",
+      "final_url": "https://news.google.com/newspapers?id=B2dTAAAAIBAJ&sjid=uoUDAAAAIBAJ&pg=288,7200680&img=1&zoom=3&w=2500",
+      "retrieved_utc": "2026-12-03T16:40:31+00:00",
+      "http_status": 200,
+      "bytes": 748397,
+      "sha256": "e27c07e0be5dde1b89dbc76018d2f6d1bd5ea329909b101480b4f39731065073",
+      "content_type": "image/png"
+    }
+  },
+  "newspaper_scope": "Provo April 8–11 and June 27–29 date and page probes include redirects and missing text. Source register lists the five full OCR texts used. The public preview files for the selected Provo pages measured 240 by 300 pixels. The 1972 Twin Falls issues for April 9 and June 27–30 were retrieved separately. April 9 p. 1 was checked visually. June material and the checked Deseret pages yielded no identifiable exhibit tag.",
+  "subsequent_news_check": {
+    "queries": [
+      "Dan Gryder McCoy parachute FBI December 2026 November 2026 Cooper parachute after return Richmond official serial December 2025"
+    ],
+    "finding": "Latest dated claimant interview located was November 29, 2026. No FBI authentication or public Richmond examination report located in the checked sources.",
+    "interview": "https://mynorthwest.com/jake-and-spike/d-b-cooper-highjacking/4305224",
+    "original_report_and_interview_locks": "../audit-005/parachute/sources.json"
+  },
+  "limits": "No court minutes, Utah exhibit photograph, exact Utah equipment serial or signed Utah receipt was found in this search. Catalog or OCR misses and unreadable previews do not establish that the underlying records are absent."
+}

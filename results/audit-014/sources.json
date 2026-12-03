@@ -1,0 +1,532 @@
+{
+  "checked_utc": "2026-12-03",
+  "baseline_main": "a7e7cb26d888091588bb48181af2c590415b5a1d",
+  "files": {
+    "24": {
+      "part": 24,
+      "name": "part-024.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2024/at_download/file",
+      "retrieved_utc": "2026-12-03T03:27:09.611212+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2024/at_download/file",
+      "bytes": 30280758,
+      "sha256": "5be7d90893725b71e4407fa75b01ef7970cc5b3f002e36ba0c3439a8192c646b",
+      "content_type": "application/pdf",
+      "reused_lock": "../audit-007/sources.json"
+    },
+    "25": {
+      "part": 25,
+      "name": "part-025.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2025/at_download/file",
+      "retrieved_utc": "2026-12-03T03:30:21.684148+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2025/at_download/file",
+      "bytes": 18293362,
+      "sha256": "f5f75364d2705468c2f454e32a8d9406417d0359b821077a55776ee4a13032dc",
+      "content_type": "application/pdf",
+      "reused_lock": "../audit-007/sources.json"
+    },
+    "110": {
+      "part": 110,
+      "name": "part-110.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-part-110/at_download/file",
+      "requested_utc": "2026-12-03T02:34:34.261617+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-part-110/at_download/file",
+      "content_type": "application/pdf",
+      "bytes": 40387001,
+      "sha256": "3b0473ccd839c9a6ff5c79463528d8d2e2717f4e1e88b941b1eb9eac9098c5d5",
+      "reused_lock": "../audit-007/sources.json"
+    },
+    "28": {
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2028/at_download/file",
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2028/at_download/file",
+      "retrieved_utc": "2026-12-03T22:30:49+00:00",
+      "http_status": 200,
+      "bytes": 22460225,
+      "sha256": "92e0c0ef5b7be2fcc2b6365bf99510b752c367465de420fd647c6604886b225c",
+      "content_type": "application/pdf",
+      "name": "part-028.pdf",
+      "part": 28
+    },
+    "idaho": {
+      "url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF289/PDF/1972_04_09.pdf",
+      "final_url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF289/PDF/1972_04_09.pdf",
+      "retrieved_utc": "2026-12-03T22:33:30+00:00",
+      "http_status": 200,
+      "bytes": 12198738,
+      "sha256": "a9e16aeb5685f325458ffb41ca6c782ee9c6aa6c1e1648207f07f4a875538384",
+      "content_type": "application/pdf",
+      "name": "times-news-19720409.pdf",
+      "reviewed_pdf_page": 1,
+      "review": "UPI story, Skyjacker jumps with $500,000, lower part of page; review full page scan."
+    },
+    "discovery": {
+      "name": "discovery.jpg",
+      "url": "https://cowboystatedaily.imgix.net/DB-Cooper-MAIN-Dan-finds-rig-in-barn-11.23.24.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "http_status": 200,
+      "final_url": "https://cowboystatedaily.imgix.net/DB-Cooper-MAIN-Dan-finds-rig-in-barn-11.23.24.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "content_type": "image/jpeg",
+      "bytes": 177694,
+      "sha256": "c69443d352acd2ea9f1c1b1d83899325fcbb793b73ebfdfe5c7667c500bfd073",
+      "retrieved_utc": "2026-12-03T02:39:01.243675+00:00",
+      "review": "Discovery still with participant-added or publication overlay. Hardware visible.",
+      "size_pixels": [
+        1600,
+        901
+      ],
+      "publication": "cowboy1",
+      "reused_lock": "../audit-011/sources.json",
+      "audit_014_review": "Raised, folded material and exposed fittings. Folds and the person holding the item obscure other surfaces."
+    },
+    "annotation": {
+      "name": "annotation.jpg",
+      "url": "https://cowboystatedaily.imgix.net/DB-Cooper-Dan-with-unique-rig-11.23.24.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "http_status": 200,
+      "final_url": "https://cowboystatedaily.imgix.net/DB-Cooper-Dan-with-unique-rig-11.23.24.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "content_type": "image/jpeg",
+      "bytes": 148874,
+      "sha256": "728405b755948feaf627736e06f305ce3e101617edb47fe8240294f8d32cd931",
+      "retrieved_utc": "2026-12-03T02:39:01.244384+00:00",
+      "review": "Yellow overlay names NB-8 and attributes modifications. This is an annotation on the still.",
+      "size_pixels": [
+        1600,
+        900
+      ],
+      "publication": "cowboy1",
+      "reused_lock": "../audit-011/sources.json",
+      "audit_014_review": "A participant-added arrow points toward fabric; the folded equipment is held on edge."
+    },
+    "marked-fabric": {
+      "name": "marked-fabric.jpg",
+      "url": "https://cowboystatedaily.imgix.net/DB-Cooper-parachute-1-11.24.24.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "final_url": "https://cowboystatedaily.imgix.net/DB-Cooper-parachute-1-11.24.24.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "retrieved_utc": "2026-12-03T15:52:29+00:00",
+      "http_status": 200,
+      "bytes": 144600,
+      "sha256": "6dee41f9f0c44f13236c908b9f2760c407eac953f78f6bd1f20b56c0915ca4ca",
+      "content_type": "image/jpeg",
+      "review": "Light hand lettering including McCoy on fabric held during the discovery footage. The image does not establish the date or component on which the marking originated.",
+      "size_pixels": [
+        1600,
+        899
+      ],
+      "publication": "cowboy2",
+      "reused_lock": "../audit-011/sources.json",
+      "audit_014_review": "The face with a handwritten name is partly extended; other portions lie folded below."
+    },
+    "equipment": {
+      "name": "equipment.jpg",
+      "url": "https://cowboystatedaily.imgix.net/DB-Cooper-parachute-2-11.24.24.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "final_url": "https://cowboystatedaily.imgix.net/DB-Cooper-parachute-2-11.24.24.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "retrieved_utc": "2026-12-03T15:52:29+00:00",
+      "http_status": 200,
+      "bytes": 147161,
+      "sha256": "4b328e61dc8762107124cf690966eb26f30eaa2e643d2d24b196b559c26f400e",
+      "content_type": "image/jpeg",
+      "review": "Two people examining equipment. Fabric and cords visible.",
+      "size_pixels": [
+        1600,
+        900
+      ],
+      "publication": "cowboy2",
+      "reused_lock": "../audit-011/sources.json",
+      "audit_014_review": "The wide view shows folded equipment and lines held over other material."
+    },
+    "worn-2024": {
+      "name": "worn-2024.jpg",
+      "url": "https://cowboystatedaily.imgix.net/DB-Cooper-Laura-Savino-with-rig-11.23.24.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "final_url": "https://cowboystatedaily.imgix.net/DB-Cooper-Laura-Savino-with-rig-11.23.24.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "retrieved_utc": "2026-12-03T15:52:29+00:00",
+      "http_status": 200,
+      "bytes": 159881,
+      "sha256": "ec98fec3bc8ec7a3028286d7e923cc167acde34734b78199802c1086ab6553dd",
+      "content_type": "image/jpeg",
+      "review": "Published photograph captioned as Laura Savino wearing the rig. Visible yellow webbing marks and fittings.",
+      "size_pixels": [
+        1600,
+        900
+      ],
+      "publication": "cowboy2",
+      "reused_lock": "../audit-011/sources.json",
+      "audit_014_review": "Frontal view of a worn harness. The rear and full container closures are out of view."
+    },
+    "worn-2026": {
+      "name": "worn-2026-explicit.jpg",
+      "url": "https://cowboystatedaily.imgix.net/D.B.-Cooper-dan-and-chante-2.22.26.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress&fm=jpg",
+      "final_url": "https://cowboystatedaily.imgix.net/D.B.-Cooper-dan-and-chante-2.22.26.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress&fm=jpg",
+      "retrieved_utc": "2026-12-03T22:44:07+00:00",
+      "http_status": 200,
+      "bytes": 117605,
+      "sha256": "bafddd5816f745740a6d8f4cbbe97e95c77d3b76c7a3df77f1de99538862f04d",
+      "content_type": "image/jpeg",
+      "review": "Published photograph captioned as Chanté McCoy wearing the rig at a January 2026 event. Visible webbing and hardware.",
+      "size_pixels": [
+        1600,
+        899
+      ],
+      "publication": "cowboy4",
+      "audit_014_review": "Cropped frontal view of worn shoulder hardware. The rear of the container is out of view.",
+      "prior_observation": {
+        "name": "worn-2026.jpg",
+        "url": "https://cowboystatedaily.imgix.net/D.B.-Cooper-dan-and-chante-2.22.26.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+        "bytes": 120574,
+        "sha256": "5d8397650a2d6b2f6f17b44c39d2a79716011d62edcf7fc609185f4a9fb81ac8",
+        "retrieved_utc": "2026-12-03T15:52:29+00:00",
+        "register": "../audit-011/sources.json"
+      },
+      "same_day_observation_at_previous_url": {
+        "url": "https://cowboystatedaily.imgix.net/D.B.-Cooper-dan-and-chante-2.22.26.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+        "final_url": "https://cowboystatedaily.imgix.net/D.B.-Cooper-dan-and-chante-2.22.26.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+        "retrieved_utc": "2026-12-03T22:43:36+00:00",
+        "http_status": 200,
+        "bytes": 117605,
+        "sha256": "bafddd5816f745740a6d8f4cbbe97e95c77d3b76c7a3df77f1de99538862f04d",
+        "content_type": "image/jpeg"
+      },
+      "comparison": "Both deliveries decode to 1600 by 899 RGB. Maximum absolute channel differences from the earlier Audit 011 pixels are 7, 5 and 7 on the 0–255 scale. The two December 3 fetches give identical JPEG bytes at the earlier URL and with fm=jpg specified."
+    },
+    "stitching": {
+      "name": "stitching.jpg",
+      "url": "https://cowboystatedaily.imgix.net/D.B.-Cooper-Rig-mod-MixCollage-22-Feb-2026-04-40-AM-6122-2.22.26.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "final_url": "https://cowboystatedaily.imgix.net/D.B.-Cooper-Rig-mod-MixCollage-22-Feb-2026-04-40-AM-6122-2.22.26.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "retrieved_utc": "2026-12-03T15:52:29+00:00",
+      "http_status": 200,
+      "bytes": 250076,
+      "sha256": "2af4c3e3f5c5c1441fb7e93bc454952aa7ebec88074740ae417ffbb35ebd7566",
+      "content_type": "image/jpeg",
+      "review": "Two close-ups published in the February 2026 report. Stitching, webbing, incomplete markings and hardware are visible.",
+      "size_pixels": [
+        1600,
+        900
+      ],
+      "publication": "cowboy4",
+      "reused_lock": "../audit-011/sources.json",
+      "audit_014_review": "Two close-ups of webbing and fittings, with no overall container view."
+    }
+  },
+  "public_ocr_normalization": "Parse the public UTF-8 HTML. Select the single span below #collapseOcr, collapse Unicode whitespace to one ASCII space, trim both ends, preserve case and punctuation, encode UTF-8 without a final newline.",
+  "public_ocr": {
+    "utah-trial": {
+      "name": "utah-trial.ocr.txt",
+      "url": "https://newspaperarchive.com/utah-provo-daily-herald-jun-28-1972-p-1/",
+      "title": "Utah Provo Daily Herald Archives, Jun 28, 1972, p. 1",
+      "html_observation": {
+        "url": "https://newspaperarchive.com/utah-provo-daily-herald-jun-28-1972-p-1/",
+        "final_url": "https://newspaperarchive.com/utah-provo-daily-herald-jun-28-1972-p-1/",
+        "retrieved_utc": "2026-12-03T22:25:44+00:00",
+        "http_status": 200,
+        "bytes": 109182,
+        "sha256": "70ea367b1d02d9aa8331427b64ce116c9a02a2545ec20672c082c1d901b1e6ee",
+        "content_type": "text/html; charset=utf-8"
+      },
+      "anchors": [
+        {
+          "subject": "testimony on supply",
+          "phrase": "identified As having been one of those Given"
+        },
+        {
+          "subject": "reported recovery",
+          "phrase": "found in a Culvert on fourth South"
+        }
+      ],
+      "bytes": 15533,
+      "sha256": "cc003313de42d3faa1903000e89c463075edbfc9f849b6d59c7f883a7399583d"
+    },
+    "utah-testimony": {
+      "name": "utah-testimony.ocr.txt",
+      "url": "https://newspaperarchive.com/utah-provo-daily-herald-jun-29-1972-p-1/",
+      "title": "Utah Provo Daily Herald Archives, Jun 29, 1972, p. 1",
+      "html_observation": {
+        "url": "https://newspaperarchive.com/utah-provo-daily-herald-jun-29-1972-p-1/",
+        "final_url": "https://newspaperarchive.com/utah-provo-daily-herald-jun-29-1972-p-1/",
+        "retrieved_utc": "2026-12-03T22:25:45+00:00",
+        "http_status": 200,
+        "bytes": 108052,
+        "sha256": "27b47227be8bec6741bf47ee6f45a9a27a8b4c46ec98e94a7380099293e765e5",
+        "content_type": "text/html; charset=utf-8"
+      },
+      "anchors": [
+        {
+          "subject": "Burns testimony",
+          "phrase": "Mccoy had intended to use his own Parachute"
+        },
+        {
+          "subject": "failure of intended use",
+          "phrase": "but was unable to because it started breaking up"
+        }
+      ],
+      "bytes": 14403,
+      "sha256": "042821b1c0245fcef5b41f9555ee6a6d19cd347cb97c1dc30e49d42150abd492"
+    },
+    "airport-sweep": {
+      "name": "airport-sweep.ocr.txt",
+      "url": "https://newspaperarchive.com/utah-provo-daily-herald-apr-09-1972-p-2/",
+      "title": "Utah Provo Daily Herald Archives, Apr 9, 1972, p. 2",
+      "html_observation": {
+        "url": "https://newspaperarchive.com/utah-provo-daily-herald-apr-9-1972-p-2/",
+        "final_url": "https://newspaperarchive.com/utah-provo-daily-herald-apr-09-1972-p-2/",
+        "retrieved_utc": "2026-12-03T22:25:44+00:00",
+        "http_status": 200,
+        "bytes": 110792,
+        "sha256": "65418ea0650527c693072f1947961418d9c2e9c084bed2a7644c605b142fb5f4",
+        "content_type": "text/html; charset=utf-8"
+      },
+      "anchors": [
+        {
+          "subject": "local correction",
+          "phrase": "search did not reveal the Parachute used"
+        },
+        {
+          "subject": "flare chutes",
+          "phrase": "three Small flare Shutes"
+        }
+      ],
+      "bytes": 16738,
+      "sha256": "c923e8aa7f895e80252c34e0271cdeb2ebdfd71e3878bbfa52f7a4ecdb33818d"
+    },
+    "crew": {
+      "name": "crew.ocr.txt",
+      "url": "https://newspaperarchive.com/utah-provo-daily-herald-apr-09-1972-p-1/",
+      "title": "Utah Provo Daily Herald Archives, Apr 9, 1972, p. 1",
+      "html_observation": {
+        "url": "https://newspaperarchive.com/utah-provo-daily-herald-apr-9-1972-p-1/",
+        "final_url": "https://newspaperarchive.com/utah-provo-daily-herald-apr-09-1972-p-1/",
+        "retrieved_utc": "2026-12-03T22:25:44+00:00",
+        "http_status": 200,
+        "bytes": 103673,
+        "sha256": "e029931215d36ecfea7dccf8ca9b875dd4ef52155e65ba3b82ec6f8da9b77806",
+        "content_type": "text/html; charset=utf-8"
+      },
+      "anchors": [
+        {
+          "subject": "pilot opinion",
+          "phrase": "inclined to think he used his own"
+        },
+        {
+          "subject": "copilot observation",
+          "phrase": "shove one or More parachutes"
+        }
+      ],
+      "bytes": 10026,
+      "sha256": "e46811460f0e01940a72af40eacdb6faa96acb970ee456b8746abec6ad8a430e"
+    },
+    "trial-tribune": {
+      "name": "trial-tribune.ocr.txt",
+      "url": "https://newspaperarchive.com/salt-lake-tribune-jun-28-1972-p-44/",
+      "title": "Salt Lake Tribune Newspaper Archives, Jun 28, 1972, p. 44",
+      "html_observation": {
+        "url": "https://newspaperarchive.com/salt-lake-tribune-jun-28-1972-p-44/",
+        "final_url": "https://newspaperarchive.com/salt-lake-tribune-jun-28-1972-p-44/",
+        "retrieved_utc": "2026-12-03T22:24:14+00:00",
+        "http_status": 200,
+        "bytes": 114340,
+        "sha256": "2dab11200cc2a21d45aea21b4948a46b2b6b31e472b881f6e29ae10d56a3c697",
+        "content_type": "text/html; charset=utf-8"
+      },
+      "anchors": [
+        {
+          "subject": "Springville exhibit",
+          "phrase": "a Parachute found near the free Way Foj Springville was introduced evidence"
+        }
+      ],
+      "bytes": 20373,
+      "sha256": "5fcaf6fd86aaa416cdea954f322b70aab76e12ee33227e71c95fe33fee173a39",
+      "previous_normalized_lock": "../audit-013/sources.json"
+    }
+  },
+  "reading_copies": {
+    "lemmon-valley.pdf": [
+      {
+        "part": "24",
+        "page": 254
+      },
+      {
+        "part": "25",
+        "page": 110
+      },
+      {
+        "part": "25",
+        "page": 109
+      },
+      {
+        "part": "110",
+        "page": 463
+      },
+      {
+        "part": "110",
+        "page": 464
+      },
+      {
+        "part": "110",
+        "page": 465
+      }
+    ],
+    "california-finds.pdf": [
+      {
+        "part": "28",
+        "page": 267
+      },
+      {
+        "part": "28",
+        "page": 268
+      },
+      {
+        "part": "28",
+        "page": 262
+      },
+      {
+        "part": "28",
+        "page": 263
+      },
+      {
+        "part": "28",
+        "page": 309
+      },
+      {
+        "part": "28",
+        "page": 406
+      },
+      {
+        "part": "28",
+        "page": 265
+      },
+      {
+        "part": "28",
+        "page": 266
+      },
+      {
+        "part": "28",
+        "page": 365
+      },
+      {
+        "part": "28",
+        "page": 374
+      }
+    ]
+  },
+  "lemmon_valley_forms": {
+    "sheriff-turnover": {
+      "part": "25",
+      "page": 110,
+      "copy": {
+        "part": "110",
+        "page": 464
+      },
+      "form_date": "1972-04-12",
+      "interview_date": "1972-04-10",
+      "box_pdf_points": [
+        119,
+        209,
+        493,
+        270
+      ],
+      "markings": {
+        "canopy_drawing": "48E7639-1",
+        "order": "AF 33(038)-6575",
+        "serial": "AF 49-205NG",
+        "manufactured": "Feb. 1950",
+        "maker": "Irving Air Chute Co., Inc.",
+        "manufacturer_number": "115590"
+      }
+    },
+    "air-guard-examination": {
+      "part": "25",
+      "page": 109,
+      "copy": {
+        "part": "110",
+        "page": 465
+      },
+      "form_date": "1972-04-13",
+      "interview_date": "1972-04-10",
+      "box_pdf_points": [
+        154,
+        222,
+        505,
+        305
+      ],
+      "markings": {
+        "canopy_drawing": "48E7639-1",
+        "order": "AF33 (038) - 6575",
+        "serial": "AF 49-205 NF",
+        "manufactured": "FEB. 1950",
+        "maker": "IRVING Air Chute Co., Inc.",
+        "manufacturer_number": "115590"
+      }
+    }
+  },
+  "additional_sources": {
+    "mccoy": {
+      "url": "https://www.fbi.gov/history/cases-and-criminals/richard-floyd-mccoy-jr",
+      "final_url": "https://www.fbi.gov/history/cases-and-criminals/richard-floyd-mccoy-jr",
+      "retrieved_utc": "2026-12-03T22:32:39+00:00",
+      "http_status": 200,
+      "bytes": 52353,
+      "sha256": "474cee40605614a6fbd3689a3621c4817a63f0798d30374603e75b9ec2f0f5ab",
+      "content_type": "text/html;charset=utf-8",
+      "review": "FBI public account of the Utah culvert find and airline supply."
+    },
+    "cooper": {
+      "url": "https://www.fbi.gov/history/cases-and-criminals/db-cooper-hijacking",
+      "final_url": "https://www.fbi.gov/history/cases-and-criminals/db-cooper-hijacking",
+      "retrieved_utc": "2026-12-03T22:32:37+00:00",
+      "http_status": 200,
+      "bytes": 52030,
+      "sha256": "e8bc34edd98b372764823b30f5e9dbe382d39e8dee381f27246f61b70e42a7df",
+      "content_type": "text/html;charset=utf-8",
+      "review": "Current FBI account of the unresolved identity and McCoy exclusion."
+    },
+    "uspa": {
+      "url": "https://www.uspa.org/skyjackerthe-richard-mccoy-jr-story",
+      "final_url": "https://www.uspa.org/skyjackerthe-richard-mccoy-jr-story",
+      "retrieved_utc": "2026-12-03T22:32:37+00:00",
+      "http_status": 200,
+      "bytes": 167185,
+      "sha256": "432fc2a882d760d524a27dccbc30fa921da84649c2bcb79ea5758035d38d1b35",
+      "content_type": "text/html; charset=utf-8",
+      "review": "2011 retrospective account of United equipment and the borrowed rig."
+    },
+    "provo-scrapbook": {
+      "url": "https://archives.utah.gov/research/inventories/series/30341/",
+      "final_url": "https://archives.utah.gov/research/inventories/series/30341/",
+      "retrieved_utc": "2026-12-03T22:30:11+00:00",
+      "http_status": 200,
+      "bytes": 146725,
+      "sha256": "c57b951f3777e795adc18b2bbac2cedb0850173a4b5a2b0c0e75f1f232160fa8",
+      "content_type": "text/html; charset=UTF-8",
+      "review": "Utah Division of Archives series 30341, box 11 described as albums for 1970–1972. No article-level index entry for the exhibit verified."
+    },
+    "springville-library": {
+      "url": "https://www.springvilleutah.gov/library/resources/local-history/",
+      "final_url": "https://www.springvilleutah.gov/library/resources/local-history/",
+      "retrieved_utc": "2026-12-03T22:24:14+00:00",
+      "http_status": 200,
+      "bytes": 44846,
+      "sha256": "c0fad25134b72802c307d30d25d2b56c8bb8c03c3a40847776211ed3ff83838a",
+      "content_type": "text/html; charset=UTF-8",
+      "review": "Library links Springville Herald 1924–2008 via Utah Digital Newspapers."
+    },
+    "utah-digitization": {
+      "url": "https://archives.utah.gov/2017/12/15/ushrab-grant-adds-newspapers-online/",
+      "final_url": "https://archives.utah.gov/2017/12/15/ushrab-grant-adds-newspapers-online/",
+      "retrieved_utc": "2026-12-03T22:24:14+00:00",
+      "http_status": 200,
+      "bytes": 182798,
+      "sha256": "9673a21d28b999075ddee27233748abca6f0653183410500f63c692cae511eff",
+      "content_type": "text/html; charset=UTF-8",
+      "review": "2017 state account of the newspaper digitization project."
+    },
+    "ritter-papers": {
+      "url": "https://www.fjc.gov/node/1386971",
+      "final_url": "https://www.fjc.gov/node/1386971",
+      "retrieved_utc": "2026-12-03T22:44:09+00:00",
+      "http_status": 200,
+      "bytes": 48153,
+      "sha256": "c680b6ab59c5f134e9936f24733407b3809b8788609d4bab7346d30dfcce3ac3",
+      "content_type": "text/html; charset=utf-8",
+      "review": "Federal Judicial Center lists restricted University of Utah Willis W. Ritter papers (1918–1977), including case material. This description names no McCoy trial record."
+    }
+  },
+  "coordinate_convention": "Boxes use PDF page points with the origin at the top left in PyMuPDF. Markings are manual readings of the printed report text. No canopy-label image appears on these pages.",
+  "image_comparison": "Question: can all closure grommets and cones on one modern container be counted from the reviewed pictures? Count only if the whole closure can be inspected; otherwise leave the count unknown. These are seven published views of the claim, not seven independent identifications."
+}

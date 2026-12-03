@@ -1,0 +1,192 @@
+{
+  "canopy_markings_sha256": "6ed1c6e39c5fdc994f6ba1d67633f31c528c718da7992a6fe0087e2fbe2ed694",
+  "marking_crops": {
+    "air-guard-examination": {
+      "height": 232,
+      "png_sha256": "b3c9495ce45a21906b1070cb28aa82df8e50cc5d150b7b9bc6cb7dde925509f3",
+      "width": 976
+    },
+    "sheriff-turnover": {
+      "height": 170,
+      "png_sha256": "e6a7b32f86d435d4e41585b3b787e3e5ed8ae3a98a1c8e65acacec1b6b112a02",
+      "width": 1040
+    }
+  },
+  "press_locators_sha256": "601836a2395e9dde94c34009ca0798aca658c308712c216e467802281d603283",
+  "reading_copies": {
+    "california-finds.pdf": {
+      "bytes": 468129,
+      "pages": [
+        {
+          "extract_page": 1,
+          "grayscale_144dpi": {
+            "height": 1528,
+            "sha256": "7bfe360b765aff948ff60efc4a3a028009632ec057bd17c739a141e98fbbe7bc",
+            "width": 1168
+          },
+          "part": "28",
+          "source_page": 267
+        },
+        {
+          "extract_page": 2,
+          "grayscale_144dpi": {
+            "height": 1528,
+            "sha256": "f9ec9bfea7ce470a53ad551041a137f7065152c6b08ea5310e2f686f63d314b1",
+            "width": 1168
+          },
+          "part": "28",
+          "source_page": 268
+        },
+        {
+          "extract_page": 3,
+          "grayscale_144dpi": {
+            "height": 1528,
+            "sha256": "d43c468910d3764a7245e7313acfa7bc7fd566a991ec264619b0ccdc7aa03c9d",
+            "width": 1164
+          },
+          "part": "28",
+          "source_page": 262
+        },
+        {
+          "extract_page": 4,
+          "grayscale_144dpi": {
+            "height": 1526,
+            "sha256": "2e66c037ce23d2a9eeed74a6b8fe0c771ada36191baf94d6a732b8eef242eaa9",
+            "width": 1168
+          },
+          "part": "28",
+          "source_page": 263
+        },
+        {
+          "extract_page": 5,
+          "grayscale_144dpi": {
+            "height": 1524,
+            "sha256": "e7058275c937a97a263e82300392418659d7ff05b869c8f8c02e1059704f083c",
+            "width": 1172
+          },
+          "part": "28",
+          "source_page": 309
+        },
+        {
+          "extract_page": 6,
+          "grayscale_144dpi": {
+            "height": 1530,
+            "sha256": "856f1dfdf97c026925278c441c2b529736d05566be3610f8a3c6f803a201fc56",
+            "width": 1176
+          },
+          "part": "28",
+          "source_page": 406
+        },
+        {
+          "extract_page": 7,
+          "grayscale_144dpi": {
+            "height": 1520,
+            "sha256": "bed7331e0476efa0b43c10e2e799873347233bc0c905904039c2133634405efb",
+            "width": 1230
+          },
+          "part": "28",
+          "source_page": 265
+        },
+        {
+          "extract_page": 8,
+          "grayscale_144dpi": {
+            "height": 1522,
+            "sha256": "805b1906937e2cd6ee44bd3f8c60399a8a3903260f80abd1fc5232a7f0ffaae9",
+            "width": 1236
+          },
+          "part": "28",
+          "source_page": 266
+        },
+        {
+          "extract_page": 9,
+          "grayscale_144dpi": {
+            "height": 1532,
+            "sha256": "69cc67160cc2633d99965968bb5ed56b63d6a4eaae26d50faaa14b77610d7aed",
+            "width": 1176
+          },
+          "part": "28",
+          "source_page": 365
+        },
+        {
+          "extract_page": 10,
+          "grayscale_144dpi": {
+            "height": 1528,
+            "sha256": "77ee3bdbebeaf36819bba0e9fa05d73e114bfc40c2b59f92774414e06cb61f0b",
+            "width": 1180
+          },
+          "part": "28",
+          "source_page": 374
+        }
+      ],
+      "sha256": "0c77bf4a1e88a8ff46523e8b510db814b381e36f9300c99d8b169a30cc5f3db0"
+    },
+    "lemmon-valley.pdf": {
+      "bytes": 309086,
+      "pages": [
+        {
+          "extract_page": 1,
+          "grayscale_144dpi": {
+            "height": 1520,
+            "sha256": "820560c2edadabf0e7ab9d3284769bb632904abfa6f35c089688c53ae6c96d04",
+            "width": 1168
+          },
+          "part": "24",
+          "source_page": 254
+        },
+        {
+          "extract_page": 2,
+          "grayscale_144dpi": {
+            "height": 1530,
+            "sha256": "02e1d6381e8a695b01e93fb4a51502723acc27a519f20d9560e8698c0c777159",
+            "width": 1170
+          },
+          "part": "25",
+          "source_page": 110
+        },
+        {
+          "extract_page": 3,
+          "grayscale_144dpi": {
+            "height": 1542,
+            "sha256": "d8b88a272cb3b05283994ce7841740bd40cb67ce9d7c6815c7fed3664b939208",
+            "width": 1194
+          },
+          "part": "25",
+          "source_page": 109
+        },
+        {
+          "extract_page": 4,
+          "grayscale_144dpi": {
+            "height": 1520,
+            "sha256": "a579ed0b5cf4deb9d20c83b299918be231694e3964a0ff80ecdc5aba7c9e63c9",
+            "width": 1164
+          },
+          "part": "110",
+          "source_page": 463
+        },
+        {
+          "extract_page": 5,
+          "grayscale_144dpi": {
+            "height": 1532,
+            "sha256": "491c3fce12f6a325367aed44ce13b91c1f44a2658e194aeb4117cd59d3f19792",
+            "width": 1174
+          },
+          "part": "110",
+          "source_page": 464
+        },
+        {
+          "extract_page": 6,
+          "grayscale_144dpi": {
+            "height": 1534,
+            "sha256": "116dfeedc0d8b8da52ceb6d11c1467a810f5246ca9923fbcd93d7676362d75ba",
+            "width": 1174
+          },
+          "part": "110",
+          "source_page": 465
+        }
+      ],
+      "sha256": "f9f630c89ad89ded39bda30d2e862f7de3ff112cab0df8379a6048194b1fefd3"
+    }
+  },
+  "source_register_sha256": "44ad8bac0d67020ac2f0816ee44ee911c092349dd8acb42eba2fc15b7935edba",
+  "status": "complete"
+}

@@ -4,7 +4,11 @@ An independent investigation of the published particle data from D. B. Cooper's 
 
 **[Start here for the plain-language summary](docs/WHAT-THE-RECORDS-SHOW.md)** of the tie measurements, conflicting parachute accounts, witness statements, fingerprints, DNA and the seat-hair trail. It links each finding to the public claim or original record it tests.
 
-**Current milestone — Audit 013 finds the FBI’s typewriter comparison and a trial date for the Utah parachute.**
+**Current milestone — Audit 014 finds a street for the Springville exhibit and a hardware comparison for Cooper’s missing pack.**
+
+Two Utah papers place a parachute near the Springville freeway and describe testimony about supplied gear found in a Fourth South culvert. The court exhibit number is still missing. In a separate Cooper file, rigger Earl Cossey distinguished a recovered California seat pack with two grommets and two cones from his description of the supplied back pack with four of each. Seven published photos of the modern find leave part of its closure out of view. The FBI continues to list McCoy as ruled out. [Audit 014 and unsent request](docs/AUDIT-014.md) · [October 1972 comparison](results/audit-014/record-run/california-finds.pdf#page=3) · [Reproduction and verification](results/audit-014/VALIDATION.md)
+
+**Audit 013 finds the FBI’s typewriter comparison and a trial date for the Utah parachute.**
 
 On April 21, 1972 the FBI Laboratory identified the Smith-Corona Electra 120 that produced three documents in McCoy’s United Airlines case. Its comparison with documents from the Cooper case “disclosed nothing of significance.” A contemporary trial report places a parachute recovered near Springville in court on June 27. That points to a specific session in Utah criminal case 72-33. The FBI communications and the federal docket for a later records lawsuit give additional places to look for exhibit paperwork. Cooper’s identity remains open. [Audit 013](docs/AUDIT-013.md) · [Original laboratory report and transmittal](results/audit-013/record-run/laboratory.pdf) · [Verification](results/audit-013/VALIDATION.md)
 
@@ -97,7 +101,9 @@ See [Audit 004](docs/AUDIT-004.md), the [complete candidate dossier](results/aud
 | [`results/audit-009/`](results/audit-009/) | Court data, original docket image, nine source pages, archive search and validation |
 | [`docs/AUDIT-010.md`](docs/AUDIT-010.md) | Patterson’s parachute claim, McCoy’s named criminal filing and the records needed to identify the gear |
 | [`results/audit-010/`](results/audit-010/) | Federal court records, historical field definitions, FBI teletype, press sources and verification |
-| [`docs/WHAT-THE-RECORDS-SHOW.md`](docs/WHAT-THE-RECORDS-SHOW.md) | Plain-language guide to the public claims and project findings through Audit 013 |
+| [`docs/WHAT-THE-RECORDS-SHOW.md`](docs/WHAT-THE-RECORDS-SHOW.md) | Plain-language guide to the public claims and project findings through Audit 014 |
+| [`docs/AUDIT-014.md`](docs/AUDIT-014.md) | Fourth South recovery, trial testimony, Nevada inscriptions, two California comparisons and unsent request |
+| [`results/audit-014/`](results/audit-014/) | Sixteen FBI pages, inscription crops, press locators, source register, searches and verification |
 | [`docs/AUDIT-013.md`](docs/AUDIT-013.md) | McCoy typewriter examination, June 27 parachute exhibit lead and records requests |
 | [`results/audit-013/`](results/audit-013/) | FBI laboratory and case-review pages, civil court row, sources, searches and verification |
 | [`docs/AUDIT-012.md`](docs/AUDIT-012.md) | Oakland supply lead, period records, appellate locations and unsent request |
@@ -309,6 +315,17 @@ diff -r results/audit-013/record-run runs/records-013
 ```
 
 The [verification record](results/audit-013/VALIDATION.md) gives the eight-page source map and the exact court row.
+
+### Audit 014 parachute recovery records
+
+Use the same pinned PDF libraries as Audit 013. This command also verifies the five press texts, the Idaho issue and seven published photographs.
+
+```bash
+PYTHONPATH=src python research/audit014_recoveries.py --cache runs/recoveries-014 --output runs/records-014
+diff -r results/audit-014/record-run runs/records-014
+```
+
+The verification record maps all 16 pages to the complete FBI volumes and documents the two publisher deliveries of one harness photograph. [Audit 014 verification](results/audit-014/VALIDATION.md)
 
 ## Interpretation rules
 

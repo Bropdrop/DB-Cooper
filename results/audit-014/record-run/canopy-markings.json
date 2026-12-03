@@ -1,0 +1,44 @@
+{
+  "canopy_drawing": {
+    "agree_ignoring_format": true,
+    "readings": {
+      "air-guard-examination": "48E7639-1",
+      "sheriff-turnover": "48E7639-1"
+    }
+  },
+  "maker": {
+    "agree_ignoring_format": true,
+    "readings": {
+      "air-guard-examination": "IRVING Air Chute Co., Inc.",
+      "sheriff-turnover": "Irving Air Chute Co., Inc."
+    }
+  },
+  "manufactured": {
+    "agree_ignoring_format": true,
+    "readings": {
+      "air-guard-examination": "FEB. 1950",
+      "sheriff-turnover": "Feb. 1950"
+    }
+  },
+  "manufacturer_number": {
+    "agree_ignoring_format": true,
+    "readings": {
+      "air-guard-examination": "115590",
+      "sheriff-turnover": "115590"
+    }
+  },
+  "order": {
+    "agree_ignoring_format": true,
+    "readings": {
+      "air-guard-examination": "AF33 (038) - 6575",
+      "sheriff-turnover": "AF 33(038)-6575"
+    }
+  },
+  "serial": {
+    "agree_ignoring_format": false,
+    "readings": {
+      "air-guard-examination": "AF 49-205 NF",
+      "sheriff-turnover": "AF 49-205NG"
+    }
+  }
+}
