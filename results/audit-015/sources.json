@@ -1,0 +1,268 @@
+{
+  "review_utc": "2026-12-03",
+  "baseline_git_commit": "a8f492d8a5869ce32d0df0b48969c2d6f6d28b0b",
+  "page_convention": "One-based physical pages of the named complete FBI Vault PDFs. Cooper and McCoy refer to separate official collections.",
+  "volumes": [
+    {
+      "part": "Cooper-26",
+      "name": "part-026.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2026/at_download/file",
+      "retrieved_utc": "2026-12-03T14:19:02.656676+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2026/at_download/file",
+      "bytes": 22049290,
+      "sha256": "30280fa530db3a383ff042dec7939f121cc70f54fb4d87d0ba0891b75ee13f04",
+      "content_type": "application/pdf",
+      "reused_lock": "../audit-008/sources.json"
+    },
+    {
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2029/at_download/file",
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2029/at_download/file",
+      "retrieved_utc": "2026-12-03T22:58:02+00:00",
+      "http_status": 200,
+      "bytes": 22497462,
+      "sha256": "a28be83acf470b5ced37ca1571818b4768980704efcbeb9c5176765009fc1e92",
+      "content_type": "application/pdf",
+      "name": "part-029.pdf",
+      "part": "Cooper-29"
+    },
+    {
+      "part": "Cooper-34",
+      "name": "part-034.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2034/at_download/file",
+      "retrieved_utc": "2026-12-03T03:34:14.594065+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2034/at_download/file",
+      "bytes": 21348150,
+      "sha256": "ce58c0a7c197b61b5ac9d423267bd4d8f71768c5fba719a974f78d9620721edd",
+      "content_type": "application/pdf",
+      "reused_lock": "../audit-007/sources.json"
+    },
+    {
+      "part": "Cooper-45",
+      "name": "part-045.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2045/at_download/file",
+      "retrieved_utc": "2026-12-03T14:39:55.071552+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2045/at_download/file",
+      "bytes": 21712304,
+      "sha256": "76975069483a19f2f6bda73eaeec61585216b7a5dffc62f185a227ed474cc88b",
+      "content_type": "application/pdf",
+      "reused_lock": "../audit-008/sources.json"
+    },
+    {
+      "part": "Cooper-110",
+      "name": "part-110.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-part-110/at_download/file",
+      "requested_utc": "2026-12-03T02:34:34.261617+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-part-110/at_download/file",
+      "content_type": "application/pdf",
+      "bytes": 40387001,
+      "sha256": "3b0473ccd839c9a6ff5c79463528d8d2e2717f4e1e88b941b1eb9eac9098c5d5",
+      "reused_lock": "../audit-007/sources.json"
+    },
+    {
+      "url": "https://vault.fbi.gov/richard-mccoy/Richard%20McCoy%20Part%2001/at_download/file",
+      "final_url": "https://vault.fbi.gov/richard-mccoy/Richard%20McCoy%20Part%2001/at_download/file",
+      "retrieved_utc": "2026-12-03T22:58:04+00:00",
+      "http_status": 200,
+      "bytes": 46206963,
+      "sha256": "c06d6092885975bfddb7824622ff3b5cb807e281891b0d50dfca2b0d841cc9ac",
+      "content_type": "application/pdf",
+      "part": "McCoy-1",
+      "name": "mccoy-1.pdf",
+      "pages": 699
+    },
+    {
+      "url": "https://vault.fbi.gov/richard-mccoy/Richard%20McCoy%20Part%2002%20%28Final%29/at_download/file",
+      "final_url": "https://vault.fbi.gov/richard-mccoy/Richard%20McCoy%20Part%2002%20%28Final%29/at_download/file",
+      "retrieved_utc": "2026-12-03T22:58:03+00:00",
+      "http_status": 200,
+      "bytes": 54661192,
+      "sha256": "2a7890363502793907e24c8af91322d43c01d36d4aaa9d36c2fcd4a9e0a6cbb8",
+      "content_type": "application/pdf",
+      "part": "McCoy-2",
+      "name": "mccoy-2.pdf",
+      "pages": 679
+    }
+  ],
+  "reading_copies": {
+    "cooper-decision.pdf": [
+      {
+        "part": "Cooper-110",
+        "page": 513
+      },
+      {
+        "part": "Cooper-26",
+        "page": 268
+      },
+      {
+        "part": "Cooper-26",
+        "page": 271
+      },
+      {
+        "part": "Cooper-110",
+        "page": 405
+      },
+      {
+        "part": "Cooper-29",
+        "page": 8
+      },
+      {
+        "part": "Cooper-110",
+        "page": 397
+      },
+      {
+        "part": "Cooper-34",
+        "page": 347
+      },
+      {
+        "part": "Cooper-110",
+        "page": 396
+      },
+      {
+        "part": "Cooper-110",
+        "page": 395
+      },
+      {
+        "part": "Cooper-110",
+        "page": 394
+      },
+      {
+        "part": "Cooper-110",
+        "page": 393
+      }
+    ],
+    "interviews-and-immunity.pdf": [
+      {
+        "part": "McCoy-1",
+        "page": 181
+      },
+      {
+        "part": "McCoy-1",
+        "page": 26
+      },
+      {
+        "part": "McCoy-1",
+        "page": 27
+      },
+      {
+        "part": "McCoy-1",
+        "page": 32
+      },
+      {
+        "part": "McCoy-1",
+        "page": 91
+      },
+      {
+        "part": "McCoy-1",
+        "page": 95
+      }
+    ],
+    "utah-reserves.pdf": [
+      {
+        "part": "McCoy-2",
+        "page": 227
+      },
+      {
+        "part": "McCoy-2",
+        "page": 228
+      },
+      {
+        "part": "McCoy-2",
+        "page": 229
+      },
+      {
+        "part": "McCoy-1",
+        "page": 247
+      },
+      {
+        "part": "McCoy-1",
+        "page": 116
+      },
+      {
+        "part": "McCoy-2",
+        "page": 444
+      },
+      {
+        "part": "McCoy-1",
+        "page": 120
+      },
+      {
+        "part": "McCoy-1",
+        "page": 679
+      }
+    ],
+    "home-and-receipt.pdf": [
+      {
+        "part": "McCoy-1",
+        "page": 695
+      },
+      {
+        "part": "McCoy-1",
+        "page": 117
+      },
+      {
+        "part": "McCoy-1",
+        "page": 637
+      },
+      {
+        "part": "McCoy-1",
+        "page": 642
+      },
+      {
+        "part": "McCoy-1",
+        "page": 643
+      },
+      {
+        "part": "McCoy-1",
+        "page": 638
+      },
+      {
+        "part": "McCoy-2",
+        "page": 254
+      },
+      {
+        "part": "McCoy-2",
+        "page": 609
+      }
+    ],
+    "buffalo-recollection.pdf": [
+      {
+        "part": "Cooper-45",
+        "page": 210
+      },
+      {
+        "part": "Cooper-45",
+        "page": 211
+      },
+      {
+        "part": "Cooper-45",
+        "page": 212
+      },
+      {
+        "part": "Cooper-45",
+        "page": 213
+      },
+      {
+        "part": "McCoy-1",
+        "page": 628
+      }
+    ]
+  },
+  "ocr_volumes": [
+    "McCoy-1",
+    "McCoy-2"
+  ],
+  "ocr_language": {
+    "name": "eng.traineddata",
+    "bytes": 4113088,
+    "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+    "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/4.1.0/eng.traineddata",
+    "final_url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/4.1.0/eng.traineddata",
+    "retrieved_utc": "2026-12-03T23:08:15+00:00",
+    "http_status": 200,
+    "content_type": "application/octet-stream"
+  }
+}

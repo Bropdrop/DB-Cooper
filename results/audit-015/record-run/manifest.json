@@ -1,0 +1,418 @@
+{
+  "outputs": {
+    "buffalo-recollection.pdf": {
+      "bytes": 179926,
+      "pages": [
+        {
+          "extract_page": 1,
+          "grayscale_144dpi": {
+            "height": 1596,
+            "sha256": "ee9dd6387b299ddbb5555ebf7151ec8676878d0ea6c93f4f66367b9acf712efd",
+            "width": 1226
+          },
+          "part": "Cooper-45",
+          "source_page": 210
+        },
+        {
+          "extract_page": 2,
+          "grayscale_144dpi": {
+            "height": 1612,
+            "sha256": "51c775847f4c88aa27e33f2d3f7439ab7dbe0e30c1e6576458c1f9b81b6f5cff",
+            "width": 1242
+          },
+          "part": "Cooper-45",
+          "source_page": 211
+        },
+        {
+          "extract_page": 3,
+          "grayscale_144dpi": {
+            "height": 1604,
+            "sha256": "a71c2260457d7964bdf2396660b90fa1c784c537ec3b77a3139dac660ca3c20d",
+            "width": 1222
+          },
+          "part": "Cooper-45",
+          "source_page": 212
+        },
+        {
+          "extract_page": 4,
+          "grayscale_144dpi": {
+            "height": 1580,
+            "sha256": "ae70352b10117ce90e98eee9b57605c5cd5e342f2742a75f97841860d3d660f7",
+            "width": 1220
+          },
+          "part": "Cooper-45",
+          "source_page": 213
+        },
+        {
+          "extract_page": 5,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "268f24cbd893b2856d68c8e95d65143142e00591dee92367311cffe87255dbb6",
+            "width": 1222
+          },
+          "part": "McCoy-1",
+          "source_page": 628
+        }
+      ],
+      "sha256": "40104d3b692ec3993f6360d33fb5e35571725b3135ba41019a60b6d1c2d43af5"
+    },
+    "cooper-decision.pdf": {
+      "bytes": 533555,
+      "pages": [
+        {
+          "extract_page": 1,
+          "grayscale_144dpi": {
+            "height": 1514,
+            "sha256": "0469acee2b96e8818b75a154ab647b0f4096861aa869119ee993a74fa3376c4d",
+            "width": 1218
+          },
+          "part": "Cooper-110",
+          "source_page": 513
+        },
+        {
+          "extract_page": 2,
+          "grayscale_144dpi": {
+            "height": 1530,
+            "sha256": "8d7761d0f7087b66e73d984ec268e989446e9ba8d209324f2a75e9a5425a0caf",
+            "width": 1172
+          },
+          "part": "Cooper-26",
+          "source_page": 268
+        },
+        {
+          "extract_page": 3,
+          "grayscale_144dpi": {
+            "height": 1524,
+            "sha256": "cbd32f2f82b6328bb552fd1fd4754bf5ed0ffcb0a50f76fbacbe75b50f12ae3a",
+            "width": 1168
+          },
+          "part": "Cooper-26",
+          "source_page": 271
+        },
+        {
+          "extract_page": 4,
+          "grayscale_144dpi": {
+            "height": 1526,
+            "sha256": "326448390095cb93a1a613f99b2eb01df65c71ef4331fa685cb03ec9715bb551",
+            "width": 1162
+          },
+          "part": "Cooper-110",
+          "source_page": 405
+        },
+        {
+          "extract_page": 5,
+          "grayscale_144dpi": {
+            "height": 1526,
+            "sha256": "4c022143c8d1775675371b06593c80d10b5cf29f2f4771de99f0a28a7b3724d7",
+            "width": 1168
+          },
+          "part": "Cooper-29",
+          "source_page": 8
+        },
+        {
+          "extract_page": 6,
+          "grayscale_144dpi": {
+            "height": 1514,
+            "sha256": "39723fbac0fd03d33867c346e158e348f8d103bb03cbc383afd1ec66901fb43d",
+            "width": 1158
+          },
+          "part": "Cooper-110",
+          "source_page": 397
+        },
+        {
+          "extract_page": 7,
+          "grayscale_144dpi": {
+            "height": 1518,
+            "sha256": "6df02f695dafd0aa311b119222fbd2cd53da10f037e3a97c887846e3516d1fb1",
+            "width": 1150
+          },
+          "part": "Cooper-34",
+          "source_page": 347
+        },
+        {
+          "extract_page": 8,
+          "grayscale_144dpi": {
+            "height": 1536,
+            "sha256": "d2517211a15ef5a7b33e523774e78d7328879ddff0944ee0be7fcd88be88fea8",
+            "width": 1174
+          },
+          "part": "Cooper-110",
+          "source_page": 396
+        },
+        {
+          "extract_page": 9,
+          "grayscale_144dpi": {
+            "height": 1522,
+            "sha256": "167d9bdc99e6d9475125d5c28279841df59644651e5e4c60908587aaf4705710",
+            "width": 1154
+          },
+          "part": "Cooper-110",
+          "source_page": 395
+        },
+        {
+          "extract_page": 10,
+          "grayscale_144dpi": {
+            "height": 1524,
+            "sha256": "f7de8e8fdd0cb064828e67ed9d0fefc6ba0da33df8cf841a5d71f8d7a6f9cf85",
+            "width": 1178
+          },
+          "part": "Cooper-110",
+          "source_page": 394
+        },
+        {
+          "extract_page": 11,
+          "grayscale_144dpi": {
+            "height": 1518,
+            "sha256": "8804a67babe5496e6af1c69ad85cfe3dfef364d7ab74de40e546234355dfdd18",
+            "width": 1150
+          },
+          "part": "Cooper-110",
+          "source_page": 393
+        }
+      ],
+      "sha256": "c9a5bd721cdcd193f030a847a122876330b9b28da94358dd8747b99a173a5b54"
+    },
+    "home-and-receipt.pdf": {
+      "bytes": 185130,
+      "pages": [
+        {
+          "extract_page": 1,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "84ef5a161957dafb0041bbda2715a2aca8e184453ad56aa513753491b560a5d2",
+            "width": 1222
+          },
+          "part": "McCoy-1",
+          "source_page": 695
+        },
+        {
+          "extract_page": 2,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "8e2d8f04353cb70b122e9b7ce67949733c841a119f81f2591d090e7695350ece",
+            "width": 1222
+          },
+          "part": "McCoy-1",
+          "source_page": 117
+        },
+        {
+          "extract_page": 3,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "1cfaa8aff284a6871ca67b2965e46f87132efcfd89c8d2e7b853b50de156d238",
+            "width": 1222
+          },
+          "part": "McCoy-1",
+          "source_page": 637
+        },
+        {
+          "extract_page": 4,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "d710cefb05b8bb9ce054e31b77f78ceaf853e305dbfbf0b06313636c0ed265f7",
+            "width": 1222
+          },
+          "part": "McCoy-1",
+          "source_page": 642
+        },
+        {
+          "extract_page": 5,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "14edce591d40a3a0d8eff2166e7be67ad72dad47410a4c8d41938353a5355b37",
+            "width": 1222
+          },
+          "part": "McCoy-1",
+          "source_page": 643
+        },
+        {
+          "extract_page": 6,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "3ea1e05e5dff3222db3180143888d60d005c7bd12e3f6182bfeffac01d1ca2a4",
+            "width": 1222
+          },
+          "part": "McCoy-1",
+          "source_page": 638
+        },
+        {
+          "extract_page": 7,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "2fc4ba41809ea060bc3671e5a9195997ee2bbd75f23995ab481da09bece9b3ce",
+            "width": 1222
+          },
+          "part": "McCoy-2",
+          "source_page": 254
+        },
+        {
+          "extract_page": 8,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "377c47b782415b3f79ee65fd042a7f6182026b2a5cf60f7eecf24288ca1eb675",
+            "width": 1222
+          },
+          "part": "McCoy-2",
+          "source_page": 609
+        }
+      ],
+      "sha256": "933a8cb4ac0eb641f929918823af886ce3734e2705005cfe0006adfee002b96e"
+    },
+    "interviews-and-immunity.pdf": {
+      "bytes": 166420,
+      "pages": [
+        {
+          "extract_page": 1,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "cc11b46303ba4fa829e01db6b855419cbc8a05b597052ae09a7600b9eef9533b",
+            "width": 1222
+          },
+          "part": "McCoy-1",
+          "source_page": 181
+        },
+        {
+          "extract_page": 2,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "b5f06fdf876cb8cc8b2593fe9955ee767222808c55db3b8da00077f00bdcb832",
+            "width": 1222
+          },
+          "part": "McCoy-1",
+          "source_page": 26
+        },
+        {
+          "extract_page": 3,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "0b8c2a13e2449e1ef10ce79892b732ce56fc665dd168437f32b5f7c91d35702c",
+            "width": 1222
+          },
+          "part": "McCoy-1",
+          "source_page": 27
+        },
+        {
+          "extract_page": 4,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "886b533bf71a655405bce26dbddbacd16c93aefe89ba910a127fb562048dbfae",
+            "width": 1222
+          },
+          "part": "McCoy-1",
+          "source_page": 32
+        },
+        {
+          "extract_page": 5,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "27382c75f8db64f32f9523b333ccc82fab387acb67ef9a4177c65d993a6e9a80",
+            "width": 1222
+          },
+          "part": "McCoy-1",
+          "source_page": 91
+        },
+        {
+          "extract_page": 6,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "b12078f26f872be234f71d4da6ad34c3e034f7c2a6a0972999e669e2c506d603",
+            "width": 1222
+          },
+          "part": "McCoy-1",
+          "source_page": 95
+        }
+      ],
+      "sha256": "cdbd99472185181a3e7f2f5ffe8bdfbe5698f76d1fcb8afa3d420188fc9c174f"
+    },
+    "utah-reserves.pdf": {
+      "bytes": 165473,
+      "pages": [
+        {
+          "extract_page": 1,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "432f06011f87c5169ab6561c10d2a5e00fa76b47c8b7fc0ea88d37581f5f8bdb",
+            "width": 1222
+          },
+          "part": "McCoy-2",
+          "source_page": 227
+        },
+        {
+          "extract_page": 2,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "da7b0e2620075f8e252a1aac8605af94b5f42278cd09dec8649983efa589707f",
+            "width": 1222
+          },
+          "part": "McCoy-2",
+          "source_page": 228
+        },
+        {
+          "extract_page": 3,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "951a4870cc5b36ba14c2104e15df157bd025c8bf60b4a01169695e154d99552b",
+            "width": 1222
+          },
+          "part": "McCoy-2",
+          "source_page": 229
+        },
+        {
+          "extract_page": 4,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "cb38d36f599ac235d84a4e58419182e5165d777583bc6c8c114f7cdd26a521d3",
+            "width": 1222
+          },
+          "part": "McCoy-1",
+          "source_page": 247
+        },
+        {
+          "extract_page": 5,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "532293dcdb4dfb3e59492d445396c74b5ca340db22dc79d07fc60c0d82518ff5",
+            "width": 1222
+          },
+          "part": "McCoy-1",
+          "source_page": 116
+        },
+        {
+          "extract_page": 6,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "d33bab4ca8c8d9c24f62f652f047593f88c4c4afa5ae28af56a8ede57d133395",
+            "width": 1222
+          },
+          "part": "McCoy-2",
+          "source_page": 444
+        },
+        {
+          "extract_page": 7,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "2d9bf90d89ed26aa8e4d5220b935ccca4719ab504dddea06c2b845b1d35ac7c7",
+            "width": 1222
+          },
+          "part": "McCoy-1",
+          "source_page": 120
+        },
+        {
+          "extract_page": 8,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "cc95d0fd0b0fd6d04fbefd8fe937ee6a98aabcb1e8652c0019b9d2eb0fd803db",
+            "width": 1222
+          },
+          "part": "McCoy-1",
+          "source_page": 679
+        }
+      ],
+      "sha256": "aa2af9695d7b4866ca9695f7862092926574ea2af0d7a4eb8b41db56bc593630"
+    }
+  },
+  "pymupdf": "1.26.6",
+  "pypdf": "6.21.4",
+  "sources_sha256": "d4d566b8f92fcaebf9737c0f87ca6f339041949468678ecfcc833dd8e9807361",
+  "status": "complete"
+}

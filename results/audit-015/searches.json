@@ -1,0 +1,994 @@
+{
+  "review_utc": "2026-12-03",
+  "scope": "Public index lookups, not the total holdings of the FBI or any court. HTTP byte counts and SHA-256 below identify observations and may change as a live service updates. Source PDFs are separately byte-locked in sources.json.",
+  "public_pages_reviewed": {
+    "own-vault": {
+      "url": "https://vault.fbi.gov/richard-mccoy",
+      "final_url": "https://vault.fbi.gov/richard-mccoy",
+      "retrieved_utc": "2026-12-03T22:57:48+00:00",
+      "http_status": 200,
+      "bytes": 18688,
+      "sha256": "5ca1413fd635d085943718938c295f0956cd9499030678a9cc0afa31f45bde35",
+      "content_type": "text/html;charset=utf-8",
+      "purpose": "Official FBI Richard McCoy collection, two PDF volumes."
+    },
+    "vault-search": {
+      "url": "https://vault.fbi.gov/search?SearchableText=Richard+McCoy",
+      "final_url": "https://vault.fbi.gov/search?SearchableText=Richard+McCoy",
+      "retrieved_utc": "2026-12-03T22:57:49+00:00",
+      "http_status": 200,
+      "bytes": 121330,
+      "sha256": "32a584ee038301b07f2bc2ae41b909d5a03658134018efe39f82560aab836dba",
+      "content_type": "text/html;charset=utf-8",
+      "purpose": "Official Vault title discovery."
+    },
+    "cooper-history": {
+      "url": "https://www.fbi.gov/history/cases-and-criminals/db-cooper-hijacking",
+      "final_url": "https://www.fbi.gov/history/cases-and-criminals/db-cooper-hijacking",
+      "retrieved_utc": "2026-12-03T22:56:09+00:00",
+      "http_status": 200,
+      "bytes": 52030,
+      "sha256": "3fb392c86f330445807aa4dd31c917c07f5b7886160b0baadaef53a55be8b6a2",
+      "content_type": "text/html;charset=utf-8",
+      "purpose": "FBI Cooper case history, checked the continuing public exclusion and physical descriptions."
+    },
+    "subject-history": {
+      "url": "https://www.fbi.gov/history/cases-and-criminals/richard-floyd-mccoy-jr/",
+      "final_url": "https://www.fbi.gov/history/cases-and-criminals/richard-floyd-mccoy-jr/",
+      "retrieved_utc": "2026-12-03T22:56:18+00:00",
+      "http_status": 200,
+      "bytes": 52353,
+      "sha256": "c9daccd487b2a12620cd4e629c32baaf353b7681b76336878d199d55ed866972",
+      "content_type": "text/html;charset=utf-8",
+      "purpose": "FBI McCoy case history for United 855, arrest and death."
+    },
+    "case-court": {
+      "url": "https://law.resource.org/pub/us/case/reporter/F2/478/478.F2d.176.72-1646.html",
+      "final_url": "https://law.resource.org/pub/us/case/reporter/F2/478/478.F2d.176.72-1646.html",
+      "retrieved_utc": "2026-12-03T22:56:09+00:00",
+      "http_status": 200,
+      "bytes": 17691,
+      "sha256": "06208238ea366ef97faef3da0c3e6bc9ac71e134235891cd9f6608e0c6654293",
+      "content_type": "text/html",
+      "purpose": "Reported Tenth Circuit opinion, 478 F.2d 176, paragraphs 2, 9, 11–12."
+    },
+    "justia": {
+      "url": "https://law.justia.com/cases/federal/appellate-courts/F2/478/176/372822/",
+      "final_url": "https://law.justia.com/cases/federal/appellate-courts/F2/478/176/372822/",
+      "retrieved_utc": "2026-12-03T22:56:09+00:00",
+      "http_status": 200,
+      "bytes": 74597,
+      "sha256": "1828d680094957aa983bf0e91925080be9a3abb7d51f3da1fd1460068efeb415",
+      "content_type": "text/html; charset=utf-8",
+      "purpose": "Second public presentation of the same opinion."
+    },
+    "doj-list": {
+      "url": "https://www.justice.gov/archive/oip/annual_report/1987/decided.htm",
+      "final_url": "https://www.justice.gov/archive/oip/annual_report/1987/decided.htm",
+      "retrieved_utc": "2026-12-03T22:56:09+00:00",
+      "http_status": 200,
+      "bytes": 113719,
+      "sha256": "69fe816a0d4759aeb13c9dbf4977a8dd3541884ab03a29448bfa6edbc8723d9e",
+      "content_type": "text/html",
+      "purpose": "1987 Justice Department FOIA case summary, including Rhodes v. FBI."
+    },
+    "court-doj": {
+      "url": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+      "final_url": "https://www.justice.gov/oip/freedom-information-act-5-usc-552",
+      "retrieved_utc": "2026-12-03T22:56:33+00:00",
+      "http_status": 200,
+      "bytes": 156077,
+      "sha256": "86965e86b89e0f75b264c09cc90206f5b2b2c53ae4ec69e9324b4368fa856c49",
+      "content_type": "text/html; charset=UTF-8",
+      "purpose": "Official FOIA statute for exemption labels encountered in searches."
+    },
+    "foia": {
+      "url": "https://www.justice.gov/oip/doj-guide-freedom-information-act-0",
+      "final_url": "https://www.justice.gov/oip/doj-guide-freedom-information-act-0",
+      "retrieved_utc": "2026-12-03T22:56:09+00:00",
+      "http_status": 200,
+      "bytes": 134275,
+      "sha256": "b90e5e71b305f0d9d38a8e63b57942c238b928d30cb74701213390ea7e16521a",
+      "content_type": "text/html; charset=UTF-8",
+      "purpose": "Official DOJ Guide to the Freedom of Information Act."
+    },
+    "aug-fugitive": {
+      "url": "https://ronaldtammen.com/wp-content/uploads/2022/03/5-of-5-D164630044.pdf",
+      "final_url": "https://ronaldtammen.com/wp-content/uploads/2022/03/5-of-5-D164630044.pdf",
+      "retrieved_utc": "2026-12-03T22:56:33+00:00",
+      "http_status": 200,
+      "bytes": 2465432,
+      "sha256": "5e519f3f83d88cd6507f23211cf0cdfc6aade76d4358f63e64b9a229c38c23be",
+      "content_type": "application/pdf",
+      "purpose": "Secondary copy of fugitive records. All 101 pages have identical compressed image streams in order in official McCoy Part 1 pp. 2–102. Same scans, one source."
+    },
+    "ap-nov10": {
+      "url": "https://ecms.newportbeachca.gov/Web/0/edoc/1231374/1974-11-10%20-%20Orange%20Coast%20Pilot.pdf",
+      "final_url": "https://ecms.newportbeachca.gov/Web/ElectronicFile.aspx?dbid=0&docid=1231374&",
+      "retrieved_utc": "2026-12-03T22:56:40+00:00",
+      "http_status": 200,
+      "bytes": 60948804,
+      "sha256": "a8550c693102a2ea81a75db03932259878e51adf0c4028920b093bab4721fc06",
+      "content_type": "application/pdf",
+      "purpose": "Contemporary newspaper issue containing reporting from after McCoy’s death."
+    },
+    "modern-followup": {
+      "url": "https://cowboystatedaily.com/2026/02/22/fbis-one-in-a-billion-parachute-returns-and-revives-d-b-cooper-mystery/",
+      "final_url": "https://cowboystatedaily.com/2026/02/22/fbis-one-in-a-billion-parachute-returns-and-revives-d-b-cooper-mystery/",
+      "retrieved_utc": "2026-12-03T23:11:30+00:00",
+      "http_status": 200,
+      "bytes": 279222,
+      "sha256": "8f7a57f567f4a042758cfb58e4680fd662bc80e97a88a96be5703aecc4f75063",
+      "content_type": "text/html; charset=utf-8",
+      "purpose": "The family account of the return, and the FBI response given to the reporter."
+    },
+    "modern-gryder": {
+      "url": "https://mynorthwest.com/jake-and-spike/d-b-cooper-highjacking/4305224",
+      "final_url": "https://mynorthwest.com/jake-and-spike/d-b-cooper-highjacking/4305224",
+      "retrieved_utc": "2026-12-03T23:11:30+00:00",
+      "http_status": 200,
+      "bytes": 112589,
+      "sha256": "ea53d71aa21b8e231ee71813a288f370a4ec9f05688756d35fe2ab3235e320a6",
+      "content_type": "text/html; charset=UTF-8",
+      "purpose": "November 29, 2026 interview with Gryder about his opinion."
+    },
+    "index110": {
+      "url": "https://cooper.theunsolved.net/parts/Cooper-Part-110",
+      "final_url": "https://cooper.theunsolved.net/parts/Cooper-Part-110",
+      "retrieved_utc": "2026-12-03T22:56:34+00:00",
+      "http_status": 200,
+      "bytes": 255646,
+      "sha256": "2509095c22eb880010d08a3ec18af208ebdae06fff1fa2f70b9e529acdef8190",
+      "content_type": "text/html; charset=utf-8",
+      "purpose": "Locator from the third-party Cooper document index."
+    },
+    "index26": {
+      "url": "https://cooper.theunsolved.net/parts/Cooper-Part-26",
+      "final_url": "https://cooper.theunsolved.net/parts/Cooper-Part-26",
+      "retrieved_utc": "2026-12-03T22:56:34+00:00",
+      "http_status": 200,
+      "bytes": 212038,
+      "sha256": "a7ae5f8e72e8dbf95b92a5922a0e8c505ac8808b883f048cff0a245aebed594c",
+      "content_type": "text/html; charset=utf-8",
+      "purpose": "Locator from the third-party Cooper document index."
+    },
+    "index27": {
+      "url": "https://cooper.theunsolved.net/parts/Cooper-Part-27",
+      "final_url": "https://cooper.theunsolved.net/parts/Cooper-Part-27",
+      "retrieved_utc": "2026-12-03T22:56:33+00:00",
+      "http_status": 200,
+      "bytes": 164581,
+      "sha256": "44617a03ef9478559e63c8eb38a410488ee4e18baf47d044ff1438cc859f1e62",
+      "content_type": "text/html; charset=utf-8",
+      "purpose": "Locator from the third-party Cooper document index."
+    }
+  },
+  "cooper_index": {
+    "endpoint": "https://cooper.theunsolved.net/api/search",
+    "method": "Search requests used limit=80. Successful service responses applied a limit of 40. Returned groups can contain multiple pages. Use the underlying scans for evidence.",
+    "observations": [
+      {
+        "id": "q-againpris1",
+        "query": "\"mc coy\" \"prison\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22prison%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22prison%22&limit=80",
+        "retrieved_utc": "2026-12-03T23:11:11+00:00",
+        "http_status": 200,
+        "bytes": 13072,
+        "sha256": "3046b65a4e049766c40f90ee1fb005a249f25943ce8fda6d981edb091846e81b",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 7,
+        "reported_page_hits": 7,
+        "returned_document_groups": [
+          "Cooper-Part-45:210-213",
+          "Cooper-Part-48:022-023",
+          "Cooper-Part-45:245-247",
+          "Cooper-Part-45:248-248",
+          "Cooper-Part-63:014-014",
+          "Cooper-Part-110:379-379",
+          "Cooper-Part-48:020-020"
+        ]
+      },
+      {
+        "id": "q-againpris2",
+        "query": "\"mccoy\" \"prison\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22prison%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22prison%22&limit=80",
+        "retrieved_utc": "2026-12-03T23:11:11+00:00",
+        "http_status": 200,
+        "bytes": 33712,
+        "sha256": "6511f933014f5919975a76a05b4e8d84d38034de0a3ea06bc8f969f551349481",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 19,
+        "reported_page_hits": 19,
+        "returned_document_groups": [
+          "Cooper-Part-45:245-247",
+          "Cooper-Part-48:020-020",
+          "Cooper-Part-63:003-003",
+          "Cooper-Part-97:276-276",
+          "Cooper-Part-97:288-288",
+          "Cooper-Part-77:242-248",
+          "Cooper-Part-52:189-195",
+          "Cooper-Part-48:021-021",
+          "Cooper-Part-110:379-379",
+          "Cooper-Part-45:248-248",
+          "Cooper-Part-63:014-014",
+          "Cooper-Part-52:208-209",
+          "Cooper-Part-97:287-287",
+          "Cooper-Part-88:249-251",
+          "Cooper-Part-50:055-056",
+          "Cooper-Part-69:085-085",
+          "Cooper-Part-54:002-006",
+          "Cooper-Part-53:201-205"
+        ]
+      },
+      {
+        "id": "q-againtips",
+        "query": "\"utah highway patrol\" \"mc coy\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22utah+highway+patrol%22+%22mc+coy%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22utah+highway+patrol%22+%22mc+coy%22&limit=80",
+        "retrieved_utc": "2026-12-03T23:11:11+00:00",
+        "http_status": 200,
+        "bytes": 194,
+        "sha256": "fd19f1fc7c527d461912bbb25c13b4e3ca07adb136cdaa0289e11aede3686d38",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 0,
+        "reported_page_hits": 0,
+        "returned_document_groups": []
+      },
+      {
+        "id": "q-agr1",
+        "query": "\"mc coy\" \"agreement\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22agreement%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22agreement%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:54:10+00:00",
+        "http_status": 200,
+        "bytes": 174,
+        "sha256": "a51e9956615da9a39e5be041e7087b5877eaac99b6c9b82ae7a1f0696dd92d6e",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 0,
+        "reported_page_hits": 0,
+        "returned_document_groups": []
+      },
+      {
+        "id": "q-agr2",
+        "query": "\"mccoy\" \"agreement\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22agreement%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22agreement%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:54:10+00:00",
+        "http_status": 200,
+        "bytes": 172,
+        "sha256": "340eb7fae358ea4d5fe1320400549c76cde606017972d8fe5b6496b0c755c168",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 0,
+        "reported_page_hits": 0,
+        "returned_document_groups": []
+      },
+      {
+        "id": "q-aug16",
+        "query": "\"august 16 1974\" \"mc coy\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22august+16+1974%22+%22mc+coy%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22august+16+1974%22+%22mc+coy%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:56:33+00:00",
+        "http_status": 200,
+        "bytes": 3497,
+        "sha256": "c52cf85e2830c8777a696e4293f38b0e12c0b01b0fabfc90c82303178b757a24",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 2,
+        "reported_page_hits": 2,
+        "returned_document_groups": [
+          "Cooper-Part-110:396-396",
+          "Cooper-Part-34:347-347"
+        ]
+      },
+      {
+        "id": "q-aug16n",
+        "query": "\"8/16/74\" \"mc coy\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%228%2F16%2F74%22+%22mc+coy%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%228%2F16%2F74%22+%22mc+coy%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:56:33+00:00",
+        "http_status": 200,
+        "bytes": 170,
+        "sha256": "85f11ee59b0a0cce58b44f665708d5cc86127a779e4d13b2dc3aeb49c18ab1da",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 0,
+        "reported_page_hits": 0,
+        "returned_document_groups": []
+      },
+      {
+        "id": "q-benefit",
+        "query": "\"benefit\" \"mc coy\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22benefit%22+%22mc+coy%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22benefit%22+%22mc+coy%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:56:33+00:00",
+        "http_status": 200,
+        "bytes": 170,
+        "sha256": "d72ec974856bcdad92d8d502f21c3c8785ac1b54556dafc77b8745480dc355f9",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 0,
+        "reported_page_hits": 0,
+        "returned_document_groups": []
+      },
+      {
+        "id": "q-buffalo",
+        "query": "\"buffalo\" \"pre-sentence\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22buffalo%22+%22pre-sentence%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22buffalo%22+%22pre-sentence%22&limit=80",
+        "retrieved_utc": "2026-12-03T23:12:59+00:00",
+        "http_status": 200,
+        "bytes": 182,
+        "sha256": "91acd28cd7d7db576c6188767de90d5d7525907cc9d7597f9364aefa1588592a",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 0,
+        "reported_page_hits": 0,
+        "returned_document_groups": []
+      },
+      {
+        "id": "q-close1",
+        "query": "\"mc coy\" \"close\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22close%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22close%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:54:11+00:00",
+        "http_status": 200,
+        "bytes": 7571,
+        "sha256": "693e928256ffd4e44eec4db93a398f4ae33d45f02d76b18ffbb4e2a22b2b5ca3",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 5,
+        "reported_page_hits": 5,
+        "returned_document_groups": [
+          "Cooper-Part-25:016-018",
+          "Cooper-Part-110:492-493",
+          "Cooper-Part-50:015-017"
+        ]
+      },
+      {
+        "id": "q-close2",
+        "query": "\"mccoy\" \"closed\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22closed%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22closed%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:54:10+00:00",
+        "http_status": 429,
+        "bytes": 277,
+        "sha256": "dc92fc1b2364e214a12ae0e0f984cc51cf37f3b8f6e1e825aeea4df52b747e70",
+        "content_type": "text/html; charset=utf-8"
+      },
+      {
+        "id": "q-closeagain",
+        "query": "\"mccoy\" \"closed\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22closed%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22closed%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:56:33+00:00",
+        "http_status": 200,
+        "bytes": 3470,
+        "sha256": "0bac4759cca968cfdd3c9776807eb97c1e712c7f6ec6523dd80cd1ccaf3870e3",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 2,
+        "reported_page_hits": 2,
+        "returned_document_groups": [
+          "Cooper-Part-24:451-453",
+          "Cooper-Part-53:159-159"
+        ]
+      },
+      {
+        "id": "q-coop1",
+        "query": "\"mc coy\" \"cooperate\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22cooperate%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22cooperate%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:54:10+00:00",
+        "http_status": 200,
+        "bytes": 174,
+        "sha256": "f8f90f1ddfee13d6eb46687ed1046fbd5a13f3d7a4ced3d0c9918e9ec015abfa",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 0,
+        "reported_page_hits": 0,
+        "returned_document_groups": []
+      },
+      {
+        "id": "q-coop2",
+        "query": "\"mccoy\" \"cooperate\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22cooperate%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22cooperate%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:54:10+00:00",
+        "http_status": 200,
+        "bytes": 2145,
+        "sha256": "14f5fb847c87deb6d7542ab3b7cd5dfd095b57595d7dbc356d8bb0a68c710dcf",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 1,
+        "reported_page_hits": 1,
+        "returned_document_groups": [
+          "Cooper-Part-53:159-159"
+        ]
+      },
+      {
+        "id": "q-dea1",
+        "query": "\"mc coy\" \"deal\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22deal%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22deal%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:54:10+00:00",
+        "http_status": 200,
+        "bytes": 2353,
+        "sha256": "72c98d3905a622b1c28d0f49f8405eb7cb6452e2c633379d1dbcc1e080763cb2",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 1,
+        "reported_page_hits": 1,
+        "returned_document_groups": [
+          "Cooper-Part-50:015-017"
+        ]
+      },
+      {
+        "id": "q-dea2",
+        "query": "\"mccoy\" \"deal\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22deal%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22deal%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:54:10+00:00",
+        "http_status": 200,
+        "bytes": 162,
+        "sha256": "376992c026c808ec012ef142d8746108b62679aea3086a112dc28fd3815c5a21",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 0,
+        "reported_page_hits": 0,
+        "returned_document_groups": []
+      },
+      {
+        "id": "q-file1",
+        "query": "\"mc coy\" \"interview\" \"attorney\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22interview%22+%22attorney%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22interview%22+%22attorney%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:54:10+00:00",
+        "http_status": 429,
+        "bytes": 277,
+        "sha256": "dc92fc1b2364e214a12ae0e0f984cc51cf37f3b8f6e1e825aeea4df52b747e70",
+        "content_type": "text/html; charset=utf-8"
+      },
+      {
+        "id": "q-file2",
+        "query": "\"mccoy\" \"interview\" \"attorney\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22interview%22+%22attorney%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22interview%22+%22attorney%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:54:11+00:00",
+        "http_status": 429,
+        "bytes": 277,
+        "sha256": "a313f6d7fcdc41e0436c2e1d00a2b69caa91b9caf1ecc2f988743d496c42c22b",
+        "content_type": "text/html; charset=utf-8"
+      },
+      {
+        "id": "q-idea1980",
+        "query": "\"july 18\" \"mc coy\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22july+18%22+%22mc+coy%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22july+18%22+%22mc+coy%22&limit=80",
+        "retrieved_utc": "2026-12-03T23:20:07+00:00",
+        "http_status": 200,
+        "bytes": 6323,
+        "sha256": "c82df7702fd8a712515e45f69e407436a1119aa6f576663bc4834e4f06e268d1",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 4,
+        "reported_page_hits": 4,
+        "returned_document_groups": [
+          "Cooper-Part-70:340-340",
+          "Cooper-Part-45:210-213",
+          "Cooper-Part-45:214-214",
+          "Cooper-Part-110:381-381"
+        ]
+      },
+      {
+        "id": "q-imm1",
+        "query": "\"mc coy\" \"immunity\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22immunity%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22immunity%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:54:10+00:00",
+        "http_status": 200,
+        "bytes": 172,
+        "sha256": "1579cfff35fdfebbf1f28f587a072df8b8d34551406cdad8305530ac088d974e",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 0,
+        "reported_page_hits": 0,
+        "returned_document_groups": []
+      },
+      {
+        "id": "q-imm2",
+        "query": "\"mccoy\" \"immunity\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22immunity%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22immunity%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:54:10+00:00",
+        "http_status": 200,
+        "bytes": 170,
+        "sha256": "bd4f05330aab1ff39315987bc3537de06a5c6dfbeaa9ea3110337cf1ece61365",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 0,
+        "reported_page_hits": 0,
+        "returned_document_groups": []
+      },
+      {
+        "id": "q-inf1",
+        "query": "\"mc coy\" \"informant\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22informant%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22informant%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:54:10+00:00",
+        "http_status": 200,
+        "bytes": 174,
+        "sha256": "88c5454ce93a22923c4b1878f8c4eea75882bac858fde42f7edc7b4d762343db",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 0,
+        "reported_page_hits": 0,
+        "returned_document_groups": []
+      },
+      {
+        "id": "q-inf2",
+        "query": "\"mccoy\" \"informant\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22informant%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22informant%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:54:10+00:00",
+        "http_status": 200,
+        "bytes": 172,
+        "sha256": "055519cacc16531934cbcfda35441095114a21af50227e593fdd6280a8c946e6",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 0,
+        "reported_page_hits": 0,
+        "returned_document_groups": []
+      },
+      {
+        "id": "q-inf3",
+        "query": "\"mc coy\" \"informer\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22informer%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22informer%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:54:10+00:00",
+        "http_status": 200,
+        "bytes": 172,
+        "sha256": "88d58b772c0d7266f2943e5d53688f6723274e96d86c50cf1fd918f3a89b3a6f",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 0,
+        "reported_page_hits": 0,
+        "returned_document_groups": []
+      },
+      {
+        "id": "q-inf4",
+        "query": "\"mccoy\" \"informer\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22informer%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22informer%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:54:10+00:00",
+        "http_status": 200,
+        "bytes": 170,
+        "sha256": "4997090e06e6b46a7a6498b31edd214c7ef714d91f165f259a02c574c7237059",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 0,
+        "reported_page_hits": 0,
+        "returned_document_groups": []
+      },
+      {
+        "id": "q-inter1",
+        "query": "\"mc coy\" \"interview\" \"attorney\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22interview%22+%22attorney%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22interview%22+%22attorney%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:56:34+00:00",
+        "http_status": 200,
+        "bytes": 9784,
+        "sha256": "080068e0b19724cf222bd4d08f7756a6b0bdd9c3197dce55b85ff75923308402",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 5,
+        "reported_page_hits": 5,
+        "returned_document_groups": [
+          "Cooper-Part-26:528-529",
+          "Cooper-Part-43:039-040",
+          "Cooper-Part-73:030-030"
+        ]
+      },
+      {
+        "id": "q-inter2",
+        "query": "\"mccoy\" \"interview\" \"attorney\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22interview%22+%22attorney%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22interview%22+%22attorney%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:56:33+00:00",
+        "http_status": 200,
+        "bytes": 198,
+        "sha256": "f88f73c67e676f5638efc86f7f1ee397bfb77e949a3712825e5850d28c749672",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 0,
+        "reported_page_hits": 0,
+        "returned_document_groups": []
+      },
+      {
+        "id": "q-june13",
+        "query": "\"june 13\" \"mc coy\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22june+13%22+%22mc+coy%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22june+13%22+%22mc+coy%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:56:33+00:00",
+        "http_status": 200,
+        "bytes": 2283,
+        "sha256": "abdd8cc3c7d838953e318033b3e568aeb942710ee21892127f2780f5e503a899",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 1,
+        "reported_page_hits": 1,
+        "returned_document_groups": [
+          "Cooper-Part-26:268-271"
+        ]
+      },
+      {
+        "id": "q-june13a",
+        "query": "\"june thirteen\" \"mc coy\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22june+thirteen%22+%22mc+coy%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22june+thirteen%22+%22mc+coy%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:56:33+00:00",
+        "http_status": 200,
+        "bytes": 182,
+        "sha256": "9ab71ea37ddecdc616b6b0ae92c32db6944c77838a8f017c7924354a815169b3",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 0,
+        "reported_page_hits": 0,
+        "returned_document_groups": []
+      },
+      {
+        "id": "q-junedate",
+        "query": "\"6/13/72\" \"mc coy\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%226%2F13%2F72%22+%22mc+coy%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%226%2F13%2F72%22+%22mc+coy%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:56:33+00:00",
+        "http_status": 200,
+        "bytes": 15120,
+        "sha256": "a0676f1ee929762b1da173ccc341c7adfd27e4eeee3bce8fceae9e19f36892b3",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 8,
+        "reported_page_hits": 8,
+        "returned_document_groups": [
+          "Cooper-Part-110:443-443",
+          "Cooper-Part-26:528-529",
+          "Cooper-Part-26:268-271",
+          "Cooper-Part-110:434-435",
+          "Cooper-Part-27:145-146",
+          "Cooper-Part-110:436-436",
+          "Cooper-Part-110:397-397",
+          "Cooper-Part-29:008-008"
+        ]
+      },
+      {
+        "id": "q-junenum",
+        "query": "\"164-24\" \"6/13/72\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22164-24%22+%226%2F13%2F72%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22164-24%22+%226%2F13%2F72%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:56:33+00:00",
+        "http_status": 200,
+        "bytes": 15073,
+        "sha256": "48183dd8c3bb71b8167cb47ce52f5fe1484a386dfb8d855335f491b2c5715c5e",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 8,
+        "reported_page_hits": 8,
+        "returned_document_groups": [
+          "Cooper-Part-26:528-529",
+          "Cooper-Part-110:436-436",
+          "Cooper-Part-110:443-443",
+          "Cooper-Part-29:008-008",
+          "Cooper-Part-110:397-397",
+          "Cooper-Part-26:268-271",
+          "Cooper-Part-27:145-146",
+          "Cooper-Part-110:434-435"
+        ]
+      },
+      {
+        "id": "q-nore1",
+        "query": "\"mc coy\" \"no further\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22no+further%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22no+further%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:54:10+00:00",
+        "http_status": 200,
+        "bytes": 3762,
+        "sha256": "9a88a148d6a5bf11c2c7dbc2f7207542057bd9281965e12a57acb38793b1974b",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 2,
+        "reported_page_hits": 2,
+        "returned_document_groups": [
+          "Cooper-Part-110:457-457",
+          "Cooper-Part-25:175-175"
+        ]
+      },
+      {
+        "id": "q-nore2",
+        "query": "\"mccoy\" \"no further\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22no+further%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22no+further%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:54:10+00:00",
+        "http_status": 200,
+        "bytes": 3517,
+        "sha256": "0ddcac10e6e2b23b04a1ce0449613f19e09cfb0fa5a73e0dee64ee1f38c40f8e",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 2,
+        "reported_page_hits": 2,
+        "returned_document_groups": [
+          "Cooper-Part-110:510-511",
+          "Cooper-Part-119:055-055"
+        ]
+      },
+      {
+        "id": "q-norjak",
+        "query": "\"could not be responsible\" \"mc coy\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22could+not+be+responsible%22+%22mc+coy%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22could+not+be+responsible%22+%22mc+coy%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:56:33+00:00",
+        "http_status": 200,
+        "bytes": 3912,
+        "sha256": "ea2a7363b5df24ae6a473ad0b0260b0876d50a84b1ce4d8ef8a3145708c5728c",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 2,
+        "reported_page_hits": 2,
+        "returned_document_groups": [
+          "Cooper-Part-110:397-397",
+          "Cooper-Part-29:008-008"
+        ]
+      },
+      {
+        "id": "q-otherone",
+        "query": "\"the other one\" \"mc coy\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22the+other+one%22+%22mc+coy%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22the+other+one%22+%22mc+coy%22&limit=80",
+        "retrieved_utc": "2026-12-03T23:12:59+00:00",
+        "http_status": 200,
+        "bytes": 2940,
+        "sha256": "cb36d5f8ab73e205b396683d24062091f46aa94b0b4a9930237b3dbe0cf1863f",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 2,
+        "reported_page_hits": 2,
+        "returned_document_groups": [
+          "Cooper-Part-45:210-213"
+        ]
+      },
+      {
+        "id": "q-otherone2",
+        "query": "\"the other one\" \"mccoy\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22the+other+one%22+%22mccoy%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22the+other+one%22+%22mccoy%22&limit=80",
+        "retrieved_utc": "2026-12-03T23:12:59+00:00",
+        "http_status": 200,
+        "bytes": 180,
+        "sha256": "7de14df64cb80f4146628c275b9fcab6ec762c953cd88f4d2d05b8a5d9e3fd40",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 0,
+        "reported_page_hits": 0,
+        "returned_document_groups": []
+      },
+      {
+        "id": "q-pris1",
+        "query": "\"mc coy\" \"prison\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22prison%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22prison%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:54:11+00:00",
+        "http_status": 429,
+        "bytes": 277,
+        "sha256": "a313f6d7fcdc41e0436c2e1d00a2b69caa91b9caf1ecc2f988743d496c42c22b",
+        "content_type": "text/html; charset=utf-8"
+      },
+      {
+        "id": "q-pris2",
+        "query": "\"mccoy\" \"prison\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22prison%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22prison%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:54:11+00:00",
+        "http_status": 429,
+        "bytes": 277,
+        "sha256": "a313f6d7fcdc41e0436c2e1d00a2b69caa91b9caf1ecc2f988743d496c42c22b",
+        "content_type": "text/html; charset=utf-8"
+      },
+      {
+        "id": "q-replybuff",
+        "query": "\"buffalo\" \"mc coy\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22buffalo%22+%22mc+coy%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22buffalo%22+%22mc+coy%22&limit=80",
+        "retrieved_utc": "2026-12-03T23:20:07+00:00",
+        "http_status": 200,
+        "bytes": 7451,
+        "sha256": "62076fa38719c196d423110e9edb6ec98fa29d8cda4de2f92a46b2811622957f",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 5,
+        "reported_page_hits": 5,
+        "returned_document_groups": [
+          "Cooper-Part-70:340-340",
+          "Cooper-Part-45:214-214",
+          "Cooper-Part-110:381-381",
+          "Cooper-Part-45:210-213"
+        ]
+      },
+      {
+        "id": "q-replydate",
+        "query": "\"7/18/80\" \"mc coy\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%227%2F18%2F80%22+%22mc+coy%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%227%2F18%2F80%22+%22mc+coy%22&limit=80",
+        "retrieved_utc": "2026-12-03T23:20:07+00:00",
+        "http_status": 200,
+        "bytes": 170,
+        "sha256": "4af1528e4fc16a451b600febc761d6f65f6b6d878159b520aad2ed997df5e8d6",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 0,
+        "reported_page_hits": 0,
+        "returned_document_groups": []
+      },
+      {
+        "id": "q-replyfile",
+        "query": "\"164-146\" \"mc coy\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22164-146%22+%22mc+coy%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22164-146%22+%22mc+coy%22&limit=80",
+        "retrieved_utc": "2026-12-03T23:20:07+00:00",
+        "http_status": 200,
+        "bytes": 7352,
+        "sha256": "3af92af4cf13529a44cd111dec2043b1abc671a0bfd923aa353c9aa00cd79adb",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 5,
+        "reported_page_hits": 5,
+        "returned_document_groups": [
+          "Cooper-Part-45:210-213",
+          "Cooper-Part-70:340-340",
+          "Cooper-Part-45:214-214",
+          "Cooper-Part-110:381-381"
+        ]
+      },
+      {
+        "id": "q-rule1",
+        "query": "\"mc coy\" \"eliminated\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22eliminated%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22eliminated%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:54:10+00:00",
+        "http_status": 200,
+        "bytes": 8269,
+        "sha256": "fb103009621a5279b6ef43781e0334c9e89aa85ad6b112a3bab4dbc53f8fc16d",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 5,
+        "reported_page_hits": 5,
+        "returned_document_groups": [
+          "Cooper-Part-24:328-329",
+          "Cooper-Part-110:519-519",
+          "Cooper-Part-110:396-396",
+          "Cooper-Part-34:347-347"
+        ]
+      },
+      {
+        "id": "q-rule2",
+        "query": "\"mccoy\" \"eliminated\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22eliminated%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22eliminated%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:54:10+00:00",
+        "http_status": 200,
+        "bytes": 8683,
+        "sha256": "1b6ef4217b9bd4604fea0a58f62eb17c031d93c528b091279f2c20a63e70a95c",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 5,
+        "reported_page_hits": 5,
+        "returned_document_groups": [
+          "Cooper-Part-24:321-322",
+          "Cooper-Part-24:330-330",
+          "Cooper-Part-110:518-518"
+        ]
+      },
+      {
+        "id": "q-seal2",
+        "query": "\"ordered\" \"sealed\" \"mc coy\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22ordered%22+%22sealed%22+%22mc+coy%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22ordered%22+%22sealed%22+%22mc+coy%22&limit=80",
+        "retrieved_utc": "2026-12-03T23:12:59+00:00",
+        "http_status": 200,
+        "bytes": 2071,
+        "sha256": "5b846bd5e78a885905ccf6f54775303b25b02df46f51e556807b62e4e8674ca2",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 1,
+        "reported_page_hits": 1,
+        "returned_document_groups": [
+          "Cooper-Part-45:210-213"
+        ]
+      },
+      {
+        "id": "q-sealed",
+        "query": "\"signed statement\" \"mc coy\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22signed+statement%22+%22mc+coy%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22signed+statement%22+%22mc+coy%22&limit=80",
+        "retrieved_utc": "2026-12-03T23:12:59+00:00",
+        "http_status": 200,
+        "bytes": 3184,
+        "sha256": "12b9d26e21acda44a1284edbd445ebba6a643dc245b5f90f61f001b6d54bcbd4",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 2,
+        "reported_page_hits": 2,
+        "returned_document_groups": [
+          "Cooper-Part-45:210-213"
+        ]
+      },
+      {
+        "id": "q-src1",
+        "query": "\"mc coy\" \"confidential source\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22confidential+source%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mc+coy%22+%22confidential+source%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:54:10+00:00",
+        "http_status": 200,
+        "bytes": 194,
+        "sha256": "6a748ea4554cc9f833cb24041815965087506348aafbcc3f20045de951d8aa49",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 0,
+        "reported_page_hits": 0,
+        "returned_document_groups": []
+      },
+      {
+        "id": "q-src2",
+        "query": "\"mccoy\" \"confidential source\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22confidential+source%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22confidential+source%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:54:10+00:00",
+        "http_status": 200,
+        "bytes": 3329,
+        "sha256": "1bc227751cd402aca1da873c08d514c2b7e65936b62542fcf3cf2766dae6b78b",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 2,
+        "reported_page_hits": 2,
+        "returned_document_groups": [
+          "Cooper-Part-51:389-415",
+          "Cooper-Part-106:017-054"
+        ]
+      },
+      {
+        "id": "q-tips",
+        "query": "\"utah highway patrol\" \"mc coy\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22utah+highway+patrol%22+%22mc+coy%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22utah+highway+patrol%22+%22mc+coy%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:54:11+00:00",
+        "http_status": 429,
+        "bytes": 277,
+        "sha256": "a313f6d7fcdc41e0436c2e1d00a2b69caa91b9caf1ecc2f988743d496c42c22b",
+        "content_type": "text/html; charset=utf-8"
+      },
+      {
+        "id": "q-wanted",
+        "query": "\"while mc coy\" \"claimed\"",
+        "url": "https://cooper.theunsolved.net/api/search?q=%22while+mc+coy%22+%22claimed%22&limit=80",
+        "final_url": "https://cooper.theunsolved.net/api/search?q=%22while+mc+coy%22+%22claimed%22&limit=80",
+        "retrieved_utc": "2026-12-03T22:56:33+00:00",
+        "http_status": 200,
+        "bytes": 5040,
+        "sha256": "727ad372624823dae6c2515abb750a258c135ae994a9aab054abd13482a4c9ee",
+        "content_type": "application/json; charset=utf-8",
+        "reported_total": 3,
+        "reported_page_hits": 3,
+        "returned_document_groups": [
+          "Cooper-Part-34:386-386"
+        ]
+      }
+    ]
+  },
+  "web_discovery": [
+    {
+      "query": "\"Richard Floyd McCoy\" \"informant\" FBI Cooper agreement immunity",
+      "result": "Located the appeals opinion. Its legal discussion of informants concerns how the warrant was supported."
+    },
+    {
+      "query": "\"Richard McCoy\" \"informant\" hijacker FBI ruled out Cooper confidential source plea Utah 1972",
+      "result": "No dated agreement or source report identifying McCoy in the retrieved results."
+    },
+    {
+      "query": "Dan Gryder McCoy parachute FBI December 2026 November FBI McCoy DNA authentication after 2026 February",
+      "result": "The November 29 MyNorthwest interview repeats Gryder’s opinion. February Cowboy State Daily reports the family’s account of the return. Links and HTTP observations above."
+    },
+    {
+      "query": "after:2026-12-02 \"Cooper\" \"McCoy\" FBI identification parachute report",
+      "result": "Retrieved older coverage and FBI case history. No subsequent official examination or identification located."
+    },
+    {
+      "query": "FBI \"McCoy\" \"NORJAK\" immunity informant August 1974 August 16 source file",
+      "result": "No original August 16 headquarters message located. Its August 19 replies survive in Cooper Parts 34 and 110."
+    },
+    {
+      "query": "\"the other one\" \"McCoy\" Cooper judge Willis Ritter sealed statement probation 1972 public records Buffalo 1980 Utah 72-33",
+      "result": "No underlying signed statement or sealing order retrieved."
+    },
+    {
+      "query": "Richard Floyd McCoy Utah 1972 \"sealed\" signed statement pre-sentence Judge Willis Ritter clerk 72-33 court docket July 1972 released D B Cooper",
+      "result": "No public copy of a matching 1972 order, statement or docket entry retrieved. The actual July 1980 Buffalo document was recovered from the separate official FBI scan."
+    }
+  ],
+  "interpretation": [
+    "All six rate-limited index queries are preserved. Each was subsequently repeated with HTTP 200. An HTTP 429 response supplies no search result.",
+    "Name-plus-informant, informer, immunity or agreement returned zero for both name spellings in the Cooper index. The McCoy collection nevertheless contains an explicit grant in another case, illustrating the coverage limit.",
+    "The joined phrase McCoy and confidential source returned two photo-index pages. Part 51 p. 400 lists Richard Floyd McCoy Jr., suspect 386, among many entries. Part 106 p. 25 contains a different Richard J. McCoy, entry 776. Co-occurrence within an index page supplies no source relationship.",
+    "The cooperate hit (Cooper Part 53 p. 159) concerns a newspaper clipping about airline cooperation. The deal hit includes a quantity of property (Part 50 pp. 15–17). The terms alone identify no participants.",
+    "The July 1980 Buffalo message first appeared on retry of a previously rate-limited prison query. Follow-up phrase searches returned that document again. Part 45 p. 214 duplicates the opening page and does not continue the communication. Reviewed pp. 209–219 for context.",
+    "The dedicated McCoy release has two deleted-page sheets under FOIPA 1402073-0. A complete screen of the released pages cannot search deleted text. No cross-case identity was assigned to a redacted person.",
+    "Four additional Buffalo/date/file queries returned copies of the July 18 message, including the opening page in Part 110 p. 381. Browsed surrounding Part 110 pp. 369–392. Page 374 contains an agent memorandum dated June 10, 1992 explicitly recording no attempt to plea-bargain NORJAK after the United sentence. Page 375 is the same-day follow-up to newly published books. No direct reply to the 1980 Buffalo message was located.",
+    "The independent text screen recorded per-page OCR hashes, detected text and exact search expressions in screen-run/page-screen.json. Read evidence from the original scans, including the handwritten Crossbow receipt missed by OCR.",
+    "Queries for the August 16 teletype located the two August 19 replies. Retrospective references, geographic leads, press claims and an unanswered interview question were not counted as source or disposition records."
+  ],
+  "unsent_requests": [
+    "../../docs/AUDIT-015.md",
+    "../../docs/parachute-015.md"
+  ]
+}

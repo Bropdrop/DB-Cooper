@@ -110,7 +110,7 @@ def run(cache, output, source_record=SOURCE_RECORD):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--audit", choices=("007", "008", "012"), default="007")
+    parser.add_argument("--audit", choices=("007", "008", "012", "015"), default="007")
     parser.add_argument("--cache", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
     args = parser.parse_args()

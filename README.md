@@ -4,7 +4,13 @@ An independent investigation of the published particle data from D. B. Cooper's 
 
 **[Start here for the plain-language summary](docs/WHAT-THE-RECORDS-SHOW.md)** of the tie measurements, conflicting parachute accounts, witness statements, fingerprints, DNA and the seat-hair trail. It links each finding to the public claim or original record it tests.
 
-**Current milestone — Audit 014 finds a street for the Springville exhibit and a hardware comparison for Cooper’s missing pack.**
+**Current milestone — Audit 015 dates the FBI’s elimination of McCoy and separates it from a real immunity grant.**
+
+On November 30, 1972, Salt Lake City reported that its investigation indicated McCoy could not have committed the Cooper hijacking. Seattle explicitly recorded his elimination on August 19, 1974. The following day’s immunity grant concerned grand-jury witnesses in the investigation after his escape. A 1980 FBI message recounts McCoy offering to discuss “the other one” after giving a signed statement about his own hijacking. The officer said he never learned what McCoy meant. A 1992 Seattle review says there was no attempt to plea-bargain NORJAK after his United sentence. No public record reviewed ties a deal with McCoy to the Cooper decision. [Audit 015](docs/AUDIT-015.md) · [Buffalo message and certified judgment](results/audit-015/record-run/buffalo-recollection.pdf) · [Verification](results/audit-015/VALIDATION.md)
+
+The separate United 855 file identifies **67-171** as the reserve found in the Fourth South culvert and records its June 27 trip to court. It also contains an April 1972 interview with the person who said he lent McCoy the home-search parachute and harness, followed by a December 1973 receipt bearing “Crossbow.” The public copies give neither a shared serial with the modern North Carolina find nor a link to the missing Flight 305 back rig. [Utah recovery, lender interview and receipts](docs/parachute-015.md)
+
+**Audit 014 finds a street for the Springville exhibit and a hardware comparison for Cooper’s missing pack.**
 
 Two Utah papers place a parachute near the Springville freeway and describe testimony about supplied gear found in a Fourth South culvert. The court exhibit number is still missing. In a separate Cooper file, rigger Earl Cossey distinguished a recovered California seat pack with two grommets and two cones from his description of the supplied back pack with four of each. Seven published photos of the modern find leave part of its closure out of view. The FBI continues to list McCoy as ruled out. [Audit 014 and unsent request](docs/AUDIT-014.md) · [October 1972 comparison](results/audit-014/record-run/california-finds.pdf#page=3) · [Reproduction and verification](results/audit-014/VALIDATION.md)
 
@@ -14,7 +20,7 @@ On April 21, 1972 the FBI Laboratory identified the Smith-Corona Electra 120 tha
 
 **Audit 012 verifies the Oakland loft named in an account of McCoy’s 1972 flight.**
 
-A Port of Oakland agreement authorized in February 1972 names Perry D. Stevens and his parachute business in airport Building L-727. A 2011 article says he supplied gear for United 855 and separately describes a borrowed sport rig. The contemporary FBI records establish a request and delivery. The connection to Stevens still needs a transaction record. The Utah harness, the modern North Carolina find and Cooper’s missing 1971 rig lack a shared serial. The investigation also identified two collections that could hold a copy of the Utah exhibit paperwork. [Audit 012](docs/AUDIT-012.md) · [Port and FAA pages](results/audit-012/record-run/oakland-loft.pdf) · [Verification](results/audit-012/VALIDATION.md)
+A Port of Oakland agreement authorized in February 1972 names Perry D. Stevens and his parachute business in airport Building L-727. A 2011 article says he supplied gear for United 855 and separately describes a borrowed sport rig. The contemporary FBI records establish a request and delivery. Audit 015 subsequently located ownership and FBI return records for two chest reserves. The airline’s issue voucher remains outstanding. The Utah harness, the modern North Carolina find and Cooper’s missing 1971 rig lack a shared serial. The investigation also identified two collections that could hold a copy of the Utah exhibit paperwork. [Audit 012](docs/AUDIT-012.md) · [Port and FAA pages](results/audit-012/record-run/oakland-loft.pdf) · [Verification](results/audit-012/VALIDATION.md)
 
 **Audit 011 finds a manufacturer for the harness seized at McCoy’s home.**
 
@@ -101,8 +107,11 @@ See [Audit 004](docs/AUDIT-004.md), the [complete candidate dossier](results/aud
 | [`results/audit-009/`](results/audit-009/) | Court data, original docket image, nine source pages, archive search and validation |
 | [`docs/AUDIT-010.md`](docs/AUDIT-010.md) | Patterson’s parachute claim, McCoy’s named criminal filing and the records needed to identify the gear |
 | [`results/audit-010/`](results/audit-010/) | Federal court records, historical field definitions, FBI teletype, press sources and verification |
-| [`docs/WHAT-THE-RECORDS-SHOW.md`](docs/WHAT-THE-RECORDS-SHOW.md) | Plain-language guide to the public claims and project findings through Audit 014 |
+| [`docs/WHAT-THE-RECORDS-SHOW.md`](docs/WHAT-THE-RECORDS-SHOW.md) | Plain-language guide to the public claims and project findings through Audit 015 |
 | [`docs/AUDIT-014.md`](docs/AUDIT-014.md) | Fourth South recovery, trial testimony, Nevada inscriptions, two California comparisons and unsent request |
+| [`docs/AUDIT-015.md`](docs/AUDIT-015.md) | McCoy’s disposition, the grand-jury immunity grant and the reported sealed statement |
+| [`docs/parachute-015.md`](docs/parachute-015.md) | Springville reserve serial, Oakland transfer, home-search lender and Crossbow receipt |
+| [`results/audit-015/`](results/audit-015/) | Five reading copies, seven source locks, search coverage, OCR screen and validation |
 | [`results/audit-014/`](results/audit-014/) | Sixteen FBI pages, inscription crops, press locators, source register, searches and verification |
 | [`docs/AUDIT-013.md`](docs/AUDIT-013.md) | McCoy typewriter examination, June 27 parachute exhibit lead and records requests |
 | [`results/audit-013/`](results/audit-013/) | FBI laboratory and case-review pages, civil court row, sources, searches and verification |
@@ -326,6 +335,19 @@ diff -r results/audit-014/record-run runs/records-014
 ```
 
 The verification record maps all 16 pages to the complete FBI volumes and documents the two publisher deliveries of one harness photograph. [Audit 014 verification](results/audit-014/VALIDATION.md)
+
+### Audit 015 FBI decisions, witness records and equipment
+
+Use the pinned PDF libraries above. The OCR run used Tesseract 5.5.0 and the English 4.1.0 fast model. The verified model URL and SHA-256 are in the source register. The default model directory is `/usr/share/tesseract-ocr/5/tessdata`. With another location, pass `--tessdata /path/to/tessdata`.
+
+```bash
+PYTHONPATH=src python research/audit007_records.py --audit 015 --cache runs/vault-015 --output runs/records-015
+diff -r results/audit-015/record-run runs/records-015
+PYTHONPATH=src python research/audit015_screen.py --cache runs/vault-015 --output runs/screen-015
+diff -r results/audit-015/screen-run runs/screen-015
+```
+
+The verification record gives the page map, the independent OCR comparison and the limits of searching a redacted release. [Audit 015 verification](results/audit-015/VALIDATION.md)
 
 ## Interpretation rules
 
