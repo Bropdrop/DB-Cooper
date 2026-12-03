@@ -1,0 +1,583 @@
+{
+  "checked_utc": "2026-12-03",
+  "starting_remote_main": "064bab282e598e1fc09f5edde56eaea863479d62",
+  "national_archives_queries": [
+    {
+      "url": "https://catalog.archives.gov/proxy/records/search?q=%22Tenth+Circuit%22&recordGroupNumber=276&levelOfDescription=series&limit=100",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?q=%22Tenth+Circuit%22&recordGroupNumber=276&levelOfDescription=series&limit=100",
+      "retrieved_utc": "2026-12-03T16:30:05+00:00",
+      "http_status": 200,
+      "bytes": 32222,
+      "sha256": "d1426700d9c125c1ee59de2c10d9c76ac54b3c0a6d082b030626ad9b9268bbcf",
+      "content_type": "application/json; charset=utf-8",
+      "total": {
+        "value": 7,
+        "relation": "eq"
+      },
+      "returned": [
+        {
+          "naid": 649218,
+          "title": "Appellate Case Opinions"
+        },
+        {
+          "naid": 631614,
+          "title": "Appellate Case Files"
+        },
+        {
+          "naid": 562789,
+          "title": "Appellate Case Files"
+        },
+        {
+          "naid": 634347,
+          "title": "Briefs and Appendices"
+        },
+        {
+          "naid": 108223391,
+          "title": "Transcripts of Records on Appeal"
+        },
+        {
+          "naid": 609423,
+          "title": "Miscellaneous Cases Files"
+        },
+        {
+          "naid": 296989,
+          "title": "Appeals Case Files and Briefs"
+        }
+      ]
+    },
+    {
+      "url": "https://catalog.archives.gov/proxy/records/search?q=%22McCoy%22+%2272-1646%22&limit=50",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?q=%22McCoy%22+%2272-1646%22&limit=50",
+      "retrieved_utc": "2026-12-03T16:30:05+00:00",
+      "http_status": 200,
+      "bytes": 1130,
+      "sha256": "96f0db8f23328227ff0e7bddb6fe7fcd345275e4c7f1a9f31afa234a4132d139",
+      "content_type": "application/json; charset=utf-8",
+      "total": {
+        "value": 0,
+        "relation": "eq"
+      },
+      "returned": []
+    },
+    {
+      "url": "https://catalog.archives.gov/proxy/records/search?q=%22Court+of+Appeals+for+the+Tenth+Circuit%22+%22Case+Files%22&limit=100&levelOfDescription=series",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?q=%22Court+of+Appeals+for+the+Tenth+Circuit%22+%22Case+Files%22&limit=100&levelOfDescription=series",
+      "retrieved_utc": "2026-12-03T16:30:05+00:00",
+      "http_status": 200,
+      "bytes": 1130,
+      "sha256": "96f0db8f23328227ff0e7bddb6fe7fcd345275e4c7f1a9f31afa234a4132d139",
+      "content_type": "application/json; charset=utf-8",
+      "total": {
+        "value": 0,
+        "relation": "eq"
+      },
+      "returned": []
+    },
+    {
+      "url": "https://catalog.archives.gov/proxy/records/search?q=%22District+of+Utah%22+%22Search+Warrants%22&levelOfDescription=series&limit=100",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?q=%22District+of+Utah%22+%22Search+Warrants%22&levelOfDescription=series&limit=100",
+      "retrieved_utc": "2026-12-03T16:30:06+00:00",
+      "http_status": 200,
+      "bytes": 1130,
+      "sha256": "f7f09d00d85350522010040f2f4d3b327218516eb9789380a7359cb334e19591",
+      "content_type": "application/json; charset=utf-8",
+      "total": {
+        "value": 0,
+        "relation": "eq"
+      },
+      "returned": []
+    },
+    {
+      "url": "https://catalog.archives.gov/proxy/records/search?q=%22Criminal+Case+Files%22+%221972%22+%22District+of+Utah%22&levelOfDescription=series&limit=100",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?q=%22Criminal+Case+Files%22+%221972%22+%22District+of+Utah%22&levelOfDescription=series&limit=100",
+      "retrieved_utc": "2026-12-03T16:30:06+00:00",
+      "http_status": 200,
+      "bytes": 1130,
+      "sha256": "f7f09d00d85350522010040f2f4d3b327218516eb9789380a7359cb334e19591",
+      "content_type": "application/json; charset=utf-8",
+      "total": {
+        "value": 0,
+        "relation": "eq"
+      },
+      "returned": []
+    },
+    {
+      "url": "https://catalog.archives.gov/proxy/records/search?q=%22District+of+Utah%22+%22Commissioner%22&levelOfDescription=series&limit=100",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?q=%22District+of+Utah%22+%22Commissioner%22&levelOfDescription=series&limit=100",
+      "retrieved_utc": "2026-12-03T16:30:06+00:00",
+      "http_status": 200,
+      "bytes": 1130,
+      "sha256": "f7f09d00d85350522010040f2f4d3b327218516eb9789380a7359cb334e19591",
+      "content_type": "application/json; charset=utf-8",
+      "total": {
+        "value": 0,
+        "relation": "eq"
+      },
+      "returned": []
+    },
+    {
+      "url": "https://catalog.archives.gov/proxy/records/search?naId_is=631614&limit=1",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?naId_is=631614&limit=1",
+      "retrieved_utc": "2026-12-03T16:31:20+00:00",
+      "http_status": 200,
+      "bytes": 7001,
+      "sha256": "0551f4ca715839c7f1cf0d02206324f4b396eb0415fbaf549e58a577ea44b7ad",
+      "content_type": "application/json; charset=utf-8",
+      "total": {
+        "value": 1,
+        "relation": "eq"
+      },
+      "returned": [
+        {
+          "naid": 631614,
+          "title": "Appellate Case Files"
+        }
+      ]
+    },
+    {
+      "url": "https://catalog.archives.gov/proxy/records/search?ancestorNaId=631614&limit=50",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?ancestorNaId=631614&limit=50",
+      "retrieved_utc": "2026-12-03T16:31:20+00:00",
+      "http_status": 200,
+      "bytes": 93061,
+      "sha256": "85f8d22313a42662d65d0c11faa76725079f5c85e0235ffe7b44f114842e5165",
+      "content_type": "application/json; charset=utf-8",
+      "total": {
+        "value": 5,
+        "relation": "eq"
+      },
+      "returned": [
+        {
+          "naid": 140128395,
+          "title": "Duncan Miller v. Stewart L. Udall, Secretary of the Interior"
+        },
+        {
+          "naid": 140128319,
+          "title": "Lear Petroleum Corporation, and Texas Oil & Gas Corporation v. Ralph Wilson, Neil Wilson and P. H. Hardin, et. al."
+        },
+        {
+          "naid": 140128249,
+          "title": "Paramount Pictures, Inc. and Paramount Pictures Distributing Company, Inc. v. The Leader Press, Inc."
+        },
+        {
+          "naid": 120148054,
+          "title": "Brief for Petitioner-Appellant"
+        },
+        {
+          "naid": 120091522,
+          "title": "Charles E. Moritz v. Commissioner of Internal Revenue"
+        }
+      ]
+    }
+  ],
+  "court_findings": [
+    "NAID 631614, Tenth Circuit Appellate Case Files for 1929–1995 in Kansas City, is arranged by accession and case number. Its 23 listed accessions do not identify the box for docket 72-1646. None of five publicly described descendants bears the McCoy case name or number.",
+    "Of the other series returned, the Tenth Circuit briefs series 634347 ends in 1966 and transcripts series 108223391 in 1952. Series 609423 covers actions outside the regular docket. Series 562789 and 296989 are Eighth and Ninth Circuit records.",
+    "The Library of Congress guide gives KF112 10th.9 .R43, scattered holdings for 1970–1984, shelved by appellate docket without an index. Holdings for this docket remain unconfirmed. The Tenth Circuit guide requires accession and box for the NARA lookup."
+  ],
+  "public_fbi_file_ocr_index_queries": [
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22flight+855%22+%22bureau%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22flight+855%22+%22bureau%22&limit=40",
+      "retrieved_utc": "2026-12-03T16:35:48+00:00",
+      "http_status": 200,
+      "bytes": 11550,
+      "sha256": "ac762295ad78b364ed184e5e54efa8f025766a7e62064d1eda61ec726fd89d8c",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"flight 855\" \"bureau\"",
+      "reported_hits": 7,
+      "page_hits": 7,
+      "returned_documents": [
+        "Cooper-Part-94:244-245",
+        "Cooper-Part-25:232-232",
+        "Cooper-Part-110:517-517",
+        "Cooper-Part-94:068-068",
+        "Cooper-Part-110:401-408",
+        "Cooper-Part-27:302-333"
+      ]
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22oakland%22+%22parachutes%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22oakland%22+%22parachutes%22&limit=40",
+      "retrieved_utc": "2026-12-03T16:35:47+00:00",
+      "http_status": 200,
+      "bytes": 8203,
+      "sha256": "919357ad4489f18bc666d812d6b995372d7bad3d133bd66f43d489ac838ca4c0",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"oakland\" \"parachutes\"",
+      "reported_hits": 4,
+      "page_hits": 4,
+      "returned_documents": [
+        "Cooper-Part-32:405-410",
+        "Cooper-Part-116:310-315",
+        "Cooper-Part-110:005-020",
+        "Cooper-Part-53:172-173"
+      ]
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22geiermann%22+%22search+warrant%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22geiermann%22+%22search+warrant%22&limit=40",
+      "retrieved_utc": "2026-12-03T16:35:47+00:00",
+      "http_status": 200,
+      "bytes": 190,
+      "sha256": "caa83c644ddf94c72024fe786d96e91a729881e6edd50eebaa7181a9c742f554",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"geiermann\" \"search warrant\"",
+      "reported_hits": 0,
+      "page_hits": 0,
+      "returned_documents": []
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22borrowed%22+%22parachute%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22borrowed%22+%22parachute%22&limit=40",
+      "retrieved_utc": "2026-12-03T16:35:47+00:00",
+      "http_status": 200,
+      "bytes": 14722,
+      "sha256": "0e64ce417222788180a829f4620c3530cb28eb5acff0cfa15f481a9177dc0ccc",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"borrowed\" \"parachute\"",
+      "reported_hits": 9,
+      "page_hits": 9,
+      "returned_documents": [
+        "Cooper-Part-27:240-241",
+        "Cooper-Part-33:293-311",
+        "Cooper-Part-10:043-043",
+        "Cooper-Part-85:252-254",
+        "Cooper-Part-38:203-208",
+        "Cooper-Part-43:170-171",
+        "Cooper-Part-63:056-056",
+        "Cooper-Part-43:172-172"
+      ]
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22164%22+%22air+piracy%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22164%22+%22air+piracy%22&limit=40",
+      "retrieved_utc": "2026-12-03T16:35:46+00:00",
+      "http_status": 200,
+      "bytes": 190,
+      "sha256": "591241501d080c91c6fb7e0a4f63170ac86d9119a7e6a45a639879f87615c8ed",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"mccoy\" \"164\" \"air piracy\"",
+      "reported_hits": 0,
+      "page_hits": 0,
+      "returned_documents": []
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22richard+floyd%22+%22hijacking%22+%22file%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22richard+floyd%22+%22hijacking%22+%22file%22&limit=40",
+      "retrieved_utc": "2026-12-03T16:35:47+00:00",
+      "http_status": 200,
+      "bytes": 67162,
+      "sha256": "6e2dae5c1b789257fb2cb5d96ddee43276588ef43f276662138438a4d3523b3f",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"richard floyd\" \"hijacking\" \"file\"",
+      "reported_hits": 46,
+      "page_hits": 40,
+      "returned_documents": [
+        "Cooper-Part-27:356-357",
+        "Cooper-Part-110:445-445",
+        "Cooper-Part-110:532-532",
+        "Cooper-Part-94:244-245",
+        "Cooper-Part-25:232-232",
+        "Cooper-Part-25:046-046",
+        "Cooper-Part-25:047-047",
+        "Cooper-Part-110:401-408",
+        "Cooper-Part-110:474-475",
+        "Cooper-Part-27:336-337",
+        "Cooper-Part-73:030-030",
+        "Cooper-Part-26:268-271",
+        "Cooper-Part-110:526-528",
+        "Cooper-Part-24:306-314",
+        "Cooper-Part-25:035-036",
+        "Cooper-Part-27:334-335",
+        "Cooper-Part-110:419-420",
+        "Cooper-Part-27:350-351",
+        "Cooper-Part-29:008-008",
+        "Cooper-Part-94:068-068",
+        "Cooper-Part-110:429-430",
+        "Cooper-Part-27:302-333",
+        "Cooper-Part-24:321-322"
+      ]
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22para-loft%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22para-loft%22&limit=40",
+      "retrieved_utc": "2026-12-03T16:35:47+00:00",
+      "http_status": 200,
+      "bytes": 6374,
+      "sha256": "0a3415cbc4c683709e6abadd90f91c056fb2b643d7237d5ab63eda1a878e9290",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"para-loft\"",
+      "reported_hits": 4,
+      "page_hits": 4,
+      "returned_documents": [
+        "Cooper-Part-87:290-293",
+        "Cooper-Part-45:379-382",
+        "Cooper-Part-80:357-388",
+        "Cooper-Part-54:279-303"
+      ]
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22perry%22+%22stevens%22+%22parachute%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22perry%22+%22stevens%22+%22parachute%22&limit=40",
+      "retrieved_utc": "2026-12-03T16:35:46+00:00",
+      "http_status": 200,
+      "bytes": 196,
+      "sha256": "82dc28ec6fd92a355d1a54c565a7e6e34c32392e0755ec7c0d365acd7ecb2e2e",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"perry\" \"stevens\" \"parachute\"",
+      "reported_hits": 0,
+      "page_hits": 0,
+      "returned_documents": []
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22patterson%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22parachute%22+%22patterson%22&limit=40",
+      "retrieved_utc": "2026-12-03T16:35:48+00:00",
+      "http_status": 200,
+      "bytes": 14501,
+      "sha256": "9e38f6290748e3a1c7e491510cbb8f1c5ae9e4374afd8d2fabd7255ca889eb1e",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"parachute\" \"patterson\"",
+      "reported_hits": 9,
+      "page_hits": 9,
+      "returned_documents": [
+        "Cooper-Part-64:118-118",
+        "Cooper-Part-110:492-493",
+        "Cooper-Part-17:129-129",
+        "Cooper-Part-64:133-133",
+        "Cooper-Part-80:389-416",
+        "Cooper-Part-123:325-325",
+        "Cooper-Part-54:279-303"
+      ]
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22specific+manufacture%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22specific+manufacture%22&limit=40",
+      "retrieved_utc": "2026-12-03T16:35:47+00:00",
+      "http_status": 200,
+      "bytes": 4791,
+      "sha256": "1939b2b760664ec5b95c492a9e59e369d62a24989f02dc943aadcd70eb2eb23b",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"specific manufacture\"",
+      "reported_hits": 3,
+      "page_hits": 3,
+      "returned_documents": [
+        "Cooper-Part-24:306-314",
+        "Cooper-Part-27:302-333"
+      ]
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22stevens%22+%22loft%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22stevens%22+%22loft%22&limit=40",
+      "retrieved_utc": "2026-12-03T16:35:46+00:00",
+      "http_status": 200,
+      "bytes": 3018,
+      "sha256": "cbade09489deee39592bb6f083670edc78e623fc7f0e04f29ea14830af201417",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"stevens\" \"loft\"",
+      "reported_hits": 2,
+      "page_hits": 2,
+      "returned_documents": [
+        "Cooper-Part-80:357-388",
+        "Cooper-Part-54:279-303"
+      ]
+    },
+    {
+      "url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22property%22+%22provo%22&limit=40",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22mccoy%22+%22property%22+%22provo%22&limit=40",
+      "retrieved_utc": "2026-12-03T16:35:47+00:00",
+      "http_status": 200,
+      "bytes": 7388,
+      "sha256": "53dffe82243f27d351a8e4aeb4454c81bb39e67aa3302ea8c4ab55ba93373d77",
+      "content_type": "application/json; charset=utf-8",
+      "query": "\"mccoy\" \"property\" \"provo\"",
+      "reported_hits": 4,
+      "page_hits": 4,
+      "returned_documents": [
+        "Cooper-Part-110:399-400",
+        "Cooper-Part-28:227-228",
+        "Cooper-Part-72:094-094"
+      ]
+    }
+  ],
+  "fbi_index_limits": "This is a third-party OCR discovery index of released Cooper files. Multiword matching and OCR may miss records. Counts cover the returned index result, not the entire United Flight 855 investigation. Results for Stevens plus loft include directories. Checked the manufacture and delivery passages in the original FBI scans, Part 24 p. 307 and Part 45 p. 238.",
+  "newspapers": {
+    "observations_csv": "press-retrievals.csv",
+    "new_http_observations": 500,
+    "by_source": {
+      "Deseret image": 60,
+      "NewspaperArchive": 440
+    },
+    "scope": [
+      "Oakland Tribune and San Mateo Times, April 8–10, 1972, digital locators 1–18 each (108 requests). Some dates or out-of-range requests return a different page. Even the Oakland April 8 p. 1 locator displayed an inside-section OCR heading.",
+      "Utah trial week, Salt Lake Tribune and Ogden Standard-Examiner, June 26–30 and July 1. Reused available Audit 011 pages. Extended the Tribune search through digital locator 47 on June 28–30 and 76 on June 29. Numbered locators are not printed page numbers. Found the June 29 section B front at locator 53. NewspaperArchive returns the front page for some nonexistent locators.",
+      "Additional April 8 and 9 pilot-report searches in the Logan Herald Journal, Ogden Standard-Examiner and Salt Lake Tribune tested digital pages 1, 2, 3 and 6. See final URLs; searchable title listings are not issue pages.",
+      "Deseret News issue images via Google News Archive. The sixty image-page requests are recorded individually. Tesseract OCR on the two-page images often scrambled columns or missed words. June 28 and 29 each covered image locators 1–20. A headline confirms the Utah evidence hearing, but cannot identify an exhibit.",
+      "The Great Falls Tribune collection at the University of Montana was checked for supplier terms by embedded OCR. The April 1972 AP coverage does not supply a transaction identifying the Oakland loft in the pages reviewed."
+    ],
+    "ocr_method": "For NewspaperArchive, decode as UTF-8 HTML, require one span under #collapseOcr, collapse all whitespace to one space, strip and hash UTF-8 without final newline. Some pages have no OCR. For Deseret the hash is the downloaded image only. The CSV is the set of newly fetched newspaper URLs and images in this audit. Repeated or redirected pages are observations, not additional independent reports.",
+    "conclusion": "The June 29 Tribune and Ogden accounts report the sister-in-law’s testimony, and the June 30 Tribune reports the conviction and warrant dispute. The reviewed trial newspaper text yielded no named supplier, lender, component identifier or warrant return. A missing term in OCR is inconclusive.",
+    "repeat_checks": "The CSV lists 500 discovery/review requests. Five further requests for the cited newspaper pages, listed separately under repeat_press_checks, reproduced their normalized OCR."
+  },
+  "web_queries": [
+    "“Perry Stevens” 1972 hijacker April Oakland parachute San Francisco Richard McCoy Oakland Tribune parachutist",
+    "Richard McCoy 1972 Oakland April 8 1972 parachutes parachute rigger supplies Oakland San Francisco Perry Stevens news",
+    "Richard McCoy April 1972 Para-Commander Oakland Stevens parachutes 855 order gear trial",
+    "1972 own parachute Hearn April McCoy captain newspaper UPI AP; April 1972 Hearn inclined; June 1972 Burns parachute testimony",
+    "D.B. Cooper FBI McCoy Gryder parachute authentication December 2026 after:2026-11-28 before:2026-12-04"
+  ],
+  "web_results": "The 2011 Parachutist article describes supply and a private rig. The 2023 account includes a named request and conflicting accounts about use. Both list Rhodes and Calame among their sources. The November 29, 2026 KIRO interview repeated Gryder’s opinion. No signed intake, laboratory conclusion, component-level serial or subsequent official authentication appeared. Public sources include two publisher renderings of the Parachutist account, the corrected tie paper and the FBI’s two case histories.",
+  "additional_retrievals": {
+    "tenth-opinion": {
+      "url": "https://law.resource.org/pub/us/case/reporter/F2/478/478.F2d.176.72-1646.html",
+      "final_url": "https://law.resource.org/pub/us/case/reporter/F2/478/478.F2d.176.72-1646.html",
+      "retrieved_utc": "2026-12-03T16:52:35+00:00",
+      "http_status": 200,
+      "bytes": 17691,
+      "sha256": "06208238ea366ef97faef3da0c3e6bc9ac71e134235891cd9f6608e0c6654293",
+      "content_type": "text/html"
+    },
+    "greatfalls.pdf": {
+      "url": "https://www.umt.edu/media/law/library/MontanaConstitution/MT%20Newspapers%20Mansfield/Great%20Falls%20Tribune%200401-1572%20ocr.pdf",
+      "final_url": "https://www.umt.edu/media/law/library/MontanaConstitution/MT%20Newspapers%20Mansfield/Great%20Falls%20Tribune%200401-1572%20ocr.pdf",
+      "retrieved_utc": "2026-12-03T16:47:43+00:00",
+      "http_status": 200,
+      "bytes": 11780013,
+      "sha256": "059235c1da84d37e2e412aa50e0de482b84ef48e51aa268fb7b74511c5a61317",
+      "content_type": "application/pdf"
+    },
+    "time-correct": {
+      "url": "https://time.com/archive/6876462/crime-the-real-mccoy/",
+      "final_url": "https://time.com/archive/6876462/crime-the-real-mccoy/",
+      "retrieved_utc": "2026-12-03T16:36:56+00:00",
+      "http_status": 200,
+      "bytes": 212509,
+      "sha256": "cfd6102a827b66859d4e12638d758649d4af97b1cdbae71573e05f2c0c7d6609",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "fbi-mccoy": {
+      "url": "https://www.fbi.gov/history/cases-and-criminals/richard-floyd-mccoy-jr",
+      "final_url": "https://www.fbi.gov/history/cases-and-criminals/richard-floyd-mccoy-jr",
+      "retrieved_utc": "2026-12-03T16:28:45+00:00",
+      "http_status": 503,
+      "bytes": 33002,
+      "sha256": "8695e3198d52d58acfec5b4d2753df475338937eb97a66fdf4ba925c7d21bb43",
+      "content_type": "text/html;charset=utf-8"
+    },
+    "fbi855": {
+      "url": "https://www.fbi.gov/history/cases-and-criminals/richard-floyd-mccoy-jr/",
+      "final_url": "https://www.fbi.gov/history/cases-and-criminals/richard-floyd-mccoy-jr/",
+      "retrieved_utc": "2026-12-03T16:41:26+00:00",
+      "http_status": 200,
+      "bytes": 52353,
+      "sha256": "80121243e83fea12d7731c831046beeb365e1dcc2ce46699105d8f5895cf269d",
+      "content_type": "text/html;charset=utf-8"
+    },
+    "slc-report": {
+      "url": "https://cooper.theunsolved.net/documents/Cooper-Part-45%3A237-243",
+      "final_url": "https://cooper.theunsolved.net/documents/Cooper-Part-45%3A237-243",
+      "retrieved_utc": "2026-12-03T16:38:18+00:00",
+      "http_status": 200,
+      "bytes": 30522,
+      "sha256": "2242a992ac4279d5f5718443c1b25db6e4c7e1d69efd422626d97e0bc6fcba90",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "teletype-index": {
+      "url": "https://cooper.theunsolved.net/documents/Cooper-Part-24%3A306-314",
+      "final_url": "https://cooper.theunsolved.net/documents/Cooper-Part-24%3A306-314",
+      "retrieved_utc": "2026-12-03T16:32:35+00:00",
+      "http_status": 200,
+      "bytes": 33411,
+      "sha256": "213e51fa3ecc1a4223ae111f48e7bd2b9c16fe4119e80147b31c7d42ec2e8c97",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "rg276": {
+      "url": "https://www.archives.gov/research/guide-fed-records/groups/276.html",
+      "final_url": "https://www.archives.gov/research/guide-fed-records/groups/276.html",
+      "retrieved_utc": "2026-12-03T16:28:46+00:00",
+      "http_status": 200,
+      "bytes": 41802,
+      "sha256": "f09a06f678282eddffc4525f59428659675da4edd1267e09450a6deeef441936",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "rg276-move": {
+      "url": "https://www.archives.gov/research/news/rg-276-relocation-2018-august",
+      "final_url": "https://www.archives.gov/research/news/rg-276-relocation-2018-august",
+      "retrieved_utc": "2026-12-03T16:28:46+00:00",
+      "http_status": 200,
+      "bytes": 37567,
+      "sha256": "13833dc30b73d157f1dc745c841a3b777292e30e8522a9ca3edf4cf106966aa0",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "mccoy-vault-search": {
+      "url": "https://vault.fbi.gov/search?SearchableText=Richard+Floyd+McCoy",
+      "final_url": "https://vault.fbi.gov/search?SearchableText=Richard+Floyd+McCoy",
+      "retrieved_utc": "2026-12-03T16:38:02+00:00",
+      "http_status": 200,
+      "bytes": 45081,
+      "sha256": "bcd33e39a3729ec9cf6e78a97be8faa9d23f525e40083ada9deb1a529024c8be",
+      "content_type": "text/html;charset=utf-8"
+    },
+    "article.xml": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13534876/fullTextXML",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13534876/fullTextXML",
+      "retrieved_utc": "2026-12-03T16:41:35+00:00",
+      "http_status": 200,
+      "bytes": 69076,
+      "sha256": "0485dcc1a3f6351519dac6c055eec6f3501bd793739075aadcb8065d8dff1f71",
+      "content_type": "application/xml"
+    }
+  },
+  "technical_limits": [
+    "The FBI McCoy history URL without a trailing slash returned HTTP 503 on one request; the trailing-slash version returned the case history with HTTP 200. The FBI Vault searches under NORJAK and publisher OCR cannot stand in for the independent Flight 855 case file or an original trial transcript.",
+    "File hashes authenticate the responses examined. Current catalog descriptions, articles and HTML wrappers can change. Annual airport resolutions authorize property agreements and cannot establish equipment transfers. No outside requests were sent."
+  ],
+  "repeat_press_checks": {
+    "ogden-standard-examiner-jun-29-1972-12": {
+      "url": "https://newspaperarchive.com/ogden-standard-examiner-jun-29-1972-p-12/",
+      "final_url": "https://newspaperarchive.com/ogden-standard-examiner-jun-29-1972-p-12/",
+      "retrieved_utc": "2026-12-03T16:59:59+00:00",
+      "http_status": 200,
+      "bytes": 107442,
+      "sha256": "a49258ca661764a1f1ffa7c61b0b2acf70796684c2fb2912b82927f6ffa19b9a",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "salt-lake-tribune-jun-28-1972-44": {
+      "url": "https://newspaperarchive.com/salt-lake-tribune-jun-28-1972-p-44/",
+      "final_url": "https://newspaperarchive.com/salt-lake-tribune-jun-28-1972-p-44/",
+      "retrieved_utc": "2026-12-03T16:59:59+00:00",
+      "http_status": 200,
+      "bytes": 114340,
+      "sha256": "82dbe00f77d69f3e35b8e6038d8c45235b2a5c24530e3fe545c9bd8d0b7483bc",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "salt-lake-tribune-jun-29-1972-53": {
+      "url": "https://newspaperarchive.com/salt-lake-tribune-jun-29-1972-p-53/",
+      "final_url": "https://newspaperarchive.com/salt-lake-tribune-jun-29-1972-p-53/",
+      "retrieved_utc": "2026-12-03T16:59:59+00:00",
+      "http_status": 200,
+      "bytes": 111886,
+      "sha256": "c666d122d13b920703245204bd2549ff66c013a7c71a9f42c1fa513496d9f698",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "salt-lake-tribune-jun-30-1972-46": {
+      "url": "https://newspaperarchive.com/salt-lake-tribune-jun-30-1972-p-46/",
+      "final_url": "https://newspaperarchive.com/salt-lake-tribune-jun-30-1972-p-46/",
+      "retrieved_utc": "2026-12-03T16:59:59+00:00",
+      "http_status": 200,
+      "bytes": 107412,
+      "sha256": "355b940ade43b28deb9702a19603f5f24c581e1516acfa5c4b0864f5e84c19e5",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "san-mateo-times-apr-8-1972-1": {
+      "url": "https://newspaperarchive.com/san-mateo-times-apr-8-1972-p-1/",
+      "final_url": "https://newspaperarchive.com/san-mateo-times-apr-08-1972-p-1/",
+      "retrieved_utc": "2026-12-03T16:59:59+00:00",
+      "http_status": 200,
+      "bytes": 106735,
+      "sha256": "a818c4a4a217b3834d6b6f4f700a81da41eb1b68802fef7a449e144c2b226c67",
+      "content_type": "text/html; charset=utf-8"
+    }
+  }
+}

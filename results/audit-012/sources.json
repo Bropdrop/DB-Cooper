@@ -1,0 +1,328 @@
+{
+  "checked_utc": "2026-12-03",
+  "baseline_main_commit": "064bab282e598e1fc09f5edde56eaea863479d62",
+  "volumes": [
+    {
+      "part": 1966,
+      "name": "port-resolutions.pdf",
+      "title": "Port of Oakland, Board of Port Commissioners resolutions, 1966",
+      "url": "https://www.portofoakland.com/wp-content/uploads/pdfs/1966_resolutions.pdf",
+      "final_url": "https://www.portofoakland.com/wp-content/uploads/pdfs/1966_resolutions.pdf",
+      "retrieved_utc": "2026-12-03T16:36:35+00:00",
+      "http_status": 200,
+      "bytes": 29110068,
+      "sha256": "59657072b77b1e4dcb29fcff3f6857a2697c4771cd56850fb69f062ac32c0e7a",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": "FAA",
+      "name": "faa-ac149-2d.pdf",
+      "url": "https://rosap.ntl.bts.gov/view/dot/70147/dot_70147_DS1.pdf",
+      "final_url": "https://rosap.ntl.bts.gov/view/dot/70147/dot_70147_DS1.pdf",
+      "retrieved_utc": "2026-12-03T15:51:54+00:00",
+      "http_status": 200,
+      "bytes": 130205,
+      "sha256": "321c39634a633a6adbf5b549bf5c68f0d3418775bca418d04c6e56e5125165b9",
+      "content_type": "application/pdf",
+      "review": "FAA AC 149-2D, effective July 1, 1968. Cover, rating definitions and Western Region listing. Source PDF pp. 1, 2, 5."
+    },
+    {
+      "part": 1971,
+      "name": "port1971.pdf",
+      "title": "Port of Oakland, Board of Port Commissioners resolutions, 1971",
+      "url": "https://www.portofoakland.com/wp-content/uploads/pdfs/1971_resolutions.pdf",
+      "final_url": "https://www.portofoakland.com/wp-content/uploads/pdfs/1971_resolutions.pdf",
+      "retrieved_utc": "2026-12-03T16:40:55+00:00",
+      "http_status": 200,
+      "bytes": 27221878,
+      "sha256": "716bcb29d40021dd813826252967a944df7338162babe8bbdfd1bc9c6970f322",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": 1972,
+      "name": "port1972.pdf",
+      "title": "Port of Oakland, Board of Port Commissioners resolutions, 1972",
+      "url": "https://www.portofoakland.com/wp-content/uploads/pdfs/1972_resolutions.pdf",
+      "final_url": "https://www.portofoakland.com/wp-content/uploads/pdfs/1972_resolutions.pdf",
+      "retrieved_utc": "2026-12-03T16:40:54+00:00",
+      "http_status": 200,
+      "bytes": 24869643,
+      "sha256": "a8fe595b4a2c78867b96ea7fe58849d64211db3a04697726362e646ce63839c6",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": 1973,
+      "name": "port1973.pdf",
+      "title": "Port of Oakland, Board of Port Commissioners resolutions, 1973",
+      "url": "https://www.portofoakland.com/wp-content/uploads/pdfs/1973_resolutions.pdf",
+      "final_url": "https://www.portofoakland.com/wp-content/uploads/pdfs/1973_resolutions.pdf",
+      "retrieved_utc": "2026-12-03T16:40:55+00:00",
+      "http_status": 200,
+      "bytes": 21373121,
+      "sha256": "7f227e80e5855b20517fff25c45e42b33339df60a4a8bf0f03399888e077feb4",
+      "content_type": "application/pdf"
+    }
+  ],
+  "reading_copies": {
+    "oakland-loft.pdf": [
+      {
+        "part": 1972,
+        "page": 82
+      },
+      {
+        "part": 1972,
+        "page": 83
+      },
+      {
+        "part": "FAA",
+        "page": 5
+      },
+      {
+        "part": 1966,
+        "page": 78
+      },
+      {
+        "part": 1971,
+        "page": 42
+      },
+      {
+        "part": 1971,
+        "page": 43
+      },
+      {
+        "part": 1973,
+        "page": 63
+      },
+      {
+        "part": 1973,
+        "page": 64
+      }
+    ]
+  },
+  "fbi_volumes_reviewed": [
+    {
+      "part": 24,
+      "name": "part-024.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2024/at_download/file",
+      "retrieved_utc": "2026-12-03T03:27:09.611212+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2024/at_download/file",
+      "bytes": 30280758,
+      "sha256": "5be7d90893725b71e4407fa75b01ef7970cc5b3f002e36ba0c3439a8192c646b",
+      "content_type": "application/pdf",
+      "reviewed_pdf_pages": [
+        306,
+        307
+      ],
+      "reused_lock": "../audit-007/sources.json"
+    },
+    {
+      "part": 45,
+      "name": "part-045.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2045/at_download/file",
+      "retrieved_utc": "2026-12-03T14:39:55.071552+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2045/at_download/file",
+      "bytes": 21712304,
+      "sha256": "76975069483a19f2f6bda73eaeec61585216b7a5dffc62f185a227ed474cc88b",
+      "content_type": "application/pdf",
+      "reviewed_pdf_pages": [
+        237,
+        238,
+        240,
+        243
+      ],
+      "reused_lock": "../audit-008/sources.json"
+    }
+  ],
+  "web_sources": {
+    "parachutist": {
+      "title": "Musika Farnsworth, Parachutist, March 12, 2011",
+      "url": "https://parachutist.com/p/PgrID/2839/PageID/134/artmid/2830/articleid/8612",
+      "final_url": "https://parachutist.com/p/PgrID/2839/PageID/134/artmid/2830/articleid/8612",
+      "retrieved_utc": "2026-12-03T16:32:36+00:00",
+      "http_status": 200,
+      "bytes": 86106,
+      "sha256": "64f8894a2a692a2c5d635e2ac342235b69ceeb9dd30d74b1907347fb48fecfbb",
+      "content_type": "text/html; charset=utf-8",
+      "article_paragraphs": {
+        "bytes": 22730,
+        "sha256": "2957798061d30ee4fda7d204200f0fd2e8a92ef532c5d103472592c8dd87e60b",
+        "normalization": "Within the direct parent of the paragraph containing “Skydiver and rigger Perry Stevens”, take all direct nonempty p elements in document order, collapse whitespace in each to one space, trim, join with LF, encode UTF-8 without a final newline."
+      }
+    },
+    "stable-parachutist": {
+      "title": "Alternate publisher rendering of the same Farnsworth article",
+      "url": "https://parachutist.com/Article/skyjackerthe-richard-mccoy-jr-story",
+      "final_url": "https://parachutist.com/Article/skyjackerthe-richard-mccoy-jr-story",
+      "retrieved_utc": "2026-12-03T16:47:42+00:00",
+      "http_status": 200,
+      "bytes": 62378,
+      "sha256": "390db118fc9dec9af62d41d1b3b44e9205f7359d6d8b7445037862bf58d5c40d",
+      "content_type": "text/html; charset=utf-8",
+      "article_paragraphs": {
+        "bytes": 22730,
+        "sha256": "2957798061d30ee4fda7d204200f0fd2e8a92ef532c5d103472592c8dd87e60b",
+        "normalization": "Within the direct parent of the paragraph containing “Skydiver and rigger Perry Stevens”, take all direct nonempty p elements in document order, collapse whitespace in each to one space, trim, join with LF, encode UTF-8 without a final newline."
+      }
+    },
+    "eric": {
+      "title": "Eric Christensen, Captain Jerry Hearn, the Hero of Flight 855, March 27, 2023",
+      "url": "https://ericroots.wordpress.com/2023/03/27/captain-jerry-hearn-the-hero-of-flight-855/",
+      "final_url": "https://ericroots.wordpress.com/2023/03/27/captain-jerry-hearn-the-hero-of-flight-855/",
+      "retrieved_utc": "2026-12-03T16:36:34+00:00",
+      "http_status": 200,
+      "bytes": 219328,
+      "sha256": "e47348a69af801f8d78a03e02c9298eeb16762588f414c130b7b7f5710f9ec72",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    "tenth-files": {
+      "title": "National Archives series record, NAID 631614",
+      "url": "https://catalog.archives.gov/proxy/records/search?naId_is=631614&limit=1",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?naId_is=631614&limit=1",
+      "retrieved_utc": "2026-12-03T16:31:20+00:00",
+      "http_status": 200,
+      "bytes": 7001,
+      "sha256": "0551f4ca715839c7f1cf0d02206324f4b396eb0415fbaf549e58a577ea44b7ad",
+      "content_type": "application/json; charset=utf-8"
+    },
+    "tenth-children": {
+      "title": "National Archives series descendant query",
+      "url": "https://catalog.archives.gov/proxy/records/search?ancestorNaId=631614&limit=50",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?ancestorNaId=631614&limit=50",
+      "retrieved_utc": "2026-12-03T16:31:20+00:00",
+      "http_status": 200,
+      "bytes": 93061,
+      "sha256": "85f8d22313a42662d65d0c11faa76725079f5c85e0235ffe7b44f114842e5165",
+      "content_type": "application/json; charset=utf-8"
+    },
+    "appeals-archive": {
+      "title": "Tenth Circuit, Archived Case Files",
+      "url": "https://www.ca10.uscourts.gov/clerk/archived-case-files",
+      "final_url": "https://www.ca10.uscourts.gov/clerk/archived-case-files",
+      "retrieved_utc": "2026-12-03T16:29:07+00:00",
+      "http_status": 200,
+      "bytes": 37450,
+      "sha256": "7281c884e38dcaf3c6854f11f1c6351a126476e1c86e1275a959f31723d21d92",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "loc-tenth": {
+      "title": "Library of Congress, Tenth Circuit records and briefs",
+      "url": "https://guides.loc.gov/federal-appellate-court-records-briefs/tenth-circuit",
+      "final_url": "https://guides.loc.gov/federal-appellate-court-records-briefs/tenth-circuit",
+      "retrieved_utc": "2026-12-03T16:31:20+00:00",
+      "http_status": 200,
+      "bytes": 38166,
+      "sha256": "035936eb4accd648e180dc7db2f54bb55fbd02b3597f095dd866b78529228496",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    "public-case": {
+      "title": "FBI, D.B. Cooper Hijacking",
+      "url": "https://www.fbi.gov/history/cases-and-criminals/db-cooper-hijacking",
+      "final_url": "https://www.fbi.gov/history/cases-and-criminals/db-cooper-hijacking",
+      "retrieved_utc": "2026-12-03T16:36:34+00:00",
+      "http_status": 200,
+      "bytes": 52030,
+      "sha256": "9c74fb2f4429c6cf1ea3fbadac0a51e878d64c1f9e0c1cd90fdca244e091aea2",
+      "content_type": "text/html;charset=utf-8"
+    },
+    "fbi855": {
+      "title": "FBI, Richard Floyd McCoy, Jr.",
+      "url": "https://www.fbi.gov/history/cases-and-criminals/richard-floyd-mccoy-jr/",
+      "final_url": "https://www.fbi.gov/history/cases-and-criminals/richard-floyd-mccoy-jr/",
+      "retrieved_utc": "2026-12-03T16:41:26+00:00",
+      "http_status": 200,
+      "bytes": 52353,
+      "sha256": "80121243e83fea12d7731c831046beeb365e1dcc2ce46699105d8f5895cf269d",
+      "content_type": "text/html;charset=utf-8"
+    },
+    "kiro": {
+      "title": "KIRO Newsradio, November 29, 2026",
+      "url": "https://mynorthwest.com/jake-and-spike/d-b-cooper-highjacking/4305224",
+      "final_url": "https://mynorthwest.com/jake-and-spike/d-b-cooper-highjacking/4305224",
+      "retrieved_utc": "2026-12-03T16:47:41+00:00",
+      "http_status": 200,
+      "bytes": 112595,
+      "sha256": "0b4b908c64c0ce9cba41d7d8a004dceac91ae754399520c95e6f864975feff30",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    "official-article.xml": {
+      "title": "Kaye and Rhodes, full corrected article, PMC open data",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13534876.1/PMC13534876.1.xml",
+      "final_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13534876.1/PMC13534876.1.xml",
+      "retrieved_utc": "2026-12-03T16:41:26+00:00",
+      "http_status": 200,
+      "bytes": 69624,
+      "sha256": "2a67c7e7cddf4982faaddfd34132f960cb24000fedde9c3b2995628c60816470",
+      "content_type": "binary/octet-stream"
+    }
+  },
+  "press_sources": {
+    "san-mateo-times-apr-8-1972-1": {
+      "url": "https://newspaperarchive.com/san-mateo-times-apr-8-1972-p-1/",
+      "final_url": "https://newspaperarchive.com/san-mateo-times-apr-08-1972-p-1/",
+      "retrieved_utc": "2026-12-03T16:34:12+00:00",
+      "http_status": 200,
+      "bytes": 106735,
+      "sha256": "9dd021f5d290fba280aabc7ff1ed120b08b31703f203106f24ce0f1b92b67702",
+      "content_type": "text/html; charset=utf-8",
+      "normalized_ocr": {
+        "bytes": 13249,
+        "sha256": "a5bc1d117c737698f5e48641279633cb5dd733bf1585658f67ef57bbe63e40de"
+      }
+    },
+    "ogden-standard-examiner-jun-29-1972-12": {
+      "url": "https://newspaperarchive.com/ogden-standard-examiner-jun-29-1972-p-12/",
+      "final_url": "https://newspaperarchive.com/ogden-standard-examiner-jun-29-1972-p-12/",
+      "retrieved_utc": "2026-12-03T16:31:23+00:00",
+      "http_status": 200,
+      "bytes": 107442,
+      "sha256": "b3e520a42e79e6e50f157c6f597845f97d5bba26d383cf928e6315bdc0185c04",
+      "content_type": "text/html; charset=utf-8",
+      "normalized_ocr": {
+        "bytes": 13369,
+        "sha256": "8c86ff51c84403bb804531de953e13d2aa43724f720f7112c93c620be95a2485"
+      }
+    },
+    "salt-lake-tribune-jun-28-1972-44": {
+      "url": "https://newspaperarchive.com/salt-lake-tribune-jun-28-1972-p-44/",
+      "final_url": "https://newspaperarchive.com/salt-lake-tribune-jun-28-1972-p-44/",
+      "retrieved_utc": "2026-12-03T16:40:28+00:00",
+      "http_status": 200,
+      "bytes": 114340,
+      "sha256": "a3b1adeb557b89c579ca744b0c798c8c4e855149d8697ae7c2e2c109fc53ac24",
+      "content_type": "text/html; charset=utf-8",
+      "normalized_ocr": {
+        "bytes": 20373,
+        "sha256": "5fcaf6fd86aaa416cdea954f322b70aab76e12ee33227e71c95fe33fee173a39"
+      }
+    },
+    "salt-lake-tribune-jun-29-1972-53": {
+      "url": "https://newspaperarchive.com/salt-lake-tribune-jun-29-1972-p-53/",
+      "final_url": "https://newspaperarchive.com/salt-lake-tribune-jun-29-1972-p-53/",
+      "retrieved_utc": "2026-12-03T16:45:41+00:00",
+      "http_status": 200,
+      "bytes": 111886,
+      "sha256": "00175bd6013fe797204c8f96871b5d8d30b4ef763d9cce9a7c6cb93d2e2a8c87",
+      "content_type": "text/html; charset=utf-8",
+      "normalized_ocr": {
+        "bytes": 17914,
+        "sha256": "f0030cb107cf8c8b49d2e95811613e6a662b0511140ea2bda566d833ea547f48"
+      }
+    },
+    "salt-lake-tribune-jun-30-1972-46": {
+      "url": "https://newspaperarchive.com/salt-lake-tribune-jun-30-1972-p-46/",
+      "final_url": "https://newspaperarchive.com/salt-lake-tribune-jun-30-1972-p-46/",
+      "retrieved_utc": "2026-12-03T16:40:32+00:00",
+      "http_status": 200,
+      "bytes": 107412,
+      "sha256": "7fe0dd6227714a83bbd5179f97181e75c4319bd3db73598208f26205f4967f78",
+      "content_type": "text/html; charset=utf-8",
+      "normalized_ocr": {
+        "bytes": 13445,
+        "sha256": "b7a08ba2da4cb1337ca6cb32ee3d9750cac41ecc089bf0ee39c350b783cf3358"
+      }
+    }
+  },
+  "press_normalization": "Decode as UTF-8 HTML. In the single span below #collapseOcr, collapse whitespace to one ASCII space, trim and encode UTF-8 without a final newline. HTML hashes describe individual observations."
+}

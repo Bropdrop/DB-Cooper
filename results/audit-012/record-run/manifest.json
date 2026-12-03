@@ -1,0 +1,94 @@
+{
+  "outputs": {
+    "oakland-loft.pdf": {
+      "bytes": 574128,
+      "pages": [
+        {
+          "extract_page": 1,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "72bc760b082158de3e0a9090e7cdb5a0b5cc3fa9103184f813264a4bf9eee36a",
+            "width": 1224
+          },
+          "part": 1972,
+          "source_page": 82
+        },
+        {
+          "extract_page": 2,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "88800e28a663b8b4f8a6285b46f64b6ec8573c218e9c568c2d6c398483edb5c9",
+            "width": 1224
+          },
+          "part": 1972,
+          "source_page": 83
+        },
+        {
+          "extract_page": 3,
+          "grayscale_144dpi": {
+            "height": 1461,
+            "sha256": "bb5fa04e77d04106f5dd493d2724762209c5a49e4319fc9eaf9b278ea22752ff",
+            "width": 996
+          },
+          "part": "FAA",
+          "source_page": 5
+        },
+        {
+          "extract_page": 4,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "f3db7f8d79708814fcc1e803d0862b649d59c56ffd9e4abc637bbdc56b76c355",
+            "width": 1224
+          },
+          "part": 1966,
+          "source_page": 78
+        },
+        {
+          "extract_page": 5,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "78e7a0b4d4876130b002c8f9c8c2d72c14111b46d0c7dea8c0c4eb97e691058a",
+            "width": 1224
+          },
+          "part": 1971,
+          "source_page": 42
+        },
+        {
+          "extract_page": 6,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "9ed12d403d1ce51fad2d33793d93c70392f11d88e74df057451ff05a225031f9",
+            "width": 1224
+          },
+          "part": 1971,
+          "source_page": 43
+        },
+        {
+          "extract_page": 7,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "cfd09be95fd69c69c8db9e000f09dc0f545f64170866beb11f40f1b3aba33106",
+            "width": 1224
+          },
+          "part": 1973,
+          "source_page": 63
+        },
+        {
+          "extract_page": 8,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "d8949da4cd7fdfabd4b12e4646552124d872cba02736a357c952a2c3dcb42f51",
+            "width": 1224
+          },
+          "part": 1973,
+          "source_page": 64
+        }
+      ],
+      "sha256": "ee7cbe88b76ba67ec00cab43515d887027a097efc482523f6ea0704fcff891be"
+    }
+  },
+  "pymupdf": "1.26.6",
+  "pypdf": "6.21.4",
+  "sources_sha256": "5410a860d032aa13bbff14a58601f0eb4ae33763a03a1f6b678079a0dfb9aa6d",
+  "status": "complete"
+}

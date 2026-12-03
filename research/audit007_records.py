@@ -1,4 +1,4 @@
-"""Rebuild historical reading copies from the selected audit's locked FBI Vault volumes."""
+"""Rebuild historical reading copies from the selected audit's locked source PDFs."""
 
 import argparse
 import hashlib
@@ -63,7 +63,7 @@ def reading_copy(path, pages, paths):
                 readers[part] = pypdf.PdfReader(stack.enter_context(paths[part].open("rb")))
                 originals[part] = stack.enter_context(pymupdf.open(paths[part]))
             if not 1 <= page <= len(readers[part].pages):
-                raise AuditError(f"Page {page} outside Vault part {part}")
+                raise AuditError(f"Page {page} outside source {part}")
             writer.add_page(readers[part].pages[page - 1])
             expected.append(pixels(originals[part][page - 1]))
         with path.open("xb") as output:
@@ -110,7 +110,7 @@ def run(cache, output, source_record=SOURCE_RECORD):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--audit", choices=("007", "008"), default="007")
+    parser.add_argument("--audit", choices=("007", "008", "012"), default="007")
     parser.add_argument("--cache", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
     args = parser.parse_args()
