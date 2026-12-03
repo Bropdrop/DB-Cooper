@@ -1,0 +1,492 @@
+{
+  "outputs": {
+    "exhibit-index.pdf": {
+      "bytes": 785469,
+      "pages": [
+        {
+          "extract_page": 1,
+          "grayscale_144dpi": {
+            "height": 1542,
+            "sha256": "748038d3c1e881156e8b020e56db9e98e125eab28365b5a2ec9a15f410d15120",
+            "width": 1190
+          },
+          "part": 14,
+          "source_page": 192
+        },
+        {
+          "extract_page": 2,
+          "grayscale_144dpi": {
+            "height": 1602,
+            "sha256": "ae16618119cf93748228f142a99a4a1951256ae2fb9755d3bf0eabdb5c6eba16",
+            "width": 1232
+          },
+          "part": 47,
+          "source_page": 225
+        },
+        {
+          "extract_page": 3,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "a7d84468737d1b399cffa34de63508004e93bb9a77c9fae79c4d07dba36afe00",
+            "width": 1224
+          },
+          "part": 62,
+          "source_page": 10
+        },
+        {
+          "extract_page": 4,
+          "grayscale_144dpi": {
+            "height": 1602,
+            "sha256": "80384991315a15f4cd7d44748bd08842ecb0d35ae0305987cdecd22a21212f88",
+            "width": 1236
+          },
+          "part": 50,
+          "source_page": 378
+        },
+        {
+          "extract_page": 5,
+          "grayscale_144dpi": {
+            "height": 1604,
+            "sha256": "561dffa0b77338e27eea0e3714c28d4ca801abe6233e20f63f311f24197b27c1",
+            "width": 1236
+          },
+          "part": 50,
+          "source_page": 387
+        },
+        {
+          "extract_page": 6,
+          "grayscale_144dpi": {
+            "height": 1600,
+            "sha256": "9100c20276afa0cad38be181b720393357d20d3c646f09a652ad7a261ef2afa8",
+            "width": 1232
+          },
+          "part": 50,
+          "source_page": 388
+        },
+        {
+          "extract_page": 7,
+          "grayscale_144dpi": {
+            "height": 1596,
+            "sha256": "0ff6aef2ff0c97c9888653e86c957718196a5370cbed170009472b375dd56683",
+            "width": 1228
+          },
+          "part": 106,
+          "source_page": 107
+        },
+        {
+          "extract_page": 8,
+          "grayscale_144dpi": {
+            "height": 1590,
+            "sha256": "37a7cfd346cc2ed78674f740fbbcc6f2fbf868c29e5d752fbb0fde043793fc47",
+            "width": 1230
+          },
+          "part": 52,
+          "source_page": 7
+        },
+        {
+          "extract_page": 9,
+          "grayscale_144dpi": {
+            "height": 1594,
+            "sha256": "9e9b787255ea78167e5379a18194b1221c3b0bbdf0a4c6b88ec194ccc18d0098",
+            "width": 1236
+          },
+          "part": 52,
+          "source_page": 221
+        },
+        {
+          "extract_page": 10,
+          "grayscale_144dpi": {
+            "height": 1586,
+            "sha256": "ce272724a9caeb1f00c7cd0efdf0d68584f503bc6518c98f6a1ca0675651148b",
+            "width": 1236
+          },
+          "part": 77,
+          "source_page": 231
+        },
+        {
+          "extract_page": 11,
+          "grayscale_144dpi": {
+            "height": 1592,
+            "sha256": "3c2c990f909f39a4ba06f30a95408d0087fb92d0c81f520ffef444ab1c657722",
+            "width": 1234
+          },
+          "part": 77,
+          "source_page": 278
+        },
+        {
+          "extract_page": 12,
+          "grayscale_144dpi": {
+            "height": 1590,
+            "sha256": "f76f8b3f14807f62b4d87432a232d118b39afc0efbc7d20e5082fafd62d757fd",
+            "width": 1226
+          },
+          "part": 89,
+          "source_page": 219
+        },
+        {
+          "extract_page": 13,
+          "grayscale_144dpi": {
+            "height": 1410,
+            "sha256": "b5af224b373699ebd400eebba715a48009991560c9e9cc35a6a2f0678cd0f21e",
+            "width": 1152
+          },
+          "part": 53,
+          "source_page": 338
+        }
+      ],
+      "sha256": "fa8f53b7812bdc8613c1caac4b5ced7d3d8617a63b5af3990056c98d4c748489"
+    },
+    "mccoy-flight-855.pdf": {
+      "bytes": 148930,
+      "pages": [
+        {
+          "extract_page": 1,
+          "grayscale_144dpi": {
+            "height": 1602,
+            "sha256": "801356313f17036bddcbb04a8f7ffb4369ef494e125b4ea1db4c9d07d701e089",
+            "width": 1232
+          },
+          "part": 45,
+          "source_page": 237
+        },
+        {
+          "extract_page": 2,
+          "grayscale_144dpi": {
+            "height": 1600,
+            "sha256": "2d3fafd4d8103af94a70c9a46b72a8954e7c8ce0a6e90ea62c02cad4c3e5a56f",
+            "width": 1232
+          },
+          "part": 45,
+          "source_page": 242
+        },
+        {
+          "extract_page": 3,
+          "grayscale_144dpi": {
+            "height": 1602,
+            "sha256": "8800edd6c71f04c4eafdbb01408152ec8b90d40bb0db1241b60fc116e0a9dc19",
+            "width": 1236
+          },
+          "part": 45,
+          "source_page": 243
+        }
+      ],
+      "sha256": "a5ac58a544ff5a8edc745408190e0e604130a38500e2705677d78d247a377059"
+    },
+    "paper-fingerprints.pdf": {
+      "bytes": 899092,
+      "pages": [
+        {
+          "extract_page": 1,
+          "grayscale_144dpi": {
+            "height": 1530,
+            "sha256": "7633504e299fe4c89f912cb0274e88ec5ad153509297bcdc8debe53873872f2e",
+            "width": 1152
+          },
+          "part": 66,
+          "source_page": 310
+        },
+        {
+          "extract_page": 2,
+          "grayscale_144dpi": {
+            "height": 1534,
+            "sha256": "add84bc1450204aa039cdd47190e9b024803f500f25f75880dc4c0fa77471c72",
+            "width": 1164
+          },
+          "part": 66,
+          "source_page": 281
+        },
+        {
+          "extract_page": 3,
+          "grayscale_144dpi": {
+            "height": 1548,
+            "sha256": "c8286998dc765c2779f09c0dbbd004decfc288d0a1d0ba52828761c3af5e640f",
+            "width": 1184
+          },
+          "part": 66,
+          "source_page": 282
+        },
+        {
+          "extract_page": 4,
+          "grayscale_144dpi": {
+            "height": 1532,
+            "sha256": "40ef8152111b857b2ab9e9678d4a9d9c4429d90787c9f74bb47f720170ee90ad",
+            "width": 1176
+          },
+          "part": 26,
+          "source_page": 175
+        },
+        {
+          "extract_page": 5,
+          "grayscale_144dpi": {
+            "height": 1598,
+            "sha256": "4f8a3c2567dafbc134c8a19103a5d3b1e69603746a9c4e1f7034e5382a742fc7",
+            "width": 1230
+          },
+          "part": 51,
+          "source_page": 195
+        },
+        {
+          "extract_page": 6,
+          "grayscale_144dpi": {
+            "height": 1598,
+            "sha256": "4bcc92452f071f326f07be3d934e3cf5120e9f67538e14314312ad0a3feab30b",
+            "width": 1226
+          },
+          "part": 51,
+          "source_page": 196
+        },
+        {
+          "extract_page": 7,
+          "grayscale_144dpi": {
+            "height": 1620,
+            "sha256": "ff200f57c964757fbcd704714ce9c9c0b14e043695aa4c9a98b0a1c9a9cfd158",
+            "width": 1262
+          },
+          "part": 106,
+          "source_page": 91
+        },
+        {
+          "extract_page": 8,
+          "grayscale_144dpi": {
+            "height": 1618,
+            "sha256": "9317f4bba14dd3d690e8414ea3de6ea691e6f97f66e310114708e1910564ec56",
+            "width": 1258
+          },
+          "part": 106,
+          "source_page": 92
+        },
+        {
+          "extract_page": 9,
+          "grayscale_144dpi": {
+            "height": 1618,
+            "sha256": "8bd1ff86cd9183feb6d7ca09c08e43f291450085bcd179b53cd9edb11bd6e9fc",
+            "width": 1236
+          },
+          "part": 51,
+          "source_page": 207
+        },
+        {
+          "extract_page": 10,
+          "grayscale_144dpi": {
+            "height": 1594,
+            "sha256": "c9490a622c466bf91571f0a84fcf4bc09f9d58c6e84bc41ad6a67d1c8e0a0c4e",
+            "width": 1230
+          },
+          "part": 51,
+          "source_page": 208
+        },
+        {
+          "extract_page": 11,
+          "grayscale_144dpi": {
+            "height": 1594,
+            "sha256": "31a6b5df7ab94a457685a240880f6b0d66ec4ca1e5564cd5ecb16ba49f15c63b",
+            "width": 1232
+          },
+          "part": 51,
+          "source_page": 209
+        },
+        {
+          "extract_page": 12,
+          "grayscale_144dpi": {
+            "height": 1592,
+            "sha256": "9c21844d745dd2661f3081b893337b6e02cfb59732eded42f96b27bea07c12ab",
+            "width": 1230
+          },
+          "part": 51,
+          "source_page": 214
+        },
+        {
+          "extract_page": 13,
+          "grayscale_144dpi": {
+            "height": 1594,
+            "sha256": "905d87091d070750fd20868e98ae0b1e60964c1c0e71976819b8ece93e4c86c4",
+            "width": 1230
+          },
+          "part": 51,
+          "source_page": 215
+        },
+        {
+          "extract_page": 14,
+          "grayscale_144dpi": {
+            "height": 1536,
+            "sha256": "7e3ba584380eca40802a9b917b7906029676c1cd3b2c537893abe3f3abe9ba9b",
+            "width": 1178
+          },
+          "part": 112,
+          "source_page": 67
+        },
+        {
+          "extract_page": 15,
+          "grayscale_144dpi": {
+            "height": 1516,
+            "sha256": "d7e04ded289e04ba0dfc0867738d336ae89381d85cb1a36caa9a774bb7ec093e",
+            "width": 1226
+          },
+          "part": 16,
+          "source_page": 69
+        },
+        {
+          "extract_page": 16,
+          "grayscale_144dpi": {
+            "height": 1592,
+            "sha256": "59c5a77f01322cbfd2dd485dea9646c253faceac6fa0af37021c2f8ca4cedc67",
+            "width": 1230
+          },
+          "part": 52,
+          "source_page": 131
+        },
+        {
+          "extract_page": 17,
+          "grayscale_144dpi": {
+            "height": 1592,
+            "sha256": "e0676b104162b66fb435005bbc72caf95a83792ae7effaa91699b5e1804fa487",
+            "width": 1232
+          },
+          "part": 52,
+          "source_page": 132
+        },
+        {
+          "extract_page": 18,
+          "grayscale_144dpi": {
+            "height": 1594,
+            "sha256": "3f16c5e1cd1e4d89c82d0ce0716f4dd15f1ae0f46e3c003601438a6b7781a138",
+            "width": 1224
+          },
+          "part": 106,
+          "source_page": 72
+        }
+      ],
+      "sha256": "3c9b572eb802ee007a093e6154540596edae5bcdcea1b9fd125e8344805d70c2"
+    },
+    "tie-records.pdf": {
+      "bytes": 633088,
+      "pages": [
+        {
+          "extract_page": 1,
+          "grayscale_144dpi": {
+            "height": 1514,
+            "sha256": "9e1cd3e47a5e6fb3e4344b0b45b2e85c009de9c62d25010a86c229295032ec06",
+            "width": 1164
+          },
+          "part": 26,
+          "source_page": 174
+        },
+        {
+          "extract_page": 2,
+          "grayscale_144dpi": {
+            "height": 1532,
+            "sha256": "40ef8152111b857b2ab9e9678d4a9d9c4429d90787c9f74bb47f720170ee90ad",
+            "width": 1176
+          },
+          "part": 26,
+          "source_page": 175
+        },
+        {
+          "extract_page": 3,
+          "grayscale_144dpi": {
+            "height": 1538,
+            "sha256": "3f8bf1ddec8e8b0e645fe18a9547f1b38bc279fa6ca49688631ddc8c07074e53",
+            "width": 1178
+          },
+          "part": 26,
+          "source_page": 471
+        },
+        {
+          "extract_page": 4,
+          "grayscale_144dpi": {
+            "height": 1530,
+            "sha256": "a8d767ccc52c94462be38054ba5b1d95d0e13a5554ccc58cb649f3e11ebbce5b",
+            "width": 1176
+          },
+          "part": 26,
+          "source_page": 474
+        },
+        {
+          "extract_page": 5,
+          "grayscale_144dpi": {
+            "height": 1592,
+            "sha256": "30125951fe8d01375599ac1db01d97bb7ba257a2b0631cadb817da9d70a55bcc",
+            "width": 1234
+          },
+          "part": 52,
+          "source_page": 2
+        },
+        {
+          "extract_page": 6,
+          "grayscale_144dpi": {
+            "height": 1594,
+            "sha256": "523c623a5aae64286a38b6feb8b382d9821ec719a2df6d29c4b6fcd47d56689d",
+            "width": 1236
+          },
+          "part": 52,
+          "source_page": 23
+        },
+        {
+          "extract_page": 7,
+          "grayscale_144dpi": {
+            "height": 1592,
+            "sha256": "afd23afa2c3b9f20bfa7ec728145b535f1d951abd74b563b0e5da554e4121847",
+            "width": 1236
+          },
+          "part": 52,
+          "source_page": 24
+        },
+        {
+          "extract_page": 8,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "2b4b43ad3d40d436b538c5a4db4913a968bee948cb2cacb9fb6e1aeb91b2c8b2",
+            "width": 1232
+          },
+          "part": 77,
+          "source_page": 296
+        },
+        {
+          "extract_page": 9,
+          "grayscale_144dpi": {
+            "height": 1584,
+            "sha256": "954ef7b962796e3afe2db0029042dbf0d994991f1bd6ff820028e62a82e87961",
+            "width": 1230
+          },
+          "part": 77,
+          "source_page": 297
+        },
+        {
+          "extract_page": 10,
+          "grayscale_144dpi": {
+            "height": 1592,
+            "sha256": "4a8dd93f047b7229f88167944aea99545d73ec9a6c248d94e116b64cd87687fa",
+            "width": 1230
+          },
+          "part": 52,
+          "source_page": 6
+        },
+        {
+          "extract_page": 11,
+          "grayscale_144dpi": {
+            "height": 1590,
+            "sha256": "37a7cfd346cc2ed78674f740fbbcc6f2fbf868c29e5d752fbb0fde043793fc47",
+            "width": 1230
+          },
+          "part": 52,
+          "source_page": 7
+        },
+        {
+          "extract_page": 12,
+          "grayscale_144dpi": {
+            "height": 1590,
+            "sha256": "9fcad9643fec08d61b96d7fe9857edcfec9170774c3031a87de8b29d890275d9",
+            "width": 1230
+          },
+          "part": 52,
+          "source_page": 9
+        }
+      ],
+      "sha256": "c304338e7326b24a3e777e36e188d61e0daa9f19ce807387ad5ce9e3e93d9fa5"
+    }
+  },
+  "pymupdf": "1.26.6",
+  "pypdf": "6.21.4",
+  "sources_sha256": "aaf4f0410fba44177abe0ff534f8ff14d3855aff3e98ba2fafed3c5d83ef8913",
+  "status": "complete"
+}

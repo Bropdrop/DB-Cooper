@@ -2,7 +2,13 @@
 
 An independent investigation of the published particle data from D. B. Cooper's tie. The project preserves source evidence, reproduces table-level findings, and develops tests that can distinguish competing material explanations.
 
-**Current milestone — Audit 007 traces the McCoy eyewitness evidence and an aircraft-seat hair slide.**
+**Current milestone — Audit 008 traces two magazine fingerprint findings to their respective flights.**
+
+On Flight 305, the seat was unknown for three papers bearing 24 fingerprints. Two qualified for automated searches in 1998. The FBI's 1999 completion report records no identification. The print that *did* match McCoy came from a magazine on **United Flight 855 in April 1972**. The Utah records also describe a parachute and harness recovered in the search of his home. The trial exhibit list and disposition could help identify that equipment. No component has an authenticated link to the missing 1971 rig. [Audit 008](docs/AUDIT-008.md) · [Utah parachute evidence](docs/parachute-008.md) · [Source scans and verification](results/audit-008/VALIDATION.md)
+
+The Seattle index also gives a specific place to look for the receiving card for **LA 1A56**. On the tie inquiry, agents recorded visible dust inside the knot in May 1972 and the Acting Director requested a lab submission in June. A signed dust-examination result and the original microscope images for the modern particle candidates remain outstanding. [Slide index and unsent request](docs/exhibit-008.md) · [Tie records](results/audit-008/record-run/tie-records.pdf)
+
+**Audit 007 traced the McCoy eyewitness evidence and an aircraft-seat hair slide.**
 
 On April 12, 1972, the FBI reported that none of nine witnesses identified McCoy from his photograph. All three flight attendants shown a photo series were quite certain he was a different man. Two Seattle witnesses saw a strong likeness and would not eliminate him. A separate records trail leads to an August 30, 2002 entry transferring Los Angeles exhibit **1A56** to **1B evidence**. Its 1974 cross-reference covers both the questioned seat-towel slide and a comparison sample. The receiving inventory and original labels could distinguish them. Cooper's identity remains unresolved. [McCoy evidence review](docs/AUDIT-007.md) · [Slide records and unsent request](docs/hair-slide-007.md) · [34 source pages and verification](results/audit-007/VALIDATION.md)
 
@@ -61,6 +67,10 @@ See [Audit 004](docs/AUDIT-004.md), the [complete candidate dossier](results/aud
 | [`docs/AUDIT-007.md`](docs/AUDIT-007.md) | Contemporary McCoy photo comparisons, prints, clothing and flight-day whereabouts |
 | [`docs/hair-slide-007.md`](docs/hair-slide-007.md) | Seat-towel slide, 1974 lab routing, 2002 transfer to 1B evidence and unsent request |
 | [`results/audit-007/`](results/audit-007/) | Two FBI reading copies, volume hashes, public search records and validation |
+| [`docs/AUDIT-008.md`](docs/AUDIT-008.md) | Flight-specific fingerprint results, tie dust and DNA examinations |
+| [`docs/exhibit-008.md`](docs/exhibit-008.md) | Seattle 1B index, similarly numbered exhibits and unsent request addendum |
+| [`docs/parachute-008.md`](docs/parachute-008.md) | Utah home-search parachute, appellate ruling, trial record and custody questions |
+| [`results/audit-008/`](results/audit-008/) | Four FBI reading copies, 16-row fingerprint table, source locks, searches and verification |
 | [`docs/RESEARCH-LOG.md`](docs/RESEARCH-LOG.md) | Completed work and next evidence milestone |
 
 ## Reproduce the analysis
@@ -200,6 +210,17 @@ diff -r results/audit-007/record-run runs/records-007
 ```
 
 The [source register](results/audit-007/sources.json) gives the original Vault part, PDF page, printed identifier and archive URL for each scan. The [validation record](results/audit-007/VALIDATION.md) explains search coverage and missing records.
+
+### Audit 008 historical records
+
+With the Audit 007 PDF dependencies installed, rebuild the four reading copies from 15 official FBI volumes (362 MB) into a fresh directory.
+
+```bash
+PYTHONPATH=src python research/audit007_records.py --audit 008 --cache runs/vault-008 --output runs/records-008
+diff -r results/audit-008/record-run runs/records-008
+```
+
+The [validation record](results/audit-008/VALIDATION.md) includes the fingerprint table calculation, independent page comparison and search limits.
 
 ## Interpretation rules
 

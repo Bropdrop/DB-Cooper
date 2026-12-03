@@ -1,0 +1,458 @@
+{
+  "review_utc": "2026-12-03",
+  "baseline_git_commit": "a14fc3501c164b300fe9bbc3f031b24fbdab33e4",
+  "page_convention": "Source PDF pages and reading-copy pages count from 1. Printed identifiers are transcribed from the scans. Shared pages appear in each relevant reading copy.",
+  "volumes": [
+    {
+      "part": 14,
+      "name": "part-014.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2014/at_download/file",
+      "retrieved_utc": "2026-12-03T14:23:54.916961+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2014/at_download/file",
+      "bytes": 13330158,
+      "sha256": "044b204779297dde8cdf487382437eb4ea48186615971b0b9d5c6b61cc0d0964",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": 16,
+      "name": "part-016.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2016/at_download/file",
+      "retrieved_utc": "2026-12-03T03:34:14.592767+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2016/at_download/file",
+      "bytes": 18361382,
+      "sha256": "ffb4538b5db71c31f235e5661490fd17900caf7be4ac34934a5681f41ff7e2b9",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": 26,
+      "name": "part-026.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2026/at_download/file",
+      "retrieved_utc": "2026-12-03T14:19:02.656676+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2026/at_download/file",
+      "bytes": 22049290,
+      "sha256": "30280fa530db3a383ff042dec7939f121cc70f54fb4d87d0ba0891b75ee13f04",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": 45,
+      "name": "part-045.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2045/at_download/file",
+      "retrieved_utc": "2026-12-03T14:39:55.071552+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2045/at_download/file",
+      "bytes": 21712304,
+      "sha256": "76975069483a19f2f6bda73eaeec61585216b7a5dffc62f185a227ed474cc88b",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": 47,
+      "name": "part-047.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2047/at_download/file",
+      "retrieved_utc": "2026-12-03T03:34:14.594520+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2047/at_download/file",
+      "bytes": 19110132,
+      "sha256": "8f9892866aeb031dbb77bfa8cf99fddc88dbad69e1495a10e775d580b5cc27f1",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": 50,
+      "name": "part-050.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2050/at_download/file",
+      "retrieved_utc": "2026-12-03T14:20:16.536755+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2050/at_download/file",
+      "bytes": 26214641,
+      "sha256": "125f71a4cdf53dce1e7165cf06090e675446e195f1f8e36e8e87718d97226d74",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": 51,
+      "name": "part-051.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2051/at_download/file",
+      "retrieved_utc": "2026-12-03T14:20:16.537883+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2051/at_download/file",
+      "bytes": 19655177,
+      "sha256": "6c071fec03ed1c88c6248dc5fdd58fa7958c74378099cd52951df5d3ddb4e88c",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": 52,
+      "name": "part-052.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2052/at_download/file",
+      "retrieved_utc": "2026-12-03T03:34:14.593563+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2052/at_download/file",
+      "bytes": 15365871,
+      "sha256": "e8e6d4f101107e44243b17a02613e629785339178a5973c3251b2107809cada3",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": 53,
+      "name": "part-053.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2053/at_download/file",
+      "retrieved_utc": "2026-12-03T14:23:54.916516+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2053/at_download/file",
+      "bytes": 32590724,
+      "sha256": "1ad7beb36e9ada582b20780117c034e1b0e28235944777caf4497a85d74b4c3f",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": 62,
+      "name": "part-062.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2062/at_download/file",
+      "retrieved_utc": "2026-12-03T03:36:03.816250+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2062/at_download/file",
+      "bytes": 94185612,
+      "sha256": "4b885d1cdec17b49615c2dc5a05f00b8210c788086d05aa45280b22edcdc59bd",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": 66,
+      "name": "part-066.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2066/at_download/file",
+      "retrieved_utc": "2026-12-03T14:19:02.655982+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2066/at_download/file",
+      "bytes": 19078878,
+      "sha256": "1ea033e3a1a509161d25db7997f313c3b1b156897248b4ba7b6c55ba098edb3c",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": 77,
+      "name": "part-077.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2077/at_download/file",
+      "retrieved_utc": "2026-12-03T14:23:54.915700+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2077/at_download/file",
+      "bytes": 18542866,
+      "sha256": "0c3ed1910a7b821a3ad86a814397836816af2097c6e3c3d48e4cd279061de60f",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": 89,
+      "name": "part-089.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2089/at_download/file",
+      "retrieved_utc": "2026-12-03T14:26:11.568013+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2089/at_download/file",
+      "bytes": 10129436,
+      "sha256": "3871919641cab9fd9041f489aefb32f6d5a93673b5cb180f428b5626f715bffd",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": 106,
+      "name": "part-106.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-part-106/at_download/file",
+      "retrieved_utc": "2026-12-03T14:19:02.655004+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-part-106/at_download/file",
+      "bytes": 6901993,
+      "sha256": "3fa989c22b3a7412b6341c943e80e55ca4edc64e93c45930876c5296c97f5290",
+      "content_type": "application/pdf"
+    },
+    {
+      "part": 112,
+      "name": "part-112.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-skyjacking-part-112.pdf/at_download/file",
+      "requested_utc": "2026-12-03T02:40:50.442753+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-skyjacking-part-112.pdf/at_download/file",
+      "content_type": "application/pdf",
+      "bytes": 24950082,
+      "sha256": "fd87a4e5269afde2ce598332c5e1eaea1611232ccb8ab2c9ae3009ff0cb679ce"
+    }
+  ],
+  "reading_copies": {
+    "paper-fingerprints.pdf": [
+      {
+        "part": 66,
+        "page": 310,
+        "printed_id": "DB Cooper-28172",
+        "record": "Seattle transmits papers found behind a seat on November 25, 1971."
+      },
+      {
+        "part": 66,
+        "page": 281,
+        "printed_id": "DB Cooper-28127",
+        "record": "December 7, 1971 laboratory report A-45410 on the papers."
+      },
+      {
+        "part": 66,
+        "page": 282,
+        "printed_id": "DB Cooper-28129",
+        "record": "December 9, 1971 property card describes the papers, uncertain seat and number of finger and palm impressions."
+      },
+      {
+        "part": 26,
+        "page": 175,
+        "printed_id": "DB Cooper-8571",
+        "record": "May 1972 case review proposes showing paper writing to witnesses."
+      },
+      {
+        "part": 51,
+        "page": 195,
+        "printed_id": "DB Cooper-21310",
+        "record": "May 19, 1998 Seattle review, dated first page."
+      },
+      {
+        "part": 51,
+        "page": 196,
+        "printed_id": "DB Cooper-21311",
+        "record": "Seattle review describes an intended search of 70 fingerprints."
+      },
+      {
+        "part": 106,
+        "page": 91,
+        "printed_id": "DB Cooper-48293",
+        "record": "June 29, 1998 Laboratory Division fax reports two searchable prints from the aircraft papers."
+      },
+      {
+        "part": 106,
+        "page": 92,
+        "printed_id": "DB Cooper-48294",
+        "record": "Attachment listing unidentified latent fingerprints by item and field-office communication."
+      },
+      {
+        "part": 51,
+        "page": 207,
+        "printed_id": "DB Cooper-21324",
+        "record": "November 6, 1998 report, submissions and laboratory numbers."
+      },
+      {
+        "part": 51,
+        "page": 208,
+        "printed_id": "DB Cooper-21325",
+        "record": "November report distinguishes examinations to date from pending automated searches."
+      },
+      {
+        "part": 51,
+        "page": 209,
+        "printed_id": "DB Cooper-21326",
+        "record": "Results on Q64/Q65, elimination prints and the separate Weber comparison."
+      },
+      {
+        "part": 51,
+        "page": 214,
+        "printed_id": "DB Cooper-21331",
+        "record": "January 8, 1999 report completes the November fingerprint report."
+      },
+      {
+        "part": 51,
+        "page": 215,
+        "printed_id": "DB Cooper-21332",
+        "record": "Result of the automated latent fingerprint searches."
+      },
+      {
+        "part": 112,
+        "page": 67,
+        "printed_id": "DB Cooper-7114",
+        "record": "Seattle summary of original flight ticket recovery and December 14, 1971 laboratory response."
+      },
+      {
+        "part": 16,
+        "page": 69,
+        "printed_id": "DB Cooper-4373",
+        "record": "Contemporaneous December 14, 1971 ticket fingerprint communication."
+      },
+      {
+        "part": 52,
+        "page": 131,
+        "printed_id": "DB Cooper-21755",
+        "record": "October 3, 2003 latent print examination of original ticket, tie and clip."
+      },
+      {
+        "part": 52,
+        "page": 132,
+        "printed_id": "DB Cooper-21756",
+        "record": "Continuation of October 2003 report, other laboratory disciplines."
+      },
+      {
+        "part": 106,
+        "page": 72,
+        "printed_id": "DB Cooper-48271",
+        "record": "December 13, 1971 report finds no latent prints of value on the submitted ashtray contents."
+      }
+    ],
+    "mccoy-flight-855.pdf": [
+      {
+        "part": 45,
+        "page": 237,
+        "printed_id": "DB Cooper-18436",
+        "record": "May 23, 1973 Salt Lake City report on the United Flight 855 case, dated synopsis."
+      },
+      {
+        "part": 45,
+        "page": 242,
+        "printed_id": "DB Cooper-18441",
+        "record": "Handwriting comparison and Mainliner magazine fingerprint identifying McCoy on United Flight 855."
+      },
+      {
+        "part": 45,
+        "page": 243,
+        "printed_id": "DB Cooper-18442",
+        "record": "Parachute with color description in list of items found at the home after arrest."
+      }
+    ],
+    "exhibit-index.pdf": [
+      {
+        "part": 14,
+        "page": 192,
+        "printed_id": "DB Cooper-3556",
+        "record": "December 3, 1971 Las Vegas transmittal, towel with hair or fiber from seat 18-E."
+      },
+      {
+        "part": 47,
+        "page": 225,
+        "printed_id": "DB Cooper-19545",
+        "record": "September 12, 1984 Las Vegas resubmission identifies Q-2 and PC-H 3225 and states the 1971 return date."
+      },
+      {
+        "part": 62,
+        "page": 10,
+        "printed_id": "DB Cooper-26085",
+        "record": "August 30, 2002 charge-out converting LA volume 6, 1A56 to 1B evidence."
+      },
+      {
+        "part": 50,
+        "page": 378,
+        "printed_id": "DB Cooper-21073",
+        "record": "September 23, 1993 Seattle communication introducing its file guide."
+      },
+      {
+        "part": 50,
+        "page": 387,
+        "printed_id": "DB Cooper-21087",
+        "record": "Seattle guide to indexing and routing of main serials and lettered volumes."
+      },
+      {
+        "part": 50,
+        "page": 388,
+        "printed_id": "DB Cooper-21088",
+        "record": "Seattle guide lists Sub B, 1B Bulkies, and Sub G, Evidence."
+      },
+      {
+        "part": 106,
+        "page": 107,
+        "printed_id": "DB Cooper-48371",
+        "record": "August 16, 1999 subfile list shows the Seattle 1B Bulkies index."
+      },
+      {
+        "part": 52,
+        "page": 7,
+        "printed_id": "DB Cooper-21606",
+        "record": "September 2001 lab report identifies 1B23 and separately lists the resubmission of the tie, clip and ticket."
+      },
+      {
+        "part": 52,
+        "page": 221,
+        "printed_id": "DB Cooper-21893",
+        "record": "Seattle main-case property card, hair samples acquired August 21, 2006."
+      },
+      {
+        "part": 77,
+        "page": 231,
+        "printed_id": "DB Cooper-33585",
+        "record": "March 30, 2004 trace report, Q53 hat with a different 1B27 barcode, hair recovered and mounted on a slide."
+      },
+      {
+        "part": 77,
+        "page": 278,
+        "printed_id": "DB Cooper-33638",
+        "record": "March 16, 2007 property entry under the DNA subfile for secondary evidence slides."
+      },
+      {
+        "part": 89,
+        "page": 219,
+        "printed_id": "DB Cooper-39743",
+        "record": "Seattle 1A register, cross-references to 2001–2002 laboratory paperwork."
+      },
+      {
+        "part": 53,
+        "page": 338,
+        "printed_id": "DB Cooper-22174",
+        "record": "Los Angeles property card for unrelated photographs, LA 164-497-1B1."
+      }
+    ],
+    "tie-records.pdf": [
+      {
+        "part": 26,
+        "page": 174,
+        "printed_id": "DB Cooper-8570",
+        "record": "May 30, 1972 Seattle case review describes dust visible inside the tie knot."
+      },
+      {
+        "part": 26,
+        "page": 175,
+        "printed_id": "DB Cooper-8571",
+        "record": "Review recommends examining the dust."
+      },
+      {
+        "part": 26,
+        "page": 471,
+        "printed_id": "DB Cooper-8881",
+        "record": "June 27, 1972 Acting Director communication, dated first page."
+      },
+      {
+        "part": 26,
+        "page": 474,
+        "printed_id": "DB Cooper-8884",
+        "record": "Instruction to submit the clip-on tie and clasp for soil and dust examination."
+      },
+      {
+        "part": 52,
+        "page": 2,
+        "printed_id": "DB Cooper-21601",
+        "record": "August 23, 2001 Seattle transfer identifies original ticket 1B21 and tie and clip 1B7."
+      },
+      {
+        "part": 52,
+        "page": 23,
+        "printed_id": "DB Cooper-21624",
+        "record": "April 2, 2002 DNA report cover describing specimens."
+      },
+      {
+        "part": 52,
+        "page": 24,
+        "printed_id": "DB Cooper-21625",
+        "record": "DNA results for the combined tie and clip."
+      },
+      {
+        "part": 77,
+        "page": 296,
+        "printed_id": "DB Cooper-33658",
+        "record": "December 10, 2010 Nuclear DNA Unit report cover and comparison specimens."
+      },
+      {
+        "part": 77,
+        "page": 297,
+        "printed_id": "DB Cooper-33659",
+        "record": "Laboratory describes at least three contributors to the Q40/Q41 mixture and limits on minor-contributor comparisons."
+      },
+      {
+        "part": 52,
+        "page": 6,
+        "printed_id": "DB Cooper-21605",
+        "record": "March 8, 1972 tie and clip examination predates the June soil and dust instruction."
+      },
+      {
+        "part": 52,
+        "page": 7,
+        "printed_id": "DB Cooper-21606",
+        "record": "September 12, 2001 trace report cover lists both the riverbank submission and tie, clip and ticket."
+      },
+      {
+        "part": 52,
+        "page": 9,
+        "printed_id": "DB Cooper-21608",
+        "record": "Examination results page discusses only the separately submitted Q1 fabric."
+      }
+    ]
+  }
+}

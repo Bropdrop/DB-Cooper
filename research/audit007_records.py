@@ -1,4 +1,4 @@
-"""Rebuild the Audit 007 reading copies from locked FBI Vault volumes."""
+"""Rebuild historical reading copies from the selected audit's locked FBI Vault volumes."""
 
 import argparse
 import hashlib
@@ -82,10 +82,10 @@ def reading_copy(path, pages, paths):
     }
 
 
-def run(cache, output):
+def run(cache, output, source_record=SOURCE_RECORD):
     if output.exists() or output.is_symlink():
         raise AuditError(f"Output already exists: {output}")
-    source_bytes = SOURCE_RECORD.read_bytes()
+    source_bytes = source_record.read_bytes()
     source = json.loads(source_bytes)
     cache.mkdir(parents=True, exist_ok=True)
     paths = {spec["part"]: cache_volume(cache, spec) for spec in source["volumes"]}
@@ -110,10 +110,11 @@ def run(cache, output):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--audit", choices=("007", "008"), default="007")
     parser.add_argument("--cache", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
     args = parser.parse_args()
     try:
-        run(args.cache, args.output)
+        run(args.cache, args.output, ROOT / "results" / f"audit-{args.audit}" / "sources.json")
     except (AuditError, OSError) as error:
         parser.exit(1, f"{error}\n")
