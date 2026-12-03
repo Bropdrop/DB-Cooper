@@ -1,0 +1,20 @@
+{
+  "array_file": "extracted_arrays.npz",
+  "completed_utc": "2026-12-03T02:33:30.969975+00:00",
+  "extraction_code_sha256": {
+    "research/audit004_geometry.py": "75f0a814792fc3eae650d2373954d7d3fe2cef730ac3fcaa7825e18823f60f84",
+    "src/cooper_tie/pipeline.py": "509ecfadb403abb0556477c51abc68677b942d308da05da444fac26457aff7c2",
+    "src/cooper_tie/sources.py": "6368263b399169e7435d55fc6b5b138048a63705b06bfecbec79cc7a563761df",
+    "src/cooper_tie/workbooks.py": "fd49abbe574f2dd48df51d594efbe4deb16881574376e16c8f40fb6d5f7e78b0"
+  },
+  "legacy_file": "ma-16-550-summary02.xlsx",
+  "legacy_sha256": "4b26fd9c839ddc567f11cc9bd6db7d39f39e8436740894b15a13e308fe7d97a0",
+  "legacy_source_lock_sha256": "97406553ed9e1d6e67c8deabbf89cebfd2981fdfdf69c1c5f8e738eebb34e467",
+  "legacy_worksheet": "MA-16-550-675F",
+  "note": "Fresh extraction from pinned raw files; schema checks precede data conversion. No cross-year identifier join.",
+  "npz_sha256": "d8f150eb72aaec87ef9ab1abaea4cedf422e899275c294a7e271f5ed0a0f1be1",
+  "s2_file": "JFO-71-2439-s001.xlsx",
+  "s2_sha256": "562da27eba2784a59bc69cb6205a82bf0c1592a1d07bc76280313f83794e15fa",
+  "s2_source_lock_sha256": "1a3a76245adc5ee706ffea2a96d15a354cae0b5a9d64e2abe3e3bc3f604a27b8",
+  "status": "complete"
+}

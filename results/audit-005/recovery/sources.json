@@ -1,0 +1,171 @@
+{
+  "review_date_utc": "2026-12-03",
+  "prior_record": "research/source-recovery-004.json",
+  "source_acquisition": [
+    {
+      "name": "PMC13534876.1.json",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13534876.1/PMC13534876.1.json",
+      "bytes": 1585,
+      "sha256": "d5f55703cea8b43e8f68536aa4c09d62caa27d475f9dc02ceb4958f36aaff3f4",
+      "lock": "source_lock.json",
+      "download_file_mtime_utc": "2026-12-03T02:29:52.865965+00:00"
+    },
+    {
+      "name": "JFO-71-2439-s001.xlsx",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13534876.1/JFO-71-2439-s001.xlsx?md5=1b8fecbc846d4c228a444ae9ed625284",
+      "bytes": 120088676,
+      "sha256": "562da27eba2784a59bc69cb6205a82bf0c1592a1d07bc76280313f83794e15fa",
+      "lock": "source_lock.json",
+      "download_file_mtime_utc": "2026-12-03T02:29:55.418020+00:00"
+    },
+    {
+      "name": "JFO-71-2439-s002.xlsx",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13534876.1/JFO-71-2439-s002.xlsx?md5=86ea4afb617f22301b90ce851f9f2336",
+      "bytes": 20727,
+      "sha256": "12d36b49432833227de75c279d60efd3690fdf68db243510ffae9ce7fe37ac4c",
+      "lock": "source_lock.json",
+      "download_file_mtime_utc": "2026-12-03T02:29:55.738028+00:00"
+    },
+    {
+      "name": "ma-16-550-summary01.xlsx",
+      "url": "https://norjak.org/wp-content/uploads/2023/07/ma-16-550-summary01.xlsx",
+      "bytes": 6339193,
+      "sha256": "5f5e925255e57214184da0df688d6399da4459034290b44300f0047751296348",
+      "lock": "data/legacy/source_lock.json",
+      "download_file_mtime_utc": "2026-12-03T02:30:41.347015+00:00"
+    },
+    {
+      "name": "ma-16-550-summary02.xlsx",
+      "url": "https://norjak.org/wp-content/uploads/2023/07/ma-16-550-summary02.xlsx",
+      "bytes": 42860164,
+      "sha256": "4b26fd9c839ddc567f11cc9bd6db7d39f39e8436740894b15a13e308fe7d97a0",
+      "lock": "data/legacy/source_lock.json",
+      "download_file_mtime_utc": "2026-12-03T02:30:42.387038+00:00"
+    },
+    {
+      "name": "mccrone500-series.xlsx",
+      "url": "https://norjak.org/wp-content/uploads/2023/07/mccrone500-series.xlsx",
+      "bytes": 6812430,
+      "sha256": "e4707f8f86679c2dcae7ba72050719502cf4dc5497ff5bf9d8b4c70ec8636efc",
+      "lock": "data/legacy/source_lock.json",
+      "download_file_mtime_utc": "2026-12-03T02:30:41.427017+00:00"
+    },
+    {
+      "name": "mccrone-600-series.xlsx",
+      "url": "https://norjak.org/wp-content/uploads/2023/07/mccrone-600-series.xlsx",
+      "bytes": 46081960,
+      "sha256": "b0ea58f8d64945fd1162e9f6f2fd3d41fbe6933b652ccdae6857fb8f40543e3c",
+      "lock": "data/legacy/source_lock.json",
+      "download_file_mtime_utc": "2026-12-03T02:30:42.295036+00:00"
+    }
+  ],
+  "acquisition_note": "Official acquire/verify CLI and four HTTPS mirror downloads. UTC mtimes describe the local files. These are fresh downloads verified against existing pins.",
+  "http_checks": [
+    {
+      "key": "cdx-retry",
+      "url": "https://web.archive.org/cdx/search/cdx?url=citizensleuths.com&matchType=domain&output=json&filter=original%3A%28%3Fi%29.%2A%28675f%7C4160%7C%5B.%5D%28hdz%7Cpxz%7Cmsa%7Cspc%7Ctiff%3F%29%29.%2A&collapse=urlkey&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=100",
+      "requested_utc": "2026-12-03T02:33:53.168027+00:00",
+      "http_status": 200,
+      "final_url": "https://web.archive.org/cdx/search/cdx?url=citizensleuths.com&matchType=domain&output=json&filter=original%3A%28%3Fi%29.%2A%28675f%7C4160%7C%5B.%5D%28hdz%7Cpxz%7Cmsa%7Cspc%7Ctiff%3F%29%29.%2A&collapse=urlkey&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest%2Clength&limit=100",
+      "content_type": "application/json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "assessment": "Exact previously timed-out URL, now with a 110-second socket timeout. Parsed empty JSON array."
+    },
+    {
+      "key": "cdx-later-names",
+      "url": "https://web.archive.org/cdx/search/cdx?url=citizensleuths.com&matchType=domain&output=json&collapse=urlkey&fl=timestamp%2Coriginal%2Cstatuscode&limit=100&filter=original%3A%28%3Fi%29.%2A%28169931%7C169932%7C675fg%7C675f%7C4160%7C%5B.%5D%28hdz%7Cpxz%7Cmsa%7Cspc%7Cemsa%7Ctiff%3F%29%29.%2A",
+      "requested_utc": "2026-12-03T02:37:03.959056+00:00",
+      "http_status": 200,
+      "final_url": "https://web.archive.org/cdx/search/cdx?url=citizensleuths.com&matchType=domain&output=json&collapse=urlkey&fl=timestamp%2Coriginal%2Cstatuscode&limit=100&filter=original%3A%28%3Fi%29.%2A%28169931%7C169932%7C675fg%7C675f%7C4160%7C%5B.%5D%28hdz%7Cpxz%7Cmsa%7Cspc%7Cemsa%7Ctiff%3F%29%29.%2A",
+      "content_type": "application/json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "assessment": "Extended filter including the two later leading IDs and EMSA. Parsed empty JSON array."
+    },
+    {
+      "key": "cdx-positive",
+      "url": "https://web.archive.org/cdx/search/cdx?url=citizensleuths.com&matchType=domain&output=json&collapse=urlkey&fl=timestamp%2Coriginal%2Cstatuscode&limit=100&filter=original%3A%28%3Fi%29.%2Ama-16-550-summary02%5B.%5Dxlsx.%2A",
+      "requested_utc": "2026-12-03T02:37:03.959823+00:00",
+      "http_status": 200,
+      "final_url": "https://web.archive.org/cdx/search/cdx?url=citizensleuths.com&matchType=domain&output=json&collapse=urlkey&fl=timestamp%2Coriginal%2Cstatuscode&limit=100&filter=original%3A%28%3Fi%29.%2Ama-16-550-summary02%5B.%5Dxlsx.%2A",
+      "content_type": "application/json",
+      "bytes": 135,
+      "sha256": "fbe6b4b8c16611530f9090ebf8db3e9bb4aacd974007a1217bbae764145097c5",
+      "assessment": "Same domain/filter scheme with the known Summary02 workbook. Returned one 200 record, 20220713212910, for the original workbook."
+    },
+    {
+      "key": "cdx-inventory",
+      "url": "https://web.archive.org/cdx/search/cdx?url=citizensleuths.com&matchType=domain&output=json&collapse=urlkey&fl=timestamp%2Coriginal%2Cstatuscode&limit=20000&showResumeKey=true",
+      "requested_utc": "2026-12-03T02:33:53.220850+00:00",
+      "error": "HTTP Error 503: Service Unavailable",
+      "assessment": "Initial large inventory request returned HTTP 503. It contributes no negative finding."
+    },
+    {
+      "key": "cdx-small-inventory",
+      "url": "https://web.archive.org/cdx/search/cdx?url=citizensleuths.com&matchType=domain&output=json&collapse=urlkey&fl=original&limit=5000&showResumeKey=true",
+      "requested_utc": "2026-12-03T02:37:03.960220+00:00",
+      "http_status": 200,
+      "final_url": "https://web.archive.org/cdx/search/cdx?url=citizensleuths.com&matchType=domain&output=json&collapse=urlkey&fl=original&limit=5000&showResumeKey=true",
+      "content_type": "application/json",
+      "bytes": 106533,
+      "sha256": "f2409d2e4e399e471e08f6a7e0617d5709a354b51c8805858f685c2ca09b2ed5",
+      "assessment": "Compact original-URL field requested with a 5,000 limit and resume-key flag. 1,267 distinct URLs returned after the header. No continuation row. Exact response committed as citizensleuths-cdx.json."
+    },
+    {
+      "key": "zenodo-doi",
+      "url": "https://zenodo.org/api/records?q=%2210.1111%2F1556-4029.70372%22&size=25",
+      "requested_utc": "2026-12-03T02:46:10.709552+00:00",
+      "http_status": 200,
+      "final_url": "https://zenodo.org/api/records?q=%2210.1111%2F1556-4029.70372%22&size=25",
+      "content_type": "application/json",
+      "bytes": 455,
+      "sha256": "3e02f0bf43a32ac9442bcc10fc6eabaf5f09bb7c589a4f7d7f2eea81e2534eff",
+      "assessment": "Quoted parent DOI text query. hits.total = 0."
+    },
+    {
+      "key": "figshare-doi",
+      "url": "https://api.figshare.com/v2/articles?resource_doi=10.1111%2F1556-4029.70372&page_size=100",
+      "requested_utc": "2026-12-03T02:46:10.710254+00:00",
+      "http_status": 200,
+      "final_url": "https://api.figshare.com/v2/articles?resource_doi=10.1111%2F1556-4029.70372&page_size=100",
+      "content_type": "application/json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "assessment": "Public articles with resource_doi equal to the parent DOI. Empty list."
+    }
+  ],
+  "local_inventory_check": {
+    "response": "citizensleuths-cdx.json",
+    "field": "original",
+    "method": "Skip the column-name row. Percent-decode each URL and search case-insensitively using these Python regular expressions.",
+    "tests": [
+      {
+        "pattern": "675f|16993[12]|4160|[.](?:hdz|pxz|spc|msa|emsa|tiff?)(?:$|[?#])",
+        "hits": 0
+      },
+      {
+        "pattern": "/[^/?]*[.](?:zip|7z|gz|rar)(?:$|[?#])",
+        "hits": 0
+      },
+      {
+        "pattern": "mccrone",
+        "hits": 6,
+        "contents": "Four original McCrone workbook URLs and two release-page URLs."
+      }
+    ]
+  },
+  "web_search": {
+    "provider": "web search",
+    "date_utc": "2026-12-03",
+    "queries": [
+      "\"169932\" \"Cooper\" tie particle microscopy 675F spectrum 169931 Kaye Rhodes raw acquisition data",
+      "\"Automated particle analysis of D.B. Cooper's tie\" repository spectra images raw data supplemental Zenodo OSF 169932 electron",
+      "Cooper tie McCrone 675F 4160 archived particle images spectrum AgHg \"169932\" particle data images 2026 supplemental dataset",
+      "\"1556-4029.70372\" raw spectra repository site:figshare.com OR site:zenodo.org OR site:osf.io",
+      "\"169932\" \"Ag\" \"Cooper\" Kaye Rhodes spectra stub 675 S1 particle \"169931\" raw microscopy download images"
+    ],
+    "outcome": "Publication, its bibliographic copies and unrelated numeric/name collisions. No downloadable target-indexed images, spectra, acquisition records, or five-ID crosswalk identified."
+  },
+  "limits": "URL index and selected catalog queries only. Opaque filenames, unindexed material, other hosts, private archives and deposits lacking the DOI are outside these tests."
+}

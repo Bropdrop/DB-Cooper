@@ -46,8 +46,24 @@ All 40 tests passed. A fresh extraction using the final code reproduced every nu
 
 See `AUDIT-004.md`, `../results/audit-004/VALIDATION.md` and the geometry/candidate manifests.
 
-## Next evidence milestone
+## Next evidence milestone after Audit 004
 
 Authenticate the candidate pair **legacy 675F / 4160 / row 3418 → S2 / 169932 / row 169935**, including S1 row 61 and nearby S2 record 169931, using original images, spectra, local landmarks and documented acquisition mapping. The archived original-host bytes are now corroborated; physical specimen/particle identity is a separate question. Obtain paired HDZ/PXZ metadata and the authors' five-particle crosswalk. Then compare full-spectrum models that include and exclude sulfur/chlorine, using detector response, standards, backgrounds, fit uncertainty, and matched reference spectra. Report an inconclusive result if the measurements do not discriminate the models.
 
 Source comparison, including dental amalgam, follows confirmed particle characterization. A chemical resemblance alone is not a calibrated inference about an occupation, location, or person.
+
+## 2026-12-03 UTC — Audit 005
+
+Checked remote `main` against `f7f0403` and published the protocol at `688c8a3` before any new model or landmark scores. Fresh official and legacy downloads matched their locks. Two fresh extractions reproduced the numeric input hash. The frozen Audit 004 registration replayed byte for byte. Both new analytical outputs also replayed byte for byte, and an independent distance-matrix calculation checked the target results. All 47 focused tests passed. [Protocol](protocol-005.md) · [Validation](../results/audit-005/VALIDATION.md)
+
+All five registrations recover the same four-point neighborhood. The rigid, similarity, affine and 0.75 local fits place 169932 first. The 1.50 local fit places 169931 first. All four S2 positions have 4160 as their nearest legacy record in every reverse search. Among nine eligible neighbors, placements on the two leaders score 3 versus 1 reciprocal pairs at 0.005 and 3 versus 5 at 0.010. Three shared neighboring pairs are concrete relocation targets. The Ag/S and S1 label evidence for 169932, the positive S2 Sn/Cd/Ni versus S1 zeros, and the absent S2 Hg/Pd/O fields retain their earlier interpretation. No physical identity or material source has been established. [Audit 005](AUDIT-005.md)
+
+The timed-out archive query completed on retry. A 1,267-URL original-host archive inventory, DOI-based repository checks and target-specific web searches yielded no indexed original image, spectrum or authenticated crosswalk. An unsent request names legacy 4160, all four later candidates in field 1494, S1 row 61 and three shared candidate landmarks. [Recovery record](recovery-005.md) · [Request packet](request-005.md)
+
+### Independent parachute lead
+
+Reviewed the original reporting, reported December 2025 return and subsequent November 29, 2026 claimant interview. Seven pages from four FBI Vault PDFs document the supplied and recovered equipment, the 1971 no-D-rings description, and the contrary 1972 attachment-point account. The historical card number 60-9707 is recorded for an unopened back chute left aboard. The reported September 2023 versus 2024 handover discrepancy and the histories of the modern components remain unresolved. The FBI continues to list McCoy as ruled out. [Review](parachute-005.md) · [Historical page extract](../results/audit-005/parachute/historical-pages.pdf)
+
+## Next evidence milestone
+
+Compare original legacy field 19 and later field 1494 with the common landmarks 4124/169990, 4158/169936 and 4168/169950. Resolve both close later detections in the same field and map any S1 spectra to a dated acquisition. For the parachute, the separate documentary targets are the signed, itemized intake and return records, original component labels, and pre-flight packing or repair records for the missing back rig. External requests remain unsent.

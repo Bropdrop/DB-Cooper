@@ -1,0 +1,63 @@
+{
+  "audit": "005-neighborhood",
+  "command": [
+    "research/audit005_neighborhood.py",
+    "--cache",
+    "runs/geometry-005-inputs",
+    "--output",
+    "results/audit-005/neighborhood-run"
+  ],
+  "completed_utc": "2026-12-03T02:36:25.861495+00:00",
+  "inputs_and_code_sha256": {
+    "docs/protocol-005.md": "32ee7379bd6484cee983abcee64ce345143ed9bb27ff9c3bb2028650ef6ce9de",
+    "requirements.txt": "bb93703b496394f4a24ecc68bde1a472e8c5b770cfc8f07bc3847f8b1a26228a",
+    "research/audit004_geometry.py": "75f0a814792fc3eae650d2373954d7d3fe2cef730ac3fcaa7825e18823f60f84",
+    "research/audit005_neighborhood.py": "cf59be25b2ee0edd8fd5de9f8338341d9e0c01f87d654a4a70e4aac7710a59a0",
+    "research/requirements-audit004.txt": "44e5bacdc6f783c50c852b8fc63da42405cacd5df9cb026aacecee1bc2f5e6ce",
+    "results/audit-004/geometry-run/geometry.json": "069c5b781a720244b7e99b664d626f5893c897a2289cd47e28bb2daff35f6ad1",
+    "results/audit-004/geometry-run/manifest.json": "a22e498c6790b5a97a509e356ebf1830d7ad5b8fb16913124113e84c46ba1cdc",
+    "src/cooper_tie/pipeline.py": "509ecfadb403abb0556477c51abc68677b942d308da05da444fac26457aff7c2",
+    "src/cooper_tie/sources.py": "6368263b399169e7435d55fc6b5b138048a63705b06bfecbec79cc7a563761df",
+    "src/cooper_tie/workbooks.py": "fd49abbe574f2dd48df51d594efbe4deb16881574376e16c8f40fb6d5f7e78b0"
+  },
+  "outputs": {
+    "landmarks.json": {
+      "bytes": 11520,
+      "sha256": "e1529798c7bd551fbe2ae8e2f6525ca217f3107d776dcafad526296ec8a76d29"
+    },
+    "sensitivity.json": {
+      "bytes": 81984,
+      "sha256": "0f22367d12d013ad5252c414903bbd655eb3c7ad6bfcacec62ddcdae1468a932"
+    }
+  },
+  "runtime": {
+    "lxml": "6.1.1",
+    "numpy": "2.3.5",
+    "openpyxl": "3.1.5",
+    "python": "3.12.14",
+    "scipy": "1.17.0"
+  },
+  "sources": {
+    "extracted_arrays_sha256": "d8f150eb72aaec87ef9ab1abaea4cedf422e899275c294a7e271f5ed0a0f1be1",
+    "extraction_manifest_sha256": "1e540798cc31a69098c4bd31805680cdfe838ca51d7fd624b41388da0cfa5b22",
+    "raw_sources": [
+      {
+        "bytes": 42860164,
+        "name": "ma-16-550-summary02.xlsx",
+        "sha256": "4b26fd9c839ddc567f11cc9bd6db7d39f39e8436740894b15a13e308fe7d97a0"
+      },
+      {
+        "bytes": 120088676,
+        "name": "JFO-71-2439-s001.xlsx",
+        "sha256": "562da27eba2784a59bc69cb6205a82bf0c1592a1d07bc76280313f83794e15fa"
+      }
+    ],
+    "selected61_parent_manifest_sha256": "b669e92a6633d9c5dfbdbb2d61026759cbf2ad2375086b59b2fd0c6dd9ad9bdf",
+    "selected61_sha256": "fa4dc9e912d612966a11db0f5e6d344bc4c0db0e70cec10f1c224274fd4744ff",
+    "source_locks": {
+      "data/legacy/source_lock.json": "97406553ed9e1d6e67c8deabbf89cebfd2981fdfdf69c1c5f8e738eebb34e467",
+      "source_lock.json": "1a3a76245adc5ee706ffea2a96d15a354cae0b5a9d64e2abe3e3bc3f604a27b8"
+    }
+  },
+  "status": "complete"
+}

@@ -1,0 +1,508 @@
+{
+  "legacy_annulus": [
+    {
+      "id": 4124,
+      "row": 3384
+    },
+    {
+      "id": 4126,
+      "row": 3386
+    },
+    {
+      "id": 4137,
+      "row": 3395
+    },
+    {
+      "id": 4141,
+      "row": 3399
+    },
+    {
+      "id": 4157,
+      "row": 3415
+    },
+    {
+      "id": 4158,
+      "row": 3416
+    },
+    {
+      "id": 4162,
+      "row": 3420
+    },
+    {
+      "id": 4168,
+      "row": 3426
+    },
+    {
+      "id": 23203,
+      "row": 19111
+    }
+  ],
+  "placements": [
+    {
+      "annular_source_count": 9,
+      "candidate": {
+        "id": 169932,
+        "row": 169935
+      },
+      "controls_at_0.010": [
+        {
+          "common": 6,
+          "degrees": 0,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 2,
+          "observed_fraction": 0.3333333333333333
+        },
+        {
+          "common": 7,
+          "degrees": 45,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 1,
+          "observed_fraction": 0.14285714285714285
+        },
+        {
+          "common": 5,
+          "degrees": 90,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 1,
+          "observed_fraction": 0.2
+        },
+        {
+          "common": 5,
+          "degrees": 135,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 2,
+          "observed_fraction": 0.4
+        },
+        {
+          "common": 2,
+          "degrees": 180,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 1,
+          "observed_fraction": 0.5
+        },
+        {
+          "common": 4,
+          "degrees": 225,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 0,
+          "observed_fraction": 0.0
+        },
+        {
+          "common": 7,
+          "degrees": 270,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 2,
+          "observed_fraction": 0.2857142857142857
+        },
+        {
+          "common": 7,
+          "degrees": 315,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 1,
+          "observed_fraction": 0.14285714285714285
+        }
+      ],
+      "hits": {
+        "0.005": 3,
+        "0.01": 3
+      },
+      "pairs_within_0.010": [
+        {
+          "distance": 0.0045378458753694804,
+          "legacy": {
+            "id": 4124,
+            "row": 3384
+          },
+          "legacy_offset_from_4160": [
+            -0.16809999999999903,
+            -0.13340000000000174
+          ],
+          "s2": {
+            "id": 169990,
+            "row": 169993
+          },
+          "s2_offset_from_candidate": [
+            0.130701304156836,
+            0.1757803427981397
+          ]
+        },
+        {
+          "distance": 0.00038057993252211186,
+          "legacy": {
+            "id": 4158,
+            "row": 3416
+          },
+          "legacy_offset_from_4160": [
+            -0.0653999999999968,
+            0.0034999999999989484
+          ],
+          "s2": {
+            "id": 169936,
+            "row": 169939
+          },
+          "s2_offset_from_candidate": [
+            0.06449607441620298,
+            0.013359340910700013
+          ]
+        },
+        {
+          "distance": 0.004357744741486112,
+          "legacy": {
+            "id": 4168,
+            "row": 3426
+          },
+          "legacy_offset_from_4160": [
+            0.08170000000000144,
+            -0.09039999999999893
+          ],
+          "s2": {
+            "id": 169950,
+            "row": 169953
+          },
+          "s2_offset_from_candidate": [
+            -0.10627342622694202,
+            0.0673282895472802
+          ]
+        }
+      ]
+    },
+    {
+      "annular_source_count": 9,
+      "candidate": {
+        "id": 169931,
+        "row": 169934
+      },
+      "controls_at_0.010": [
+        {
+          "common": 6,
+          "degrees": 0,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 4,
+          "observed_fraction": 0.6666666666666666
+        },
+        {
+          "common": 7,
+          "degrees": 45,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 3,
+          "observed_fraction": 0.42857142857142855
+        },
+        {
+          "common": 4,
+          "degrees": 90,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 2,
+          "observed_fraction": 0.5
+        },
+        {
+          "common": 5,
+          "degrees": 135,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 4,
+          "observed_fraction": 0.8
+        },
+        {
+          "common": 2,
+          "degrees": 180,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 2,
+          "observed_fraction": 1.0
+        },
+        {
+          "common": 5,
+          "degrees": 225,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 1,
+          "observed_fraction": 0.2
+        },
+        {
+          "common": 8,
+          "degrees": 270,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 5,
+          "observed_fraction": 0.625
+        },
+        {
+          "common": 7,
+          "degrees": 315,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 3,
+          "observed_fraction": 0.42857142857142855
+        }
+      ],
+      "hits": {
+        "0.005": 1,
+        "0.01": 5
+      },
+      "pairs_within_0.010": [
+        {
+          "distance": 0.00827156895068723,
+          "legacy": {
+            "id": 4124,
+            "row": 3384
+          },
+          "legacy_offset_from_4160": [
+            -0.16809999999999903,
+            -0.13340000000000174
+          ],
+          "s2": {
+            "id": 169990,
+            "row": 169993
+          },
+          "s2_offset_from_candidate": [
+            0.13037886735729498,
+            0.17978901652213963
+          ]
+        },
+        {
+          "distance": 0.008863399617430006,
+          "legacy": {
+            "id": 4126,
+            "row": 3386
+          },
+          "legacy_offset_from_4160": [
+            -0.013999999999999346,
+            0.22939999999999827
+          ],
+          "s2": {
+            "id": 166918,
+            "row": 166921
+          },
+          "s2_offset_from_candidate": [
+            0.07622580231300191,
+            -0.22598512452939978
+          ]
+        },
+        {
+          "distance": 0.009931554048317926,
+          "legacy": {
+            "id": 4137,
+            "row": 3395
+          },
+          "legacy_offset_from_4160": [
+            0.012000000000000455,
+            0.19069999999999965
+          ],
+          "s2": {
+            "id": 166926,
+            "row": 166929
+          },
+          "s2_offset_from_candidate": [
+            0.040313314450662996,
+            -0.1967828079006999
+          ]
+        },
+        {
+          "distance": 0.004164612799389173,
+          "legacy": {
+            "id": 4158,
+            "row": 3416
+          },
+          "legacy_offset_from_4160": [
+            -0.0653999999999968,
+            0.0034999999999989484
+          ],
+          "s2": {
+            "id": 169936,
+            "row": 169939
+          },
+          "s2_offset_from_candidate": [
+            0.06417363761666195,
+            0.017368014634699946
+          ]
+        },
+        {
+          "distance": 0.006543995182154801,
+          "legacy": {
+            "id": 4168,
+            "row": 3426
+          },
+          "legacy_offset_from_4160": [
+            0.08170000000000144,
+            -0.09039999999999893
+          ],
+          "s2": {
+            "id": 169950,
+            "row": 169953
+          },
+          "s2_offset_from_candidate": [
+            -0.10659586302648305,
+            0.07133696327128014
+          ]
+        }
+      ]
+    },
+    {
+      "annular_source_count": 9,
+      "candidate": {
+        "id": 169938,
+        "row": 169941
+      },
+      "controls_at_0.010": [
+        {
+          "common": 7,
+          "degrees": 0,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 0,
+          "observed_fraction": 0.0
+        },
+        {
+          "common": 8,
+          "degrees": 45,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 0,
+          "observed_fraction": 0.0
+        },
+        {
+          "common": 7,
+          "degrees": 90,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 0,
+          "observed_fraction": 0.0
+        },
+        {
+          "common": 7,
+          "degrees": 135,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 0,
+          "observed_fraction": 0.0
+        },
+        {
+          "common": 4,
+          "degrees": 180,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 0,
+          "observed_fraction": 0.0
+        },
+        {
+          "common": 4,
+          "degrees": 225,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 0,
+          "observed_fraction": 0.0
+        },
+        {
+          "common": 8,
+          "degrees": 270,
+          "displaced": 1,
+          "displaced_fraction": 0.125,
+          "observed": 0,
+          "observed_fraction": 0.0
+        },
+        {
+          "common": 6,
+          "degrees": 315,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 0,
+          "observed_fraction": 0.0
+        }
+      ],
+      "hits": {
+        "0.005": 0,
+        "0.01": 0
+      },
+      "pairs_within_0.010": []
+    },
+    {
+      "annular_source_count": 9,
+      "candidate": {
+        "id": 169939,
+        "row": 169942
+      },
+      "controls_at_0.010": [
+        {
+          "common": 7,
+          "degrees": 0,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 0,
+          "observed_fraction": 0.0
+        },
+        {
+          "common": 8,
+          "degrees": 45,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 0,
+          "observed_fraction": 0.0
+        },
+        {
+          "common": 6,
+          "degrees": 90,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 0,
+          "observed_fraction": 0.0
+        },
+        {
+          "common": 6,
+          "degrees": 135,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 0,
+          "observed_fraction": 0.0
+        },
+        {
+          "common": 4,
+          "degrees": 180,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 0,
+          "observed_fraction": 0.0
+        },
+        {
+          "common": 4,
+          "degrees": 225,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 0,
+          "observed_fraction": 0.0
+        },
+        {
+          "common": 8,
+          "degrees": 270,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 0,
+          "observed_fraction": 0.0
+        },
+        {
+          "common": 7,
+          "degrees": 315,
+          "displaced": 0,
+          "displaced_fraction": 0.0,
+          "observed": 0,
+          "observed_fraction": 0.0
+        }
+      ],
+      "hits": {
+        "0.005": 0,
+        "0.01": 0
+      },
+      "pairs_within_0.010": []
+    }
+  ]
+}

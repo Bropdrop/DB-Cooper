@@ -1,0 +1,331 @@
+{
+  "checked_date_utc": "2026-12-03",
+  "http_checks": [
+    {
+      "key": "popular",
+      "url": "https://www.popularmechanics.com/culture/a63009965/db-cooper-parachute-fbi/",
+      "requested_utc": "2026-12-03T02:33:52.393145+00:00",
+      "http_status": 200,
+      "final_url": "https://www.popularmechanics.com/culture/a63009965/db-cooper-parachute-fbi/",
+      "content_type": "text/html",
+      "bytes": 717967,
+      "sha256": "fa954ac1448d489e3ac1f1c3a87b864bf0880f2fda621026081e78b20c67e574",
+      "assessment": "Tim Newcomb, updated 2024-11-25. Secondary account citing Cowboy State Daily."
+    },
+    {
+      "key": "cowboy1",
+      "url": "https://cowboystatedaily.com/2024/11/23/who-is-d-b-cooper-new-evidence-may-crack-one-of-americas-greatest-mysteries/",
+      "requested_utc": "2026-12-03T02:33:52.393810+00:00",
+      "http_status": 200,
+      "final_url": "https://cowboystatedaily.com/2024/11/23/who-is-d-b-cooper-new-evidence-may-crack-one-of-americas-greatest-mysteries/",
+      "content_type": "text/html",
+      "bytes": 213941,
+      "sha256": "2da79d4b651d8603d06452bfc457947c178f76d87eed6fba06619fe70d19bf1e",
+      "assessment": "Jen Kocher, 2024-11-23. Participant interviews, September 2023 Richmond caption, reporter describes proof of signed receipt and property-search footage."
+    },
+    {
+      "key": "cowboy2",
+      "url": "https://cowboystatedaily.com/2024/11/24/who-is-d-b-cooper-the-bombshell-discovery-that-could-solve-infamous-hijacking/",
+      "requested_utc": "2026-12-03T02:33:52.394187+00:00",
+      "http_status": 200,
+      "final_url": "https://cowboystatedaily.com/2024/11/24/who-is-d-b-cooper-the-bombshell-discovery-that-could-solve-infamous-hijacking/",
+      "content_type": "text/html",
+      "bytes": 199684,
+      "sha256": "0cff03b1127a586ede5aab2db0bc38762a99352542446dfb1969a33237733d94",
+      "assessment": "Jen Kocher, 2024-11-24. Discovery and alteration claims, including NB-8 and stitching."
+    },
+    {
+      "key": "cowboy3",
+      "url": "https://cowboystatedaily.com/2024/12/15/part-3-who-is-d-b-cooper-after-53-years-push-to-solve-notorious-crime-in-overdrive/",
+      "requested_utc": "2026-12-03T02:33:52.394726+00:00",
+      "http_status": 200,
+      "final_url": "https://cowboystatedaily.com/2024/12/15/part-3-who-is-d-b-cooper-after-53-years-push-to-solve-notorious-crime-in-overdrive/",
+      "content_type": "text/html",
+      "bytes": 299171,
+      "sha256": "dc6705bcebc9dff1506d5063120fe1ac0958f9dd44a2d9569bf8ba37a90820f0",
+      "assessment": "Jen Kocher, 2024-12-15. Reports more than one year in custody and objections to the D-ring comparison."
+    },
+    {
+      "key": "cowboy4",
+      "url": "https://cowboystatedaily.com/2026/02/22/fbis-one-in-a-billion-parachute-returns-and-revives-d-b-cooper-mystery/",
+      "requested_utc": "2026-12-03T02:33:52.395132+00:00",
+      "http_status": 200,
+      "final_url": "https://cowboystatedaily.com/2026/02/22/fbis-one-in-a-billion-parachute-returns-and-revives-d-b-cooper-mystery/",
+      "content_type": "text/html",
+      "bytes": 279222,
+      "sha256": "8f7a57f567f4a042758cfb58e4680fd662bc80e97a88a96be5703aecc4f75063",
+      "assessment": "Jen Kocher, 2026-02-22. Says acquired 2024 and returned 2025-12, reports the son’s account of testing and the FBI response."
+    },
+    {
+      "key": "kiro",
+      "url": "https://mynorthwest.com/jake-and-spike/d-b-cooper-highjacking/4305224",
+      "requested_utc": "2026-12-03T02:33:52.395493+00:00",
+      "http_status": 200,
+      "final_url": "https://mynorthwest.com/jake-and-spike/d-b-cooper-highjacking/4305224",
+      "content_type": "text/html",
+      "bytes": 112425,
+      "sha256": "a90f40131a48ab46d9c320575e950a65186d9f8546a838799ce655c9628584f3",
+      "assessment": "Jake and Spike Show, KIRO Newsradio / MyNorthwest, 2026-11-29. New interview with Gryder, who calls the identification his opinion. Page text reviewed."
+    },
+    {
+      "key": "cnn",
+      "url": "https://transcripts.cnn.com/show/ctmo/date/2024-12-01/segment/02",
+      "requested_utc": "2026-12-03T02:33:52.661996+00:00",
+      "http_status": 200,
+      "final_url": "https://transcripts.cnn.com/show/ctmo/date/2024-12-01/segment/02",
+      "content_type": "text/html",
+      "bytes": 47436,
+      "sha256": "969e126006e891ed44a30bfb8a544df23501b52831fcecf625314fb35c357d4c",
+      "assessment": "CNN This Morning, 2024-12-01. Direct interview. Gryder presents a sample he attributes to the canopy. Transcript reviewed."
+    },
+    {
+      "key": "smith2011",
+      "url": "https://themountainnewswa.net/2011/10/25/db-cooper-case-heats-up-again-with-controversy-over-parachutes/",
+      "requested_utc": "2026-12-03T02:39:35.304914+00:00",
+      "http_status": 200,
+      "final_url": "https://themountainnewswa.net/2011/10/25/db-cooper-case-heats-up-again-with-controversy-over-parachutes/",
+      "content_type": "text/html",
+      "bytes": 209999,
+      "sha256": "af908f0044ef9491642a10eeabd498557cbc7e46a4557a2b3f4173238819ca0c",
+      "assessment": "Bruce A. Smith, The Mountain News, 2011-10-25. Accounts from Cossey and Hayden, including the stated ripcord modification and competing accounts of the back packs."
+    },
+    {
+      "key": "smith2021",
+      "url": "https://themountainnewswa.net/2021/01/31/db-cooper-parachute-conundrum-still-unresolved/",
+      "requested_utc": "2026-12-03T02:39:35.305425+00:00",
+      "http_status": 200,
+      "final_url": "https://themountainnewswa.net/2021/01/31/db-cooper-parachute-conundrum-still-unresolved/",
+      "content_type": "text/html",
+      "bytes": 158158,
+      "sha256": "e296f37148782bf4590cf96c92e2e8c09a1f3b6e9dc17d1c9378fb81869892b2",
+      "assessment": "Bruce A. Smith, The Mountain News, 2021-01-31. Reconsiders the reported number 226 and possible component associations for the returned gear."
+    },
+    {
+      "key": "fbi-case",
+      "url": "https://www.fbi.gov/history/cases-and-criminals/db-cooper-hijacking",
+      "requested_utc": "2026-12-03T02:33:53.052305+00:00",
+      "http_status": 200,
+      "final_url": "https://www.fbi.gov/history/cases-and-criminals/db-cooper-hijacking",
+      "content_type": "text/html",
+      "bytes": 52030,
+      "sha256": "72cff8124ce6b741f50a69b6f82dbc7223db3787604f6c155dfab8084d37d485",
+      "assessment": "FBI official case history as retrieved. McCoy was ruled out based on witness descriptions and other reasons."
+    },
+    {
+      "key": "fbi-2016",
+      "url": "https://www.fbi.gov/contact-us/field-offices/seattle/news/press-releases/update-on-investigation-of-1971-hijacking-by-d.b.-cooper",
+      "requested_utc": "2026-12-03T02:33:53.076390+00:00",
+      "http_status": 200,
+      "final_url": "https://www.fbi.gov/contact-us/field-offices/seattle/news/press-releases/update-on-investigation-of-1971-hijacking-by-d.b.-cooper",
+      "content_type": "text/html",
+      "bytes": 44384,
+      "sha256": "2a894ec62deffeabc7e61296c7d4aaa40014674230170af84271e495eab35c79",
+      "assessment": "FBI Seattle public statement 2016-07-12 on redirection of resources and possible parachute or money evidence."
+    },
+    {
+      "key": "fbi-mccoy",
+      "url": "https://www.fbi.gov/history/cases-and-criminals/richard-floyd-mccoy-jr",
+      "requested_utc": "2026-12-03T03:00:32.010062+00:00",
+      "http_status": 200,
+      "final_url": "https://www.fbi.gov/history/cases-and-criminals/richard-floyd-mccoy-jr",
+      "content_type": "text/html",
+      "bytes": 52353,
+      "sha256": "59e99259f1b401d6c6addeec9b95ef81b71db34bb302c19ede60508da8e13f3b",
+      "assessment": "Official history of the separate April 7, 1972 United Flight 855 case. One of its four supplied parachutes was recovered near Provo. The text identifies no modern North Carolina component."
+    },
+    {
+      "key": "richmond-photo",
+      "url": "https://cowboystatedaily.imgix.net/DB-Cooper-Dan-with-FBI-Agent-11.23.24.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "requested_utc": "2026-12-03T02:39:01.242834+00:00",
+      "http_status": 200,
+      "final_url": "https://cowboystatedaily.imgix.net/DB-Cooper-Dan-with-FBI-Agent-11.23.24.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "content_type": "image/jpeg",
+      "bytes": 182388,
+      "sha256": "441bade4cbdf32a4f4fcd86fc00c3dd97c588f2b9980b931c410585c4863a7a8",
+      "assessment": "Publisher JPEG linked to the Richmond handover caption, credited to Gryder. Visually reviewed the published JPEG. No readable dated transfer receipt or component identifiers. Pillow EXIF dictionary empty."
+    },
+    {
+      "key": "modifications-photo",
+      "url": "https://cowboystatedaily.imgix.net/DB-Cooper-Dan-with-unique-rig-11.23.24.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "requested_utc": "2026-12-03T02:39:01.244384+00:00",
+      "http_status": 200,
+      "final_url": "https://cowboystatedaily.imgix.net/DB-Cooper-Dan-with-unique-rig-11.23.24.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "content_type": "image/jpeg",
+      "bytes": 148874,
+      "sha256": "728405b755948feaf627736e06f305ce3e101617edb47fe8240294f8d32cd931",
+      "assessment": "Publisher JPEG, Gryder-credited video still with NB-8 overlay. Annotations are claimant statements. No legible manufacturer or serial plate in this image."
+    },
+    {
+      "key": "discovery-photo",
+      "url": "https://cowboystatedaily.imgix.net/DB-Cooper-MAIN-Dan-finds-rig-in-barn-11.23.24.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "requested_utc": "2026-12-03T02:39:01.243675+00:00",
+      "http_status": 200,
+      "final_url": "https://cowboystatedaily.imgix.net/DB-Cooper-MAIN-Dan-finds-rig-in-barn-11.23.24.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "content_type": "image/jpeg",
+      "bytes": 177694,
+      "sha256": "c69443d352acd2ea9f1c1b1d83899325fcbb793b73ebfdfe5c7667c500bfd073",
+      "assessment": "Gryder-credited publisher composite of the gear. No legible component data panel in this image."
+    },
+    {
+      "key": "part64.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2064/at_download/file",
+      "requested_utc": "2026-12-03T02:39:35.303897+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2064/at_download/file",
+      "content_type": "application/pdf",
+      "bytes": 22249154,
+      "sha256": "06e3028132b20f8642579f03ecd0d2b3d92008516cdb96c55aa5025a3e137ec3",
+      "assessment": "FBI Vault, Part 64. PDF pp. 209–210, DB Cooper-27054/27055, memorandum dated 1971-11-25. Images inspected."
+    },
+    {
+      "key": "vault112.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-skyjacking-part-112.pdf/at_download/file",
+      "requested_utc": "2026-12-03T02:40:50.442753+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-skyjacking-part-112.pdf/at_download/file",
+      "content_type": "application/pdf",
+      "bytes": 24950082,
+      "sha256": "fd87a4e5269afde2ce598332c5e1eaea1611232ccb8ab2c9ae3009ff0cb679ce",
+      "assessment": "FBI Vault, Part 112. PDF p. 64, DB Cooper-7109, airport search on 1971-11-24 recorded 1971-11-26. Image inspected."
+    },
+    {
+      "key": "part110.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-part-110/at_download/file",
+      "requested_utc": "2026-12-03T02:34:34.261617+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-part-110/at_download/file",
+      "content_type": "application/pdf",
+      "bytes": 40387001,
+      "sha256": "3b0473ccd839c9a6ff5c79463528d8d2e2717f4e1e88b941b1eb9eac9098c5d5",
+      "assessment": "FBI Vault, Part 110. PDF pp. 231 and 235, DB Cooper-523 and 527, typed records of 1971-11-26 interviews/examination. Images inspected."
+    },
+    {
+      "key": "part113.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-part-113/at_download/file",
+      "requested_utc": "2026-12-03T02:33:53.162895+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-part-113/at_download/file",
+      "content_type": "application/pdf",
+      "bytes": 17685222,
+      "sha256": "95fcfafbfcd15a3d401277ae8d874f756bfc0fcc1396ea4e629b37022ec551d9",
+      "assessment": "FBI Vault, Part 113. PDF pp. 332–333, DB COOPER-51906/51907. Letters/memos dated November 13 and 10, 1972 about another recovered rig. Images inspected."
+    },
+    {
+      "key": "index110",
+      "url": "https://cooper.theunsolved.net/parts/Cooper-Part-110/pages/231",
+      "requested_utc": "2026-12-03T02:33:53.103281+00:00",
+      "http_status": 200,
+      "final_url": "https://cooper.theunsolved.net/parts/Cooper-Part-110/pages/231",
+      "content_type": "text/html",
+      "bytes": 21116,
+      "sha256": "44e02584cffc920ea0dfd0587255711fe7a877365539e99630fc22c62b11e93f",
+      "assessment": "Independent Cooper Files transcription/index. Used to locate the official PDF."
+    },
+    {
+      "key": "index112",
+      "url": "https://cooper.theunsolved.net/parts/Cooper-Part-112/pages/64",
+      "requested_utc": "2026-12-03T02:40:11.911212+00:00",
+      "http_status": 200,
+      "final_url": "https://cooper.theunsolved.net/parts/Cooper-Part-112/pages/64",
+      "content_type": "text/html",
+      "bytes": 21294,
+      "sha256": "ac9368501189e95868ffcbb1a3c8c564224c59f008c6d0865d140dae41229cca",
+      "assessment": "Independent Cooper Files transcription/index. Used to locate the official PDF."
+    },
+    {
+      "key": "vault112page",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-skyjacking-part-112.pdf/view",
+      "requested_utc": "2026-12-03T02:40:12.844887+00:00",
+      "http_status": 200,
+      "final_url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-skyjacking-part-112.pdf/view",
+      "content_type": "text/html",
+      "bytes": 20967,
+      "sha256": "20430c491dd8a278584da29a69f3116fdd7412cc6772e0e8adf1e041750c894e",
+      "assessment": "FBI Vault viewer supplied the working download URL for Part 112."
+    },
+    {
+      "key": "part112.pdf",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-part-112/at_download/file",
+      "requested_utc": "2026-12-03T02:39:35.305964+00:00",
+      "error": "HTTP Error 404: Not Found",
+      "assessment": "Initial short-form Part 112 URL returned 404. The advertised PDF at the different vault112.pdf URL succeeded."
+    },
+    {
+      "key": "video-page",
+      "url": "https://www.youtube.com/watch?v=aq5nf9wsuuk",
+      "requested_utc": "2026-12-03T02:37:43.217783+00:00",
+      "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+      "assessment": "The third claimant video linked by the 2024 reporter was requested. HTTP tunnel returned 403. No video frames or transfer form verified from that source."
+    }
+  ],
+  "historical-pages.pdf": {
+    "pages": [
+      {
+        "excerpt_page": 1,
+        "source": "part64.pdf",
+        "original_pdf_page": 209,
+        "rendered_rgb_sha256": "cf7fb40925dcd153fc38b0b2f0820d501a55548b0c9902f4606159589c58d804"
+      },
+      {
+        "excerpt_page": 2,
+        "source": "part64.pdf",
+        "original_pdf_page": 210,
+        "rendered_rgb_sha256": "0ab6731d8e0da818443175359e998c77e41b15c98703be64975bad6fba89abc8"
+      },
+      {
+        "excerpt_page": 3,
+        "source": "vault112.pdf",
+        "original_pdf_page": 64,
+        "rendered_rgb_sha256": "78f215d1ff2b7b86c2b70e8dfbbb6cdbe50fc193f68b306106ccbc56f08c52a4"
+      },
+      {
+        "excerpt_page": 4,
+        "source": "part110.pdf",
+        "original_pdf_page": 231,
+        "rendered_rgb_sha256": "f3e53cffb716d3d7270896129e0071e5a7e88cb515f8aea00aca56034de76a00"
+      },
+      {
+        "excerpt_page": 5,
+        "source": "part110.pdf",
+        "original_pdf_page": 235,
+        "rendered_rgb_sha256": "3801f8b240bb6219c2c79b8975f32cb712b7e7943064cc55617ee62872ec9a13"
+      },
+      {
+        "excerpt_page": 6,
+        "source": "part113.pdf",
+        "original_pdf_page": 332,
+        "rendered_rgb_sha256": "75a09e8c9bec58bcf1783fb43c7abfa25317ca8c38a00190909b894eb1db5c0f"
+      },
+      {
+        "excerpt_page": 7,
+        "source": "part113.pdf",
+        "original_pdf_page": 333,
+        "rendered_rgb_sha256": "ba00c446ddc5d07b5f8c5649fe08b5c00d30fbcd9550ea72bc6337563ad46206"
+      }
+    ],
+    "sha256": "a0123cdd06c4d7e7a67a52d83b84f6792fdaea4c336241cff4757be095d954de",
+    "bytes": 563666,
+    "writer": "pypdf 6.21.4",
+    "pixel_check": "PyMuPDF 1.26.6 RGB, 72 dpi, no alpha; input and excerpt page rectangles and pixel digests match."
+  },
+  "document_sources": "Full official PDFs downloaded from links in this record. Page numbers are one-based PDF viewer pages. For historic statements use the scans. The excerpt preserves seven pages in the stated order.",
+  "web_search": {
+    "provider": "web search",
+    "date_utc": "2026-12-03",
+    "selected_exact_queries": [
+      "\"Gryder\" \"parachute\" \"McCoy\" after:2026-02-22 FBI Cooper new documents 2026 fall November latest return December",
+      "FBI D. B. Cooper parachute McCoy Gryder after:2026-12-02 before:2026-12-04 official results DNA parachute",
+      "site:fbi.gov \"Cooper\" McCoy parachute 2026 FBI authentication after:2025-12-01",
+      "\"Cooper\" \"parachute\" \"Gryder\" after:2026-11-29 before:2026-12-04 Richard McCoy FBI laboratory results December 2026 verification",
+      "\"McCoy\" \"parachute\" \"FBI\" December 2 3 2026 DNA solved D B Cooper results new developments after:2026-11-24 before:2026-12-04",
+      "Dan Gryder parachute McCoy receipt FBI Richmond date evidence form September 2023 released FD-597 2024 parachute FBI December 2025 original",
+      "\"parachute\" \"receipt\" \"Gryder\" FBI September 2023 parachute custody signed photographed FBI Rick handover September 2023 McCoy property official form public document Gryder return",
+      "Dan Gryder D B Cooper parachute evidence signed receipt FD-597 photo document Rick McCoy September 2023 2024 return FBI dated original handover Dan Gryder September 2023 proof",
+      "1972 November 7 Woodinville school \"chest pack\" Cooper place to attach holes Cossey DB Cooper vault November 1972 document DB Cooper page aerial parachute",
+      "D B Cooper 1971 FBI parachute serial number packing card Hayden discrepancy November December 1971 FBI 226 60-9707 parachute NORJAK documents",
+      "McCoy Gryder parachute canopy \"serial\" contradict D.B. Cooper rig harness container 2026 Elsinore C-9 manufacture date parachute family canopy blog rigger NB6 fact check"
+    ],
+    "outcome": "Located the November 29 radio interview and dated FBI scans. No new public official authentication, examiner report, dated readable itemized Richmond receipt, or case-matched serial for the modern components located in these checks. Results also included derivative stories, unrelated equipment and records of other candidates."
+  },
+  "hash_scope": "Response-body SHA-256 identifies the retrieved public bytes. HTML and CDN image bytes may change. Site photographs are linked and fingerprinted only. Different articles citing the same interview or document are dependent sources."
+}

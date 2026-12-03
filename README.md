@@ -2,9 +2,15 @@
 
 An independent investigation of the published particle data from D. B. Cooper's tie. The project preserves source evidence, reproduces table-level findings, and develops tests that can distinguish competing material explanations.
 
-**Current milestone: Audit 004 — a supported candidate link between legacy 4160 and later 169932.**
+**Current milestone — Audit 005 finds a stable tie-particle neighborhood and a change in its nearest candidate.**
 
-## What we have established
+For legacy **675F / 4160**, four of five tested registrations put **S2 169932** first. A local correction using 62 surrounding anchors puts **169931** first. All four original candidates point back to 4160 when searched against every legacy position. Among nine nearby landmarks, the stricter tolerance favors 169932 and the wider tolerance favors 169931. Only 169932 has positive exported Ag and S in that neighborhood and an S1 Hg–Ag label. Physical correspondence remains unresolved. [Audit 005](docs/AUDIT-005.md) · [Results and validation](results/audit-005/VALIDATION.md) · [Unsent image and spectra request](docs/request-005.md)
+
+![Five registration results and four local landmark comparisons](results/audit-005/figures/candidate-sensitivity.svg)
+
+The independent **McCoy/Gryder parachute review** compares the reporting with seven pages from the FBI files. Two dated accounts disagree about a chest-pack attachment, the reported handover year remains disputed, and the public record supplies no authenticated match to Flight 305. The FBI case history continues to say McCoy was ruled out. [Parachute review](docs/parachute-005.md) · [Historical records, seven-page PDF](results/audit-005/parachute/historical-pages.pdf)
+
+## Tie findings through Audit 004
 
 - Audited **179,977 S2 records**, **61 selected S1 records**, and **105,318 legacy rows across 19 sheets** in the earlier two summary workbooks.
 - Corroborated all four legacy mirror files against archived original-host payloads: **102,093,747 bytes match their SHA-256 pins**.
@@ -13,9 +19,9 @@ An independent investigation of the published particle data from D. B. Cooper's 
 - Read the candidates' full raw rows. Within that fixed neighborhood, **only 169932 has positive exported Ag and S**. This supports the candidate conditionally; physical identity and spectral detections remain unverified.
 - Reproduced the geometry outputs byte for byte from a fresh raw extraction and passed **40 focused tests**. Earlier analytical code, locks and completed results remain preserved.
 
-**The new result is a candidate measurement-to-measurement link.** Geometry predicted the neighborhood before composition was inspected. The nearby runner-up, uncalibrated coordinate uncertainty and missing original images prevent a unique physical identity assignment. The article's `675` versus the legacy `675F` now has empirical coordinate evidence, but a documented sample/acquisition crosswalk remains necessary.
+**Audit 004 established a candidate measurement-to-measurement link.** Geometry predicted the neighborhood before composition was inspected. The nearby runner-up, uncalibrated coordinate uncertainty and missing original images prevent a unique physical identity assignment. The article's `675` versus the legacy `675F` now has empirical coordinate evidence, but a documented sample/acquisition crosswalk remains necessary.
 
-Earlier results still matter. The Audit 003 common-scalar test fails for all 50 testable S1/S2 pairs under its stated allowances. For the new candidate 169932, S2 reports positive Sn, Cd and Ni while S1 reports zero. The candidate does not establish that the tables used the same acquisition or analytical basis, and zeros do not provide detection limits.
+Earlier results still matter. The Audit 003 common-scalar test fails for all 50 testable S1/S2 pairs under its stated allowances. For candidate 169932, S2 reports positive Sn, Cd and Ni while S1 reports zero. The candidate does not establish that the tables used the same acquisition or analytical basis, and zeros do not provide detection limits.
 
 See [Audit 004](docs/AUDIT-004.md), the [complete candidate dossier](results/audit-004/candidate-dossier/README.md), [archive recovery](docs/recovery-004.md), and [validation](results/audit-004/VALIDATION.md). The [spectral protocol](docs/spectral-identifiability.md) and [historical dental-material test](docs/dental-source-test.md) remain prospective measurement work. No new spectrum fit or laboratory measurement has been performed here. **Cooper's identity remains unresolved.**
 
@@ -38,6 +44,9 @@ See [Audit 004](docs/AUDIT-004.md), the [complete candidate dossier](results/aud
 | [`docs/AUDIT-003.md`](docs/AUDIT-003.md) | New records, findings, recovery scope and limitations |
 | [`results/audit-004/`](results/audit-004/) | Geometry, candidate source rows, figure and validation record |
 | [`docs/AUDIT-004.md`](docs/AUDIT-004.md) | Candidate correspondence, controls and remaining authentication questions |
+| [`results/audit-005/`](results/audit-005/) | Registration sensitivity, landmark pairs, archive inventory, parachute source records and validation |
+| [`docs/AUDIT-005.md`](docs/AUDIT-005.md) | Forward and reverse queries, local controls and the remaining particle identification test |
+| [`docs/parachute-005.md`](docs/parachute-005.md) | Independent study of the reported McCoy equipment and contemporaneous descriptions |
 | [`docs/RESEARCH-LOG.md`](docs/RESEARCH-LOG.md) | Completed work and next evidence milestone |
 
 ## Reproduce the analysis
@@ -133,11 +142,32 @@ python research/plot_audit004.py \
 
 All result destinations must be fresh. See the [validation record](results/audit-004/VALIDATION.md) for the completed raw extraction/replay and exact output hashes. Archive recovery and visual inspection have separate evidence logs; their bounded outcomes are not substituted for laboratory provenance.
 
+### Audit 005 neighborhood checks
+
+Use the official and legacy acquisitions and the fresh geometry extraction described above. Audit 005 verifies that the numeric extraction has Audit 004's published digest. Its baseline comes from the committed Audit 004 run. The [advance protocol](docs/protocol-005.md) defines the alternative models, exclusions and controls.
+
+```bash
+PYTHONPATH=src python research/audit005_neighborhood.py \
+  --cache runs/geometry-inputs --legacy-sources runs/legacy-sources \
+  --s2-sources data --output runs/neighborhood-replay
+python research/check_audit005.py \
+  --cache runs/geometry-inputs --run runs/neighborhood-replay
+```
+
+The second command independently checks the anchors, projections, reverse ranks and local landmark pairs using full pairwise distances. To reproduce the figure, use the pinned figure dependencies listed above.
+
+```bash
+python research/plot_audit005.py \
+  --input-run runs/neighborhood-replay --output runs/neighborhood-figure
+```
+
+See the [completed verification](results/audit-005/VALIDATION.md), [particle-source search](docs/recovery-005.md) and [separate parachute source inventory](results/audit-005/parachute/sources.json).
+
 ## Interpretation rules
 
 S1's nonoxygen values are normalized percent k-ratios; oxygen is separate. Do not reinterpret them as corrected mass percentages, atomic percentages or phase formulas. S2 retains its original numeric scale, and its missing unit header is an unresolved metadata question.
 
-S1/S2 joins use particle identifiers. Matching an identifier does not authenticate identical acquisition conditions, specimen history or processing. S2 has no Hg or Pd column; a missing column is not evidence that the element was absent. A positive exported value is not automatically a statistically confirmed detection, and an exported zero is not a measured detection limit.
+S1/S2 joins use particle identifiers. Matching an identifier does not authenticate identical acquisition conditions, specimen history or processing. S2 has no Hg, Pd or O column. The elemental values for those fields are unavailable. A positive exported value is not automatically a statistically confirmed detection, and an exported zero is not a measured detection limit.
 
 The published subset is selected for interest, so it is not a random sample suitable for estimating background frequencies. Chemical resemblance alone cannot establish an employer, occupation, location or individual.
 
