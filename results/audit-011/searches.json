@@ -1,0 +1,1217 @@
+{
+  "checked_utc": "2026-12-03",
+  "court_question": "Did the Utah press report the nature of the October 17, 1973 disposition of Patterson v. USA, office 2, civil 73-151, or name the equipment?",
+  "october_tribune_method": "Archive URLs use oct. Checked title, nonempty article OCR and these word variants on 44 distinct pages of each of the next two daily issues. Read the hits in context. Article columns sometimes interleave. Coverage is bounded to these pages, spellings and dates.",
+  "ocr_word_pattern": "\\b(?:[a-z]?arachut\\w*|[a-z]?kyjack\\w*|[a-z]?ijack\\w*|pat{1,2}erson|mc\\s?coy)\\b",
+  "october_tribune": [
+    {
+      "date": "1973-10-18",
+      "url_template": "https://newspaperarchive.com/salt-lake-tribune-oct-18-1973-p-{page}/",
+      "pages": [
+        {
+          "page": 1,
+          "retrieved_utc": "2026-12-03T15:44:53+00:00",
+          "http_status": 200,
+          "html_sha256": "0bb165968872b1fc241c6ae0dec8daaebae162f33cd6261653e3de8ef41db8d7",
+          "ocr_sha256": "7781425bb68858ac0f5f81de061d5561af5206e9fb01c8f653960b9afe8a283f",
+          "search_terms_found": []
+        },
+        {
+          "page": 2,
+          "retrieved_utc": "2026-12-03T15:44:53+00:00",
+          "http_status": 200,
+          "html_sha256": "694f0e6708e1d03835df14b9433c0942ff25d6ac25852ed22f76c1207f7023fc",
+          "ocr_sha256": "707829b1e5ed6e1db46dd96bfcb057b3281b94d00300a50ce6a2a1f17655f812",
+          "search_terms_found": []
+        },
+        {
+          "page": 3,
+          "retrieved_utc": "2026-12-03T15:44:53+00:00",
+          "http_status": 200,
+          "html_sha256": "8bf62a0e4998017882c542c3eb91cf161911d0ffcd4da0ab631d5748386530ac",
+          "ocr_sha256": "9d9676c08c37ac45cc290ff6be825e27cd1aee357765f50cee0dd1c175f67d1b",
+          "search_terms_found": []
+        },
+        {
+          "page": 4,
+          "retrieved_utc": "2026-12-03T15:44:53+00:00",
+          "http_status": 200,
+          "html_sha256": "b00aeacfcd5cd961fbe12cb4ad106da666e0f968889703cbf86a39798e6eea6d",
+          "ocr_sha256": "e2b8114533dee3d6d8ffbc1e7148c5b937fef6e142504bdcc6707b1af4379cb5",
+          "search_terms_found": []
+        },
+        {
+          "page": 5,
+          "retrieved_utc": "2026-12-03T15:44:53+00:00",
+          "http_status": 200,
+          "html_sha256": "26b800834d77e27c6016d1ede3bd52b646bb211fa285d28ce26aef0a1a3cb1ef",
+          "ocr_sha256": "1811fba141377cc7a863083d00f38bdeff69365d9bdffcbfaf808752935d3ec2",
+          "search_terms_found": []
+        },
+        {
+          "page": 6,
+          "retrieved_utc": "2026-12-03T15:44:53+00:00",
+          "http_status": 200,
+          "html_sha256": "e060c520b065b2475338de2768fed14a14bb17f30a267e8e9f4373862489ba4d",
+          "ocr_sha256": "3839a901e4eed6f89ce0c457d1d5161867bff11c2ffd33f139b4489c72484891",
+          "search_terms_found": []
+        },
+        {
+          "page": 7,
+          "retrieved_utc": "2026-12-03T15:44:54+00:00",
+          "http_status": 200,
+          "html_sha256": "e387ed0b0ff4c7968298dddb076e83ba5b58ab7a5a48d0f4a7a87d27864ffdb4",
+          "ocr_sha256": "ca28205017f147f859d184939a7187a1baf7a0f7ba08e4fdeb39a8755ef6122c",
+          "search_terms_found": []
+        },
+        {
+          "page": 8,
+          "retrieved_utc": "2026-12-03T15:44:54+00:00",
+          "http_status": 200,
+          "html_sha256": "4a1965b92331aa647afc2c5885985aa264c16635b38e9ffdb4f66c92f62e7858",
+          "ocr_sha256": "84861a491920d5c15f7270a85c8e3e2b9d67811d5f87978edb610ed512987cf3",
+          "search_terms_found": []
+        },
+        {
+          "page": 9,
+          "retrieved_utc": "2026-12-03T15:44:54+00:00",
+          "http_status": 200,
+          "html_sha256": "96a8b5d011c9b0672638baae7a0cc919f0463c88cb5a29c70746e691b4c85592",
+          "ocr_sha256": "81b784168de06ccbbcc6209068cb5a7509c70aa476f6e77d2c142c9a106c07a1",
+          "search_terms_found": []
+        },
+        {
+          "page": 10,
+          "retrieved_utc": "2026-12-03T15:44:54+00:00",
+          "http_status": 200,
+          "html_sha256": "d372d83625a240d8c979571cf6a674c220c04db5b6c08face136e6bb8dd610e6",
+          "ocr_sha256": "72915cfe3056eba3716081e986b179aa694d668b8edd38753e136bca39dec4db",
+          "search_terms_found": []
+        },
+        {
+          "page": 11,
+          "retrieved_utc": "2026-12-03T15:44:54+00:00",
+          "http_status": 200,
+          "html_sha256": "0e5fd34c9206046eea1f7e4c158e818ad7c58840f216747827beb6839d9d3e47",
+          "ocr_sha256": "e2a8722331450b0ec190eb5687f84d4a23f0c4f0a006672d19b1c92a4050411c",
+          "search_terms_found": []
+        },
+        {
+          "page": 12,
+          "retrieved_utc": "2026-12-03T15:44:54+00:00",
+          "http_status": 200,
+          "html_sha256": "e97ac41353270235f5810f5c9446cf28917ed40d8256690011bda47f2e68af38",
+          "ocr_sha256": "f8ab9b88f6e8bf57e0e6aa2ad0a18b32b44c92c49f1dea56bfcc8d3f5678b5d1",
+          "search_terms_found": []
+        },
+        {
+          "page": 13,
+          "retrieved_utc": "2026-12-03T15:44:54+00:00",
+          "http_status": 200,
+          "html_sha256": "3d8d5d7e29affd5f0c3e9a6c6768dfa38162f5b68b3d33e2e0195a8793a65f87",
+          "ocr_sha256": "c41eec6cf9da24738fe685df40fbd0c815535140da7cc1af44dd4dfc58db5e51",
+          "search_terms_found": []
+        },
+        {
+          "page": 14,
+          "retrieved_utc": "2026-12-03T15:44:55+00:00",
+          "http_status": 200,
+          "html_sha256": "2a267c62b05ccd16864a834b35d6c1db2c3fc96ef344bfffd31d20769ec62c42",
+          "ocr_sha256": "1ad6af4365e9b93e4def04611bc448b833db89503d10bbabfe13b54380a6810b",
+          "search_terms_found": []
+        },
+        {
+          "page": 15,
+          "retrieved_utc": "2026-12-03T15:44:55+00:00",
+          "http_status": 200,
+          "html_sha256": "a75ce52f75ff946b35a1808af683c59e515a57a08aaca87342cfda2bd4a86407",
+          "ocr_sha256": "d9758c140bad2a3ee5f4e1fa9b7b9d9a59db2253748d2f1a296aad688225ce50",
+          "search_terms_found": []
+        },
+        {
+          "page": 16,
+          "retrieved_utc": "2026-12-03T15:44:55+00:00",
+          "http_status": 200,
+          "html_sha256": "06052f62990d1d52ad91aab5c1c6f357bd3f8de8a0b6fde8a2d05c660faed18b",
+          "ocr_sha256": "ed00d25edeeb7628a24ba9f1cfbed2ce72e67377de06677e8d7730656d705bc7",
+          "search_terms_found": []
+        },
+        {
+          "page": 17,
+          "retrieved_utc": "2026-12-03T15:44:55+00:00",
+          "http_status": 200,
+          "html_sha256": "813445ca29ec0b460f24f5dfc4350c5d8fd5bc22ff194baef08e3ecee05fccf1",
+          "ocr_sha256": "2e24f33f8e3516e65daf615322cb6ad905b0dbae187f85f6615d3fd6959f9bb1",
+          "search_terms_found": []
+        },
+        {
+          "page": 18,
+          "retrieved_utc": "2026-12-03T15:44:55+00:00",
+          "http_status": 200,
+          "html_sha256": "a81c706c5d710c1271baf65fb689d306d7c5f77a274dace118b24de1ba3f8e66",
+          "ocr_sha256": "a537dd6f85e7407942b5613264539e4a47d747e01989e76dfe270ce9396bd20f",
+          "search_terms_found": []
+        },
+        {
+          "page": 19,
+          "retrieved_utc": "2026-12-03T15:44:55+00:00",
+          "http_status": 200,
+          "html_sha256": "48ca015dffb4359cd4e870b549e232249f3c72c84b2d5622187a78cb41e14e78",
+          "ocr_sha256": "d8552c257fb6407cf2acd1470a26fb48e498339371cdcfb464a7ef6b871efa1d",
+          "search_terms_found": []
+        },
+        {
+          "page": 20,
+          "retrieved_utc": "2026-12-03T15:44:55+00:00",
+          "http_status": 200,
+          "html_sha256": "4e48775d7c4912b79f4520893911811318008629051ce7f3146051b6a0f6ab6b",
+          "ocr_sha256": "b8a8f971b34e54db3999b36100088646da625b455c53750a5b99b534d5430aa1",
+          "search_terms_found": []
+        },
+        {
+          "page": 21,
+          "retrieved_utc": "2026-12-03T15:44:55+00:00",
+          "http_status": 200,
+          "html_sha256": "9aca0c2420807eb956bb9ca18558399cfb5366c41c7536d2b0b461ed7ba46253",
+          "ocr_sha256": "2df633ba1e6b20d7775b21eecf52e7d15beaba74c6a14463b85c838f572ebe66",
+          "search_terms_found": []
+        },
+        {
+          "page": 22,
+          "retrieved_utc": "2026-12-03T15:44:56+00:00",
+          "http_status": 200,
+          "html_sha256": "08314493bdd696c604b45dbf75fefb6d009b2ec63cc1894473920b25bb32dfdc",
+          "ocr_sha256": "b54f263fef2149b7d52b88605497f098b8429ed188ee64ff0c83d21b621baeac",
+          "search_terms_found": []
+        },
+        {
+          "page": 23,
+          "retrieved_utc": "2026-12-03T15:44:56+00:00",
+          "http_status": 200,
+          "html_sha256": "48b9bae254e08624a9f553ec4e413b82d5e0494e90a02aa1c0456cc8fa57b90a",
+          "ocr_sha256": "68f38ab705eb92a24381f2c2921157e30a2f34975244cc356e0091f5fba3b6ee",
+          "search_terms_found": []
+        },
+        {
+          "page": 24,
+          "retrieved_utc": "2026-12-03T15:44:56+00:00",
+          "http_status": 200,
+          "html_sha256": "212c82dc3abac99d06846253aefda6cbc78f6e4d99410ed803d86350b8f0172e",
+          "ocr_sha256": "48cdd4b78083dd505ba89e10371394772f157b75b274d7433e4c608e63b52e26",
+          "search_terms_found": []
+        },
+        {
+          "page": 25,
+          "retrieved_utc": "2026-12-03T15:44:56+00:00",
+          "http_status": 200,
+          "html_sha256": "9141873112a9d57c045f8eed39d3a772841bc6503ec32f67273990efb5f30b5c",
+          "ocr_sha256": "d4921e9b311649d1fb68e869501338bf39c8bcd8bac9883f434308309f4e6bda",
+          "search_terms_found": []
+        },
+        {
+          "page": 26,
+          "retrieved_utc": "2026-12-03T15:44:56+00:00",
+          "http_status": 200,
+          "html_sha256": "a05d61a62436ce9a24616acae02c670109ebf28059f04d8dd69235d2ddf194cb",
+          "ocr_sha256": "d5fb8bcf84f5c02fe3ca4c4c02c32ed90951e4341c207299cdca17b0a176901c",
+          "search_terms_found": []
+        },
+        {
+          "page": 27,
+          "retrieved_utc": "2026-12-03T15:44:56+00:00",
+          "http_status": 200,
+          "html_sha256": "6334757dcc7a0762fdcb53ffcfeb358f8ad02ae98aae0407a026d95c998629c2",
+          "ocr_sha256": "544603795accafe96209473f6a8c491ef033111a5f241cc85ed94ea16590904c",
+          "search_terms_found": []
+        },
+        {
+          "page": 28,
+          "retrieved_utc": "2026-12-03T15:44:57+00:00",
+          "http_status": 200,
+          "html_sha256": "c5fd02420dfc6769dc4aa4b54e72071e1bb63ee29b2ba3e96069ec38efc1d6aa",
+          "ocr_sha256": "844626743a37d444feae947285d902487a922880b6704610559ab60e7eff1d7e",
+          "search_terms_found": []
+        },
+        {
+          "page": 29,
+          "retrieved_utc": "2026-12-03T15:44:57+00:00",
+          "http_status": 200,
+          "html_sha256": "46f2eca0f0d6eec93ddf39a107d7f5b9c7757d13a6e6068dd676b3947aa13d2b",
+          "ocr_sha256": "3ac3673f6100d4f07738d19c0fffd8c4e8ebfb040292861195ec1611adb33215",
+          "search_terms_found": []
+        },
+        {
+          "page": 30,
+          "retrieved_utc": "2026-12-03T15:44:57+00:00",
+          "http_status": 200,
+          "html_sha256": "cd6b53e4eb38fa89756e108333289e57fea4fd1ccd18a78a83a21fc06cd784a4",
+          "ocr_sha256": "f661ce5785d9d80d359f9f65d9e9aa82545e804538cbed9df96c4a987336287f",
+          "search_terms_found": []
+        },
+        {
+          "page": 31,
+          "retrieved_utc": "2026-12-03T15:44:57+00:00",
+          "http_status": 200,
+          "html_sha256": "c5e0c126ec9debcc8b5def85220a29d2fe6d4936d35d9d8143e91c3384f51435",
+          "ocr_sha256": "15841d44f583c54825ef1e39566f2ea2980f8d4c25c982a39881934ed449f80f",
+          "search_terms_found": []
+        },
+        {
+          "page": 32,
+          "retrieved_utc": "2026-12-03T15:44:57+00:00",
+          "http_status": 200,
+          "html_sha256": "ac7f1462bb4d5eccb28495ee313add0eda3f3fe61d6ffe20150c9148d2da0e36",
+          "ocr_sha256": "95e8b0e19182f26bdf39c605c0da5ec0f0f196461e858ab7be3b42aeb696accf",
+          "search_terms_found": []
+        },
+        {
+          "page": 33,
+          "retrieved_utc": "2026-12-03T15:44:57+00:00",
+          "http_status": 200,
+          "html_sha256": "177d19f774e5699d11bfaab946238cfc6299a480571b85ab02870909b47251c0",
+          "ocr_sha256": "75033c15a91fe21f3461cc8f22d8145ee02cda5fbdaef73fcbbed0ea3a2e6210",
+          "search_terms_found": []
+        },
+        {
+          "page": 34,
+          "retrieved_utc": "2026-12-03T15:44:58+00:00",
+          "http_status": 200,
+          "html_sha256": "57626835b520bb73d424f6e70c1e9e3f1e3b114935cf9ae005b62de2d51c3099",
+          "ocr_sha256": "40ae18202aa3e71de6070fe7193a4b6084737c96fd5f71b299fbe982f44e374b",
+          "search_terms_found": []
+        },
+        {
+          "page": 35,
+          "retrieved_utc": "2026-12-03T15:44:58+00:00",
+          "http_status": 200,
+          "html_sha256": "86c7f4fd3b05b6260c5c9cf69b97f156b7d996ba47e05252adc63e1c553292ed",
+          "ocr_sha256": "5fb4beb0c2971235243278b061b5f6222c9640f5a639e3b83469835ac0ae3c5c",
+          "search_terms_found": []
+        },
+        {
+          "page": 36,
+          "retrieved_utc": "2026-12-03T15:44:58+00:00",
+          "http_status": 200,
+          "html_sha256": "82c39e98613ec511cad310cea2160e39c80f0f56ed362dd0d224bbbd17bbf1c1",
+          "ocr_sha256": "8ef081f0ad9850db621ecc085503bdeac3922584ee569279b9950d18c4d5c0f5",
+          "search_terms_found": []
+        },
+        {
+          "page": 37,
+          "retrieved_utc": "2026-12-03T15:44:58+00:00",
+          "http_status": 200,
+          "html_sha256": "60810f408c43d2b55fdfb30eece9b865f9dc2aba915cd64ff7cc423306e4de4c",
+          "ocr_sha256": "05ff4d715a110411a26d3a7c7787bd5a6b5dad8d023b79ccc33a6b34a6afdfd8",
+          "search_terms_found": []
+        },
+        {
+          "page": 38,
+          "retrieved_utc": "2026-12-03T15:44:58+00:00",
+          "http_status": 200,
+          "html_sha256": "54becaa20889fdf78464786d9d8cfa12ed5f9ef1942fa2c7cec9d4a7a7b6b433",
+          "ocr_sha256": "f018b2687275bd68fda572d5014cca4bfbecedfd0d081c34b97a05a488573385",
+          "search_terms_found": []
+        },
+        {
+          "page": 39,
+          "retrieved_utc": "2026-12-03T15:44:58+00:00",
+          "http_status": 200,
+          "html_sha256": "d463ca4d1be5ee8d9ec58e292e81be5e21cc404bd3b5f983858b785e1304abc2",
+          "ocr_sha256": "8c9df84ae4bd056323c32ac719667c274f2315c56355158d64946388760ae895",
+          "search_terms_found": []
+        },
+        {
+          "page": 40,
+          "retrieved_utc": "2026-12-03T15:44:58+00:00",
+          "http_status": 200,
+          "html_sha256": "f6fc7e53d1b9f8477cb41551c6fed22ea83aecdc4fce9b2a6a488eda498b6d43",
+          "ocr_sha256": "156f33201970651f12638ed37cc0b2d32e59b26e546ab216911e2b8637b0283d",
+          "search_terms_found": []
+        },
+        {
+          "page": 41,
+          "retrieved_utc": "2026-12-03T15:44:58+00:00",
+          "http_status": 200,
+          "html_sha256": "18c03387d299973eb2040c81077db9ef0a2d7cbbe892465c2145308dfc80c900",
+          "ocr_sha256": "1b18a8c2b97e004bb5282ba863a83820ea484351e96813c6f4b273ad7bb80b79",
+          "search_terms_found": []
+        },
+        {
+          "page": 42,
+          "retrieved_utc": "2026-12-03T15:44:59+00:00",
+          "http_status": 200,
+          "html_sha256": "3e756f697de7d50eb86fbee4563761d50c727016e4e24eb85281577fe8e0a382",
+          "ocr_sha256": "81c96bb1357cad12fe465e34c4e8054e4c535a2d43b855b0e448bf012dcef7fd",
+          "search_terms_found": []
+        },
+        {
+          "page": 43,
+          "retrieved_utc": "2026-12-03T15:44:59+00:00",
+          "http_status": 200,
+          "html_sha256": "d3727d0ee884284f57f244999340b31333b92208354688c14793d1203db01739",
+          "ocr_sha256": "e9421f447e5cf108b8b7f636f3c820f26ae141f806aab46c29d2e147fe9dd425",
+          "search_terms_found": []
+        },
+        {
+          "page": 44,
+          "retrieved_utc": "2026-12-03T15:44:59+00:00",
+          "http_status": 200,
+          "html_sha256": "186280cc2266c32324d3fb048f6145b32552f024ab884c6d3f45d177fa260c76",
+          "ocr_sha256": "3bc76fa224606ceeb5f9ddf1aef5f1f831edaea68e1244b102caa9fc2aa1ea80",
+          "search_terms_found": []
+        }
+      ]
+    },
+    {
+      "date": "1973-10-19",
+      "url_template": "https://newspaperarchive.com/salt-lake-tribune-oct-19-1973-p-{page}/",
+      "pages": [
+        {
+          "page": 1,
+          "retrieved_utc": "2026-12-03T15:44:59+00:00",
+          "http_status": 200,
+          "html_sha256": "afa326c158928423c704b6034cc611d86007383d6fb4ff36cfe71c68a5cedc27",
+          "ocr_sha256": "f4aaf467806aa79d78e2b706a05611a379cc1f3b9ecc786224cbee70bc21a5dd",
+          "search_terms_found": []
+        },
+        {
+          "page": 2,
+          "retrieved_utc": "2026-12-03T15:44:59+00:00",
+          "http_status": 200,
+          "html_sha256": "41d4a3f10ff5a12bb29aadf8a65f140798732252f88854f27f60009bfbf27e34",
+          "ocr_sha256": "310a8f79da87ac89dbb732849d59a6375251bdfb9175926d2e0425e202068259",
+          "search_terms_found": []
+        },
+        {
+          "page": 3,
+          "retrieved_utc": "2026-12-03T15:44:59+00:00",
+          "http_status": 200,
+          "html_sha256": "c21d7d74c777ddf62eb7ef7527235570b0c81f612ff26bffd47c67a132aaf236",
+          "ocr_sha256": "36cad6aa85b335cf39c530002a79a276a9257f9f207de803044c8f489336e475",
+          "search_terms_found": [
+            "hijacking"
+          ]
+        },
+        {
+          "page": 4,
+          "retrieved_utc": "2026-12-03T15:45:00+00:00",
+          "http_status": 200,
+          "html_sha256": "f2029003f96b543b4fa24da074cbd98692cde3e2cd1e1cfb63437d6046c4fc64",
+          "ocr_sha256": "e2521deb4da557d59f3c2efff84dd144fea37e27abe933e17e8f7aaac1e7c990",
+          "search_terms_found": []
+        },
+        {
+          "page": 5,
+          "retrieved_utc": "2026-12-03T15:45:00+00:00",
+          "http_status": 200,
+          "html_sha256": "6a2431bcb495a28aca5c4339f1a9d737e42d4c72379cbe3ff1e45593ec842d15",
+          "ocr_sha256": "c1d60fd89dee7a5c38c297416b43a686f1e4b34c989e7ae9251e848a64f6ec23",
+          "search_terms_found": []
+        },
+        {
+          "page": 6,
+          "retrieved_utc": "2026-12-03T15:45:00+00:00",
+          "http_status": 200,
+          "html_sha256": "ab467536f7329601f8d1e9f48c11e060816c09b57ee93f596bf6b5b4e02652cf",
+          "ocr_sha256": "2c20307097fef0ba3af83b2c1967bfa85cec35da4fcd31f1bf5bda4f5a1ba478",
+          "search_terms_found": []
+        },
+        {
+          "page": 7,
+          "retrieved_utc": "2026-12-03T15:45:00+00:00",
+          "http_status": 200,
+          "html_sha256": "cd8aaba69da8fed79a7ba3504068e49a432dbd69593dc354c3ad0d5070ee8e0a",
+          "ocr_sha256": "33e4f29948ebff9ffcff57388a1976ad122152a00d15c107b4a34232efb04c0b",
+          "search_terms_found": []
+        },
+        {
+          "page": 8,
+          "retrieved_utc": "2026-12-03T15:45:00+00:00",
+          "http_status": 200,
+          "html_sha256": "0374eaf7d697f066847163c0a0c9a6900cec787ca7c14f269b2eb66c285c169a",
+          "ocr_sha256": "e6e28cdabe859468d52f6938864c19ec8f8ef57af1399bbef1d414223d6ab96d",
+          "search_terms_found": []
+        },
+        {
+          "page": 9,
+          "retrieved_utc": "2026-12-03T15:45:00+00:00",
+          "http_status": 200,
+          "html_sha256": "9eb7799455a63e3c190e70d5b3950d750c37ad397795b09a3cd4a047df7fb710",
+          "ocr_sha256": "1295f46fbc4a3e33b69c8fa83ed556e4f037a749d9ff7d9212d2a16d615b791d",
+          "search_terms_found": []
+        },
+        {
+          "page": 10,
+          "retrieved_utc": "2026-12-03T15:45:00+00:00",
+          "http_status": 200,
+          "html_sha256": "a34b719e9873508b4b2fc30d26f32c14e035c5008244094940333ce5cfc35f12",
+          "ocr_sha256": "6ca13bdd5e450eab076ec7647ebc4f45cd9244126ba7777ce6adb0c8b45329ae",
+          "search_terms_found": []
+        },
+        {
+          "page": 11,
+          "retrieved_utc": "2026-12-03T15:45:01+00:00",
+          "http_status": 200,
+          "html_sha256": "0b3a888c3c47dd8c55f8f77bc9235c66f1144f0e72a23029612eb966faea07f3",
+          "ocr_sha256": "a8d2d8a0191e5141c5c2f717b80ddc59dada84c7fca45fd6f3c1cf577e114098",
+          "search_terms_found": []
+        },
+        {
+          "page": 12,
+          "retrieved_utc": "2026-12-03T15:45:00+00:00",
+          "http_status": 200,
+          "html_sha256": "9670d931cca55b6be8b43a7b85ead3579bd6ec39f1ca022a18d905c76f919365",
+          "ocr_sha256": "8a5564b23038165b7b940afa394c457af5df3499189184d7641bcc9993f78aab",
+          "search_terms_found": []
+        },
+        {
+          "page": 13,
+          "retrieved_utc": "2026-12-03T15:45:01+00:00",
+          "http_status": 200,
+          "html_sha256": "442da65fd81e452fde90b03da911c92390e091d627cc62523d1903b7d3e00c16",
+          "ocr_sha256": "042510212bf2865fc7db29e647bed3616c71e08e56338aebbb6d337ecd9a3708",
+          "search_terms_found": []
+        },
+        {
+          "page": 14,
+          "retrieved_utc": "2026-12-03T15:45:01+00:00",
+          "http_status": 200,
+          "html_sha256": "44d320a5407d0d2acf553344637e3eddf1cfaa986ff7b392de107955704f1a09",
+          "ocr_sha256": "01ce86faf856a0926e9c656a133dbce0c366ac090bbfa322098b7a1fc36d3551",
+          "search_terms_found": []
+        },
+        {
+          "page": 15,
+          "retrieved_utc": "2026-12-03T15:45:01+00:00",
+          "http_status": 200,
+          "html_sha256": "7b0a75795fe69cbf616ffed91bde64b13af24176649f786916ddc301626eb00e",
+          "ocr_sha256": "a4f5db4d2bd8e4419e1cf77c3e8fd98a213b0d8c25bdb60162920e8e90c08443",
+          "search_terms_found": []
+        },
+        {
+          "page": 16,
+          "retrieved_utc": "2026-12-03T15:45:01+00:00",
+          "http_status": 200,
+          "html_sha256": "eb43f606a4d77d09babfa49b09750682d0b3737bf42f32fa71d4f975e3e15e6e",
+          "ocr_sha256": "994378bb06f691a3de5e39a430d4ffb2bee6e06b67aa7bc6c5124e2723be876d",
+          "search_terms_found": []
+        },
+        {
+          "page": 17,
+          "retrieved_utc": "2026-12-03T15:45:01+00:00",
+          "http_status": 200,
+          "html_sha256": "2393d79dd2b97b5d86d53d12a88ce960e5c7128adbbb8cf5484464bf6f36d35f",
+          "ocr_sha256": "dc830b1ca2aa4f9f11ba376246a78adc789ecfc1554d5801c2b4935c702708a9",
+          "search_terms_found": []
+        },
+        {
+          "page": 18,
+          "retrieved_utc": "2026-12-03T15:45:01+00:00",
+          "http_status": 200,
+          "html_sha256": "9501c7e1c58b895c9bc3b6360654d3a8ef565da3fcc6de839861b611dea3f2c7",
+          "ocr_sha256": "857b1335012980ff1c5b902c1d1d502b06c44b96da13c4e7050827454ccca484",
+          "search_terms_found": []
+        },
+        {
+          "page": 19,
+          "retrieved_utc": "2026-12-03T15:45:02+00:00",
+          "http_status": 200,
+          "html_sha256": "8287d8d9c857a7006323ba7900b2cab03eacd7d79772167b049b3c3ad91020ab",
+          "ocr_sha256": "8388f6f7bff3c47d2b4958f961efd6f0dd5a324d39e940b444ca7953e89c7a61",
+          "search_terms_found": []
+        },
+        {
+          "page": 20,
+          "retrieved_utc": "2026-12-03T15:45:02+00:00",
+          "http_status": 200,
+          "html_sha256": "42231b94f06989a64dffdeb5e91c59b2c4f84e7f7693403964a3c2f509e31b93",
+          "ocr_sha256": "53b4b76447d5311b8513f3c5a693d119f9cd8ff2736290bc47c1289d1e59ee3a",
+          "search_terms_found": []
+        },
+        {
+          "page": 21,
+          "retrieved_utc": "2026-12-03T15:45:02+00:00",
+          "http_status": 200,
+          "html_sha256": "dd0cc668e84551e0e2d365c8d25d3b618fbc030f4fe00f9504e532875ec4607d",
+          "ocr_sha256": "e50fb3a083d294924c8be3ee47224b40265b17ae2f8322684bd0097a69749241",
+          "search_terms_found": []
+        },
+        {
+          "page": 22,
+          "retrieved_utc": "2026-12-03T15:45:02+00:00",
+          "http_status": 200,
+          "html_sha256": "63a98d3b804036f35884f70b14a063fc034aaeac5a9b72940b78b7705adb6d59",
+          "ocr_sha256": "864eec17adb747af2bb80b12df6bbef85e13ae3059bc1ab1250787f80176950a",
+          "search_terms_found": []
+        },
+        {
+          "page": 23,
+          "retrieved_utc": "2026-12-03T15:45:02+00:00",
+          "http_status": 200,
+          "html_sha256": "1ad0bed71ebe424b9d26c965b204dd7c326649c1b6c33645b305f5d5ca03b59a",
+          "ocr_sha256": "840ed447439feed59c8c59c9a69c1fa3baad7ea4d588accd0484109e2bea8af2",
+          "search_terms_found": []
+        },
+        {
+          "page": 24,
+          "retrieved_utc": "2026-12-03T15:45:02+00:00",
+          "http_status": 200,
+          "html_sha256": "4200efed11f06dcc0166c252f758169f726107d12764955ffcf782c38130792b",
+          "ocr_sha256": "7e4fa6ca923c3868aee0993f72579a19fbee3c140da91d9ecf0e2e7e60967cb6",
+          "search_terms_found": [
+            "hijackers"
+          ]
+        },
+        {
+          "page": 25,
+          "retrieved_utc": "2026-12-03T15:45:02+00:00",
+          "http_status": 200,
+          "html_sha256": "12606758ae8b65c2722364536843d05b5ce11c9b6f0962ff3a92af415dcd76a4",
+          "ocr_sha256": "130eb02522e5d7d2a845a9c033f38f427dd6c00fa464363a0887706ad28d47d2",
+          "search_terms_found": []
+        },
+        {
+          "page": 26,
+          "retrieved_utc": "2026-12-03T15:45:03+00:00",
+          "http_status": 200,
+          "html_sha256": "ab733f4782188616bcc275e08e3f6c03cd0948f8c92207efc6557d4953959efb",
+          "ocr_sha256": "1a35dc15dd4142180800a796dd8519f0b5dc7e4ace20d53b429624d5aeb13586",
+          "search_terms_found": []
+        },
+        {
+          "page": 27,
+          "retrieved_utc": "2026-12-03T15:45:03+00:00",
+          "http_status": 200,
+          "html_sha256": "d002dd8ca05de18a398475457a19cf5bd97e510e8f2dceee32bd821102d29423",
+          "ocr_sha256": "f9dd180b8adbfd16a269f6c7e04ed5d838e15a31e182e107d6c429f35a69dd5f",
+          "search_terms_found": []
+        },
+        {
+          "page": 28,
+          "retrieved_utc": "2026-12-03T15:45:03+00:00",
+          "http_status": 200,
+          "html_sha256": "d0c91a9ebfec2e9f629f91af5b70802b3214ff2ede3ad383767da4c86f927f67",
+          "ocr_sha256": "72fcdef8cbb52dc6b1877eb72f809e33fd84c0699154d050f20c97dd638d9918",
+          "search_terms_found": []
+        },
+        {
+          "page": 29,
+          "retrieved_utc": "2026-12-03T15:45:03+00:00",
+          "http_status": 200,
+          "html_sha256": "34b34b799308c0bf04d9fa4a7d3aed330b8322d0bed34fb960a78b2a666c0fe6",
+          "ocr_sha256": "898cbe6eb2c13f0517b62413fa02ad6b382263c39964f0b09c3bedfd53a7420c",
+          "search_terms_found": []
+        },
+        {
+          "page": 30,
+          "retrieved_utc": "2026-12-03T15:45:03+00:00",
+          "http_status": 200,
+          "html_sha256": "7cb2d0697f41170bde3d7902b23ac0b32faf21a79790d7e61996397b995323d7",
+          "ocr_sha256": "1d392548497a8b6392f13884544932539f4a89b2f5bab46318b9d7628d022d67",
+          "search_terms_found": []
+        },
+        {
+          "page": 31,
+          "retrieved_utc": "2026-12-03T15:45:03+00:00",
+          "http_status": 200,
+          "html_sha256": "240b19be4de0c51e749a3c7c975ead883ec121b8bb8a9b1a42b83fd06b8da0df",
+          "ocr_sha256": "7c0d9ff8d74c1c6f964b9f11b4cb48dc9ec604d4c3aaacb37ae39e5f4aeffd56",
+          "search_terms_found": []
+        },
+        {
+          "page": 32,
+          "retrieved_utc": "2026-12-03T15:45:03+00:00",
+          "http_status": 200,
+          "html_sha256": "adf6871d6fe28b6a993593f406d0e154175377330070646915dbc47927bdaaef",
+          "ocr_sha256": "7dd60317ebd76073603514c42616d9c9b27d93cdf633b13d2e1ac13c3b6c7192",
+          "search_terms_found": []
+        },
+        {
+          "page": 33,
+          "retrieved_utc": "2026-12-03T15:45:03+00:00",
+          "http_status": 200,
+          "html_sha256": "4d7102a673ac69068339e11e93216fe6035e685949f1a7087a989959a42860ee",
+          "ocr_sha256": "457a225b71b77eca45d0dbf29cb8097bea4574061cc4a8cdaad86e4a80a6734b",
+          "search_terms_found": []
+        },
+        {
+          "page": 34,
+          "retrieved_utc": "2026-12-03T15:45:04+00:00",
+          "http_status": 200,
+          "html_sha256": "796da76c08b61bf1ff8627ded341aeea032c980ee6c3219d911009c52d9ef17b",
+          "ocr_sha256": "aa52cacc1800e7845c5f9ddcf79c8340e1a4bb522cdb82f44202ee6994b2075d",
+          "search_terms_found": []
+        },
+        {
+          "page": 35,
+          "retrieved_utc": "2026-12-03T15:45:04+00:00",
+          "http_status": 200,
+          "html_sha256": "a44b083f8838e51c40fd0b0281fd87742a8e719e2dc98b1d4a65569f27a0bf56",
+          "ocr_sha256": "149f3229a234128c01585d2f0af7ddb28a201103bbaf4f0456fe27a4a80c2043",
+          "search_terms_found": []
+        },
+        {
+          "page": 36,
+          "retrieved_utc": "2026-12-03T15:45:04+00:00",
+          "http_status": 200,
+          "html_sha256": "f6abda766ba5a25b0526313e2101d04cf5f8806d5354f7e4a7e1070fb77408fc",
+          "ocr_sha256": "a90e69ed495881ed6fbefa686e98cde3833a81e9796c9052e7b6cb5e4453e324",
+          "search_terms_found": []
+        },
+        {
+          "page": 37,
+          "retrieved_utc": "2026-12-03T15:45:04+00:00",
+          "http_status": 200,
+          "html_sha256": "b20fea70410bc6dfa41937792cae0bffa2c101b017e4eebed6bfa5c72414d58f",
+          "ocr_sha256": "71aa838d5e29b60846af8107194c5c4670fd92f42407e90fdd79a8be9968ef7a",
+          "search_terms_found": []
+        },
+        {
+          "page": 38,
+          "retrieved_utc": "2026-12-03T15:45:04+00:00",
+          "http_status": 200,
+          "html_sha256": "d9f5a026587537fdf54095ff39cac179d7910a8e54cdc077b1a763dd5ebb8451",
+          "ocr_sha256": "2eff69e3965bc2ac8de21c344d9e826da9c618b81622335fb5581451efb71646",
+          "search_terms_found": []
+        },
+        {
+          "page": 39,
+          "retrieved_utc": "2026-12-03T15:45:04+00:00",
+          "http_status": 200,
+          "html_sha256": "bed04ae0cfdfb30d28f49e84bbb79ff110e06bf3ac357ddd37c7ebeb3cb40574",
+          "ocr_sha256": "c4f9e7847edd316141d1cee4f63f806bdcdfbfa6d7ef90926bd7e062907033c9",
+          "search_terms_found": []
+        },
+        {
+          "page": 40,
+          "retrieved_utc": "2026-12-03T15:45:04+00:00",
+          "http_status": 200,
+          "html_sha256": "07fc50949313dc0bbec4eaab31042c167135980dba4a386844eb1aa7a59d0354",
+          "ocr_sha256": "895346844b489dba3c79ba279c797e7fcca18a825c37ac333d1774d7883d0a89",
+          "search_terms_found": []
+        },
+        {
+          "page": 41,
+          "retrieved_utc": "2026-12-03T15:45:05+00:00",
+          "http_status": 200,
+          "html_sha256": "e678753eb726fbbd86c959b4ec7dc071fa51ef230256c4784802d13839bbd940",
+          "ocr_sha256": "6624e2f9eacb50722152e9a927157b0375d34aa95417dee4f178ebf5a6f903b6",
+          "search_terms_found": []
+        },
+        {
+          "page": 42,
+          "retrieved_utc": "2026-12-03T15:45:05+00:00",
+          "http_status": 200,
+          "html_sha256": "dd99feafdd7ef81f2682439380c917478236b06c259ebb66c2339846bb4b89ff",
+          "ocr_sha256": "cb145e403673ff59006cc04ac13c5459d9fed7610662ee087e2b17c81bcc0311",
+          "search_terms_found": []
+        },
+        {
+          "page": 43,
+          "retrieved_utc": "2026-12-03T15:45:05+00:00",
+          "http_status": 200,
+          "html_sha256": "f7668dc3d4332d583a084c545d0101851543869393139e8e73f03d46cf81c4af",
+          "ocr_sha256": "640315a2bab1d9fe3ca7698ce4330590b12dec24b026dc6603d68c144652e31c",
+          "search_terms_found": []
+        },
+        {
+          "page": 44,
+          "retrieved_utc": "2026-12-03T15:45:05+00:00",
+          "http_status": 200,
+          "html_sha256": "0317a51f51624ff3367862cabb45edc3f23ce98ccbf2dac5d12bc87070cf425d",
+          "ocr_sha256": "978ddf72aa2bbf20dffb20cc2edd5c1094b4b92bab2ebaa0cee3aef0a8644527",
+          "search_terms_found": []
+        }
+      ]
+    }
+  ],
+  "october_result": "No hit in the surveyed pages supplied the order, terms of disposition, item or recipient. Some October 19 hits describe an unrelated hijacking in France.",
+  "additional_dated_ocr": [
+    {
+      "page_url_template": "https://newspaperarchive.com/ogden-standard-examiner-apr-10-1972-p-{page}/",
+      "pages_with_ocr": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "redirected_or_no_ocr": []
+    },
+    {
+      "page_url_template": "https://newspaperarchive.com/ogden-standard-examiner-apr-11-1972-p-{page}/",
+      "pages_with_ocr": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "redirected_or_no_ocr": []
+    },
+    {
+      "page_url_template": "https://newspaperarchive.com/ogden-standard-examiner-may-22-1973-p-{page}/",
+      "pages_with_ocr": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "redirected_or_no_ocr": []
+    },
+    {
+      "page_url_template": "https://newspaperarchive.com/salt-lake-tribune-apr-10-1972-p-{page}/",
+      "pages_with_ocr": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "redirected_or_no_ocr": []
+    },
+    {
+      "page_url_template": "https://newspaperarchive.com/salt-lake-tribune-apr-11-1972-p-{page}/",
+      "pages_with_ocr": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "redirected_or_no_ocr": []
+    },
+    {
+      "page_url_template": "https://newspaperarchive.com/salt-lake-tribune-jun-28-1972-p-{page}/",
+      "pages_with_ocr": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "redirected_or_no_ocr": []
+    },
+    {
+      "page_url_template": "https://newspaperarchive.com/salt-lake-tribune-jun-29-1972-p-{page}/",
+      "pages_with_ocr": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "redirected_or_no_ocr": []
+    },
+    {
+      "page_url_template": "https://newspaperarchive.com/salt-lake-tribune-jun-30-1972-p-{page}/",
+      "pages_with_ocr": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "redirected_or_no_ocr": []
+    }
+  ],
+  "ogden_may_result": "May 22 p. 13 Patterson hits concern traffic; p. 22 is a classified address; p. 24 concerns parachute support. No civil order or property identifier was located.",
+  "vault_transcript_search": [
+    {
+      "query": "\"blue and white\" \"mccoy\"",
+      "url": "https://cooper.theunsolved.net/api/search?q=%22blue+and+white%22+%22mccoy%22&limit=100",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22blue+and+white%22+%22mccoy%22&limit=100",
+      "retrieved_utc": "2026-12-03T15:54:19+00:00",
+      "http_status": 200,
+      "bytes": 182,
+      "sha256": "2f8f297344e90482396b17a8cdf776d6eeb5755d74d583c69a7927989c627695",
+      "document_count": 0,
+      "page_hits": 0,
+      "document_keys": []
+    },
+    {
+      "query": "\"borrowed\" \"mccoy\" \"parachute\"",
+      "url": "https://cooper.theunsolved.net/api/search?q=%22borrowed%22+%22mccoy%22+%22parachute%22&limit=100",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22borrowed%22+%22mccoy%22+%22parachute%22&limit=100",
+      "retrieved_utc": "2026-12-03T15:54:19+00:00",
+      "http_status": 200,
+      "bytes": 198,
+      "sha256": "4a90f005af692f4c8d922d51365b6fc70a6f6d3de8d4e7025d17c8d80e1b5558",
+      "document_count": 0,
+      "page_hits": 0,
+      "document_keys": []
+    },
+    {
+      "query": "\"snyder\" \"mccoy\"",
+      "url": "https://cooper.theunsolved.net/api/search?q=%22snyder%22+%22mccoy%22&limit=100",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22snyder%22+%22mccoy%22&limit=100",
+      "retrieved_utc": "2026-12-03T15:54:19+00:00",
+      "http_status": 200,
+      "bytes": 166,
+      "sha256": "1f3f2e4eb3d4c15599d21db29fc5c638e55d7b38dd84066e802f7febcc23cd19",
+      "document_count": 0,
+      "page_hits": 0,
+      "document_keys": []
+    },
+    {
+      "query": "\"snider\" \"mccoy\"",
+      "url": "https://cooper.theunsolved.net/api/search?q=%22snider%22+%22mccoy%22&limit=100",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22snider%22+%22mccoy%22&limit=100",
+      "retrieved_utc": "2026-12-03T15:54:19+00:00",
+      "http_status": 200,
+      "bytes": 166,
+      "sha256": "1366b454d27029b7b8fdcfc53fdb500d4d3de3d2a8ca9e22c826688b80f143c8",
+      "document_count": 0,
+      "page_hits": 0,
+      "document_keys": []
+    },
+    {
+      "query": "\"patterson\" \"parachute\" \"mccoy\"",
+      "url": "https://cooper.theunsolved.net/api/search?q=%22patterson%22+%22parachute%22+%22mccoy%22&limit=100",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22patterson%22+%22parachute%22+%22mccoy%22&limit=100",
+      "retrieved_utc": "2026-12-03T15:54:19+00:00",
+      "http_status": 200,
+      "bytes": 1673,
+      "sha256": "1575e98699237d98b4306ae23ea7def60950950ec744e00c2a2044c365f2ad13",
+      "document_count": 1,
+      "page_hits": 1,
+      "document_keys": [
+        "Cooper-Part-110:492-493"
+      ]
+    },
+    {
+      "query": "\"security parachute\" \"black\"",
+      "url": "https://cooper.theunsolved.net/api/search?q=%22security+parachute%22+%22black%22&limit=100",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22security+parachute%22+%22black%22&limit=100",
+      "retrieved_utc": "2026-12-03T15:54:19+00:00",
+      "http_status": 200,
+      "bytes": 190,
+      "sha256": "31ee9205666dd44e838ed7e10ce3fdd1f0d9e88cd0a87c0d0831f35745e1100b",
+      "document_count": 0,
+      "page_hits": 0,
+      "document_keys": []
+    },
+    {
+      "query": "\"parachute harness\" \"mccoy\"",
+      "url": "https://cooper.theunsolved.net/api/search?q=%22parachute+harness%22+%22mccoy%22&limit=100",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22parachute+harness%22+%22mccoy%22&limit=100",
+      "retrieved_utc": "2026-12-03T15:54:19+00:00",
+      "http_status": 200,
+      "bytes": 188,
+      "sha256": "aeb68de167f706d1c68b6ebd5df51b4aa9dbb16f917e17f6c122195d53d4a75d",
+      "document_count": 0,
+      "page_hits": 0,
+      "document_keys": []
+    },
+    {
+      "query": "\"search warrant\" \"san leandro\"",
+      "url": "https://cooper.theunsolved.net/api/search?q=%22search+warrant%22+%22san+leandro%22&limit=100",
+      "final_url": "https://cooper.theunsolved.net/api/search?q=%22search+warrant%22+%22san+leandro%22&limit=100",
+      "retrieved_utc": "2026-12-03T15:54:19+00:00",
+      "http_status": 200,
+      "bytes": 194,
+      "sha256": "7f6b6709f17020d1a31f72f211701ff8460b07db486f5cf2362a27e71d0d3600",
+      "document_count": 0,
+      "page_hits": 0,
+      "document_keys": []
+    }
+  ],
+  "vault_limit": "Machine-transcribed and indexed pages are a discovery aid. The Patterson query returns the April 19 teletype already in Audit 010. Same-page word searches can miss relevant scans and do not cover the entire Utah criminal case.",
+  "other_routes": [
+    {
+      "url": "https://newspapers.lib.utah.edu/search?facet_paper=%22Salt+Lake+Tribune%22",
+      "final_url": "https://newspapers.lib.utah.edu/search?facet_paper=%22Salt+Lake+Tribune%22",
+      "retrieved_utc": "2026-12-03T15:57:47+00:00",
+      "http_status": 418,
+      "bytes": 2813,
+      "sha256": "92c00ddffef5a5131773450fcef75b35d09fcaf48992185de4a8f393782ab64e",
+      "outcome": "HTTP 418 at the Utah Digital Newspapers collection; content unavailable on this request."
+    },
+    {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Salt+Lake+Tribune%22%29+AND+date%3A%5B1972-04-01+TO+1972-04-30%5D&output=json&rows=10&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+      "final_url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Salt+Lake+Tribune%22%29+AND+date%3A%5B1972-04-01+TO+1972-04-30%5D&output=json&rows=10&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+      "retrieved_utc": "2026-12-03T15:57:48+00:00",
+      "http_status": 200,
+      "bytes": 356,
+      "sha256": "de49f6631cc58e1e3fb268168ebfcfcdc981b62713cc0d5a5670d5475dd6c022",
+      "outcome": "Internet Archive title and date query for the Tribune in April 1972 returned 0 metadata records."
+    },
+    {
+      "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28%22Daily+Herald%22%29+OR+title%3A%28%22Deseret+News%22%29%29+AND+%28date%3A1972-04-11+OR+date%3A1973-10-18%29&output=json&rows=10&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+      "final_url": "https://archive.org/advancedsearch.php?q=%28title%3A%28%22Daily+Herald%22%29+OR+title%3A%28%22Deseret+News%22%29%29+AND+%28date%3A1972-04-11+OR+date%3A1973-10-18%29&output=json&rows=10&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+      "retrieved_utc": "2026-12-03T15:57:48+00:00",
+      "http_status": 200,
+      "bytes": 844,
+      "sha256": "64b4ac69f07a9cc132af87a85f51cf010b80d867d54d8d81fc68d0441a31d040",
+      "outcome": "Two date and title hits were the Arlington Heights Daily Herald of Illinois."
+    },
+    {
+      "url": "https://newspaperarchive.com/provo-daily-herald-apr-11-1972-p-1/",
+      "final_url": "https://newspaperarchive.com/",
+      "retrieved_utc": "2026-12-03T15:58:03+00:00",
+      "http_status": 200,
+      "bytes": 121027,
+      "sha256": "945b47f33f4f90b0568e8cf100fecf97cc9c12d2645b2f5781602844a5c31502",
+      "outcome": "Redirected to NewspaperArchive homepage."
+    },
+    {
+      "url": "https://newspaperarchive.com/provo-herald-apr-11-1972-p-1/",
+      "final_url": "https://newspaperarchive.com/search/location/us/ut/provo/provo-herald/",
+      "retrieved_utc": "2026-12-03T15:58:03+00:00",
+      "http_status": 200,
+      "bytes": 127680,
+      "sha256": "6beabeeda4c3fcff557e92e287167f929c4a608882b38f3cf94a95ec92e54045",
+      "outcome": "Redirected to a title page, not the dated issue."
+    },
+    {
+      "url": "https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=19720411&printsec=frontpage&hl=en",
+      "final_url": "https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=19720411&printsec=frontpage&hl=en",
+      "retrieved_utc": "2026-12-03T15:56:35+00:00",
+      "http_status": 200,
+      "bytes": 18833,
+      "sha256": "5916b9dbec6cc3724f78095bc1816231883eafe646113869bb5fd4efae9221fc",
+      "outcome": "The returned April 11 issue is the Pittsburgh Post-Gazette. Excluded."
+    },
+    {
+      "url": "https://news.google.com/newspapers?nid=Aul-kAQHnToC&dat=19720410&printsec=frontpage&hl=en",
+      "final_url": "https://news.google.com/newspapers?nid=Aul-kAQHnToC&dat=19720410&printsec=frontpage&hl=en",
+      "retrieved_utc": "2026-12-03T15:58:03+00:00",
+      "http_status": 200,
+      "bytes": 17578,
+      "sha256": "9d6b72c0848ebe2cd9c7e42938000ad7306e3740c3bc8cb41d156173867f6226",
+      "outcome": "Correct April 10 Deseret News issue. The specific public scan for p. 2A is locked separately."
+    },
+    {
+      "url": "https://news.google.com/newspapers?nid=Aul-kAQHnToC&dat=19720411&printsec=frontpage&hl=en",
+      "final_url": "https://news.google.com/newspapers?nid=Aul-kAQHnToC&dat=19720411&printsec=frontpage&hl=en",
+      "retrieved_utc": "2026-12-03T15:55:41+00:00",
+      "http_status": 200,
+      "bytes": 17899,
+      "sha256": "4fbb9cb63188e16678d5ffac4a2b9b3e155fb5ec62f55790a9c715df942a6b52",
+      "outcome": "April 11 Deseret News, 20 low-resolution scan overviews. Their machine OCR was poor. No negative finding is based on them."
+    },
+    {
+      "url": "https://catalog.archives.gov/proxy/records/search?naId_is=7347445&limit=1",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?naId_is=7347445&limit=1",
+      "retrieved_utc": "2026-12-03T15:47:26+00:00",
+      "http_status": 200,
+      "bytes": 24962,
+      "sha256": "cb1764ffeea8375c5556e569dd31e2ac55b9d686b1a6fcc066002368c7529e7d",
+      "outcome": "NARA Class 157 litigation case files and enclosures, 1946–1988, indexed by DOJ case number. No Patterson file identified."
+    },
+    {
+      "url": "https://catalog.archives.gov/proxy/records/search?naId_is=7452086&limit=1",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?naId_is=7452086&limit=1",
+      "retrieved_utc": "2026-12-03T15:47:25+00:00",
+      "http_status": 200,
+      "bytes": 9332,
+      "sha256": "d7c2926459cf6985c8e652a91cf2a70d46dded0f2fa9734c2b6c173fdf706845",
+      "outcome": "Separate NARA Class 157 enclosures, 1946–1979. No Patterson file identified."
+    },
+    {
+      "url": "https://www.archives.gov/files/records-mgmt/rcs/schedules/departments/department-of-justice/rg-0060/n1-060-08-029_sf115.pdf",
+      "final_url": "https://www.archives.gov/files/records-mgmt/rcs/schedules/departments/department-of-justice/rg-0060/n1-060-08-029_sf115.pdf",
+      "retrieved_utc": "2026-12-03T15:48:25+00:00",
+      "http_status": 200,
+      "bytes": 187323,
+      "sha256": "d21e7aaaa72fd9fb847bbfc84ff4dcf8ace8900b48fdc862c9d1c317d9393fde",
+      "outcome": "DOJ Class 157 schedule concerns federal tort property loss or injury claims. It does not establish classification, retention or destruction of this case."
+    }
+  ],
+  "current_news_queries": [
+    "D.B. Cooper McCoy parachute Gryder FBI December 2026",
+    "Patterson v United States October 1973 Utah parachute closing order",
+    "Snyder / Snider, McCoy, parachute, borrowed, Utah",
+    "Security Parachute Co. San Leandro, McCoy, 1972 harness, search warrant"
+  ],
+  "current_news_result": "Searches returned the previously documented November 29, 2026 KIRO interview, February 22, 2026 return report and the FBI case history. No later public agency identification or itemized voucher was located. No person or agency was contacted.",
+  "logbook_followup": {
+    "queries": [
+      "McCoy logbook Bruchsal Patterson original pages",
+      "Richard McCoy and Larry Patterson logbooks side by side, Alta, 1971 and 1972",
+      "Van Ieperen October Alta first free fall"
+    ],
+    "cnn": {
+      "url": "https://transcripts.cnn.com/show/lcl/date/2024-11-27/segment/01",
+      "final_url": "https://transcripts.cnn.com/show/lcl/date/2024-11-27/segment/01",
+      "retrieved_utc": "2026-12-03T15:47:25+00:00",
+      "http_status": 200,
+      "bytes": 53628,
+      "sha256": "939f21a66c6d5d74863fac8ebc3354cda526494152f3658bd197b16cf4b3ece7",
+      "content_type": "text/html",
+      "result": "November 27, 2024 Laura Coates Live. Gryder claimed eight practice free-fall jumps before Flight 305, a later practice jump before the Utah flight, and that the two logbooks matched. The transcript records his claim and supplies no facing pages."
+    },
+    "published_photo": "See the byte-locked logbook JPEG in sources.json. Row 1 reads 19 Nov 69, Bruchsal, GER. Rows 3 and 4 record Alta in August 1971. Rows 8 and 9 contain PC. The lower note has PC above the borrowing line.",
+    "fbi_april_1972": {
+      "locked_input": "../audit-010/sources.json#inputs.vault110",
+      "url": "https://vault.fbi.gov/D-B-Cooper%20/d.b.-cooper-part-110/at_download/file#page=493",
+      "sha256": "3b0473ccd839c9a6ff5c79463528d8d2e2717f4e1e88b941b1eb9eac9098c5d5",
+      "source_pages": [
+        492,
+        493
+      ],
+      "result": "The Salt Lake City April 19 teletype reports Van Ieperen placed the first free-fall in October 1971 and Alta Parachute Club practice after it. A place name in the log is insufficient to identify the club or the type of jump."
+    },
+    "excluded_search_hit": {
+      "url": "https://cooper.theunsolved.net/parts/Cooper-Part-45/pages/140",
+      "final_url": "https://cooper.theunsolved.net/parts/Cooper-Part-45/pages/140",
+      "retrieved_utc": "2026-12-03T16:13:26+00:00",
+      "http_status": 200,
+      "bytes": 16921,
+      "sha256": "7059f1c97dc3335a5aa54004aa95602d9d8dd03132708f7d119e790dfbc9bc18",
+      "content_type": "text/html; charset=utf-8",
+      "official_scan": "https://vault.fbi.gov/D-B-Cooper%20/D.B.%20Cooper%20Part%2045/at_download/file#page=136",
+      "volume_sha256": "76975069483a19f2f6bda73eaeec61585216b7a5dffc62f185a227ed474cc88b",
+      "result": "A search returned log pages 140 and 141. The original identifying leaf on p. 136 names a different jumper, gives Chico, California, and a 1967 period. Excluded."
+    },
+    "remaining": "No authenticated counterpart log or complete spread tying the loan to a particular numbered jump, serial or exhibit was recovered in these searches."
+  }
+}

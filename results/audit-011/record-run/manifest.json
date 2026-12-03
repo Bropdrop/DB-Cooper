@@ -1,0 +1,41 @@
+{
+  "faa_reading_copy": {
+    "bytes": 83775,
+    "pages": [
+      {
+        "extract_page": 1,
+        "grayscale_144dpi": {
+          "height": 1479,
+          "sha256": "a601afd2694d5c99344ec746816b89f34e0d9792782aa8eacd1a85986c2d684e",
+          "width": 1021
+        },
+        "part": "faa",
+        "source_page": 1
+      },
+      {
+        "extract_page": 2,
+        "grayscale_144dpi": {
+          "height": 1475,
+          "sha256": "70b9986b419f26fe9b1d96b226913236384c6968684b8343e4858b9240d612b2",
+          "width": 1035
+        },
+        "part": "faa",
+        "source_page": 2
+      },
+      {
+        "extract_page": 3,
+        "grayscale_144dpi": {
+          "height": 1461,
+          "sha256": "bb5fa04e77d04106f5dd493d2724762209c5a49e4319fc9eaf9b278ea22752ff",
+          "width": 996
+        },
+        "part": "faa",
+        "source_page": 5
+      }
+    ],
+    "sha256": "beed12152aa60b6a6325f18e5178dd84ea2cc9984cbcdb59b8f3d0528f7093a2"
+  },
+  "press_inventory_sha256": "97b67fab6768d8ff84153671160791507315b8f3030a0fd408131511168f642c",
+  "source_register_sha256": "ac62d23b9696f6f96e7294e25158a441f9e268ea9b72f34653f3c220f4bcc747",
+  "status": "complete"
+}

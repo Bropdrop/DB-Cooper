@@ -1,0 +1,359 @@
+{
+  "checked_utc": "2026-12-03",
+  "baseline_main_commit": "6a28a76cf7904805c54cad00a72e17a96e753862",
+  "public_ocr": {
+    "tribune": {
+      "name": "tribune-19720411-p17.ocr.txt",
+      "title": "Salt Lake Tribune Newspaper Archives, Apr 11, 1972, p. 17",
+      "url": "https://newspaperarchive.com/salt-lake-tribune-apr-11-1972-p-17/",
+      "bytes": 18192,
+      "sha256": "205b91d43b9b9e2e5833386b7a4cf9375f8e5a979a7647d8e3a60b904579d8bd",
+      "normalization": "Parse the public UTF-8 HTML. Select the single span below #collapseOcr, collapse Unicode whitespace to one ASCII space, trim both ends, preserve case and punctuation, encode UTF-8 without a final newline.",
+      "html_observations": [
+        {
+          "url": "https://newspaperarchive.com/salt-lake-tribune-apr-11-1972-p-17/",
+          "final_url": "https://newspaperarchive.com/salt-lake-tribune-apr-11-1972-p-17/",
+          "retrieved_utc": "2026-12-03T15:46:20+00:00",
+          "http_status": 200,
+          "bytes": 112170,
+          "sha256": "66bcda7137a320e6451588dea265ff01d116dcd90ded4f229d8a970694d55447",
+          "content_type": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://newspaperarchive.com/salt-lake-tribune-apr-11-1972-p-17/",
+          "final_url": "https://newspaperarchive.com/salt-lake-tribune-apr-11-1972-p-17/",
+          "retrieved_utc": "2026-12-03T15:55:41+00:00",
+          "http_status": 200,
+          "bytes": 112170,
+          "sha256": "ee370f878a995f1d89ebc3ad91deae97085877bf3055d639759ce0f7c3d8f4de",
+          "content_type": "text/html; charset=utf-8"
+        }
+      ],
+      "passages": [
+        {
+          "item": "harness",
+          "starts_with": "one Black Parachute harness",
+          "ends_before": "one Parachute Blue"
+        },
+        {
+          "item": "parachute",
+          "starts_with": "one Parachute Blue",
+          "ends_before": "one military Canvas"
+        },
+        {
+          "item": "separate bag",
+          "starts_with": "one military Canvas Green bag",
+          "ends_before": " number s460"
+        }
+      ]
+    },
+    "ogden": {
+      "name": "ogden-19720410-p1.ocr.txt",
+      "title": "Ogden Standard Examiner Archives, Apr 10, 1972, p. 1",
+      "url": "https://newspaperarchive.com/ogden-standard-examiner-apr-10-1972-p-1/",
+      "bytes": 15230,
+      "sha256": "e9aa7bb63789be0bef18953cf6146a818ec95e80cc3b7f8f85fe71c964af6799",
+      "normalization": "Parse the public UTF-8 HTML. Select the single span below #collapseOcr, collapse Unicode whitespace to one ASCII space, trim both ends, preserve case and punctuation, encode UTF-8 without a final newline.",
+      "html_observations": [
+        {
+          "url": "https://newspaperarchive.com/ogden-standard-examiner-apr-10-1972-p-1/",
+          "final_url": "https://newspaperarchive.com/ogden-standard-examiner-apr-10-1972-p-1/",
+          "retrieved_utc": "2026-12-03T15:58:41+00:00",
+          "http_status": 200,
+          "bytes": 108894,
+          "sha256": "1bd547df37572e1e8590d37f21cddc8ee00dfa893e5b9e687786d97fdc4bbf6b",
+          "content_type": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://newspaperarchive.com/ogden-standard-examiner-apr-10-1972-p-1/",
+          "final_url": "https://newspaperarchive.com/ogden-standard-examiner-apr-10-1972-p-1/",
+          "retrieved_utc": "2026-12-03T15:59:28+00:00",
+          "http_status": 200,
+          "bytes": 108894,
+          "sha256": "06c0c5cf7786b88284178fd1bdeb393f1cfbaf082e02db030173a832753cfb87",
+          "content_type": "text/html; charset=utf-8"
+        }
+      ],
+      "passages": [
+        {
+          "item": "harness",
+          "starts_with": "a Black Parachute harness.",
+          "ends_before": " No Topper"
+        }
+      ]
+    }
+  },
+  "files": {
+    "faa": {
+      "name": "faa-ac149-2d.pdf",
+      "url": "https://rosap.ntl.bts.gov/view/dot/70147/dot_70147_DS1.pdf",
+      "final_url": "https://rosap.ntl.bts.gov/view/dot/70147/dot_70147_DS1.pdf",
+      "retrieved_utc": "2026-12-03T15:51:54+00:00",
+      "http_status": 200,
+      "bytes": 130205,
+      "sha256": "321c39634a633a6adbf5b549bf5c68f0d3418775bca418d04c6e56e5125165b9",
+      "content_type": "application/pdf",
+      "review": "FAA AC 149-2D, effective July 1, 1968. Cover, rating definitions and Western Region listing. Source PDF pp. 1, 2, 5."
+    },
+    "deseret": {
+      "name": "deseret-19720410-2a-3a.png",
+      "url": "https://news.google.com/newspapers?id=VsdYAAAAIBAJ&sjid=9H0DAAAAIBAJ&pg=544,1979782&img=1&zoom=3&w=3200",
+      "final_url": "https://news.google.com/newspapers?id=VsdYAAAAIBAJ&sjid=9H0DAAAAIBAJ&pg=544,1979782&img=1&zoom=3&w=3200",
+      "retrieved_utc": "2026-12-03T16:00:38+00:00",
+      "http_status": 200,
+      "bytes": 639822,
+      "sha256": "b404724ac927efb5d771565080879371e1f7c0d6f69a3a4581b5c0e0fa079bfe",
+      "content_type": "image/png",
+      "review": "Deseret News, April 10, 1972, printed p. 2A on the left of this public double-page scan. The brief at lower right of 2A reports a blue-and-white parachute and black parachute harness. The scan is legible visually. The brief supplies no harness maker.",
+      "size_pixels": [
+        2500,
+        1946
+      ],
+      "review_window_xyxy": [
+        910,
+        990,
+        1245,
+        1340
+      ],
+      "page_view": "https://news.google.com/newspapers?id=VsdYAAAAIBAJ&sjid=9H0DAAAAIBAJ&pg=544,1979782"
+    },
+    "ap": {
+      "name": "state-news-19720411.pdf",
+      "url": "https://archive.lib.msu.edu/DMC/state_news/1972/state_news_19720411.pdf",
+      "final_url": "https://archive.lib.msu.edu/DMC/state_news/1972/state_news_19720411.pdf",
+      "retrieved_utc": "2026-12-03T15:48:29+00:00",
+      "http_status": 200,
+      "bytes": 65281629,
+      "sha256": "60c5a202ff658f73266a6b345b32185905e0344264907a4def97b35d25878936",
+      "content_type": "application/pdf",
+      "review": "Michigan State University, State News, April 11, 1972, printed and PDF p. 11. Salt Lake City AP report describes a blue-and-white parachute from the search."
+    },
+    "upi": {
+      "name": "times-news-19720411.pdf",
+      "url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF289/PDF/1972_04_11.pdf",
+      "final_url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF289/PDF/1972_04_11.pdf",
+      "retrieved_utc": "2026-12-03T15:51:55+00:00",
+      "http_status": 200,
+      "bytes": 6442735,
+      "sha256": "8df40baf021719af1c32ecf7a66c16263684c5562dfaa0d96ff2905fd3acd92f",
+      "content_type": "application/pdf",
+      "review": "Twin Falls Public Library, Times-News, April 11, 1972, printed and PDF p. 5. Salt Lake City UPI report lists a blue-and-white parachute and a chute harness separately. Its report draws on the same FBI event."
+    },
+    "discovery": {
+      "name": "discovery.jpg",
+      "url": "https://cowboystatedaily.imgix.net/DB-Cooper-MAIN-Dan-finds-rig-in-barn-11.23.24.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "http_status": 200,
+      "final_url": "https://cowboystatedaily.imgix.net/DB-Cooper-MAIN-Dan-finds-rig-in-barn-11.23.24.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "content_type": "image/jpeg",
+      "bytes": 177694,
+      "sha256": "c69443d352acd2ea9f1c1b1d83899325fcbb793b73ebfdfe5c7667c500bfd073",
+      "retrieved_utc": "2026-12-03T02:39:01.243675+00:00",
+      "review": "Discovery still with participant-added or publication overlay. Hardware visible.",
+      "size_pixels": [
+        1600,
+        901
+      ],
+      "publication": "cowboy1"
+    },
+    "annotation": {
+      "name": "annotation.jpg",
+      "url": "https://cowboystatedaily.imgix.net/DB-Cooper-Dan-with-unique-rig-11.23.24.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "http_status": 200,
+      "final_url": "https://cowboystatedaily.imgix.net/DB-Cooper-Dan-with-unique-rig-11.23.24.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "content_type": "image/jpeg",
+      "bytes": 148874,
+      "sha256": "728405b755948feaf627736e06f305ce3e101617edb47fe8240294f8d32cd931",
+      "retrieved_utc": "2026-12-03T02:39:01.244384+00:00",
+      "review": "Yellow overlay names NB-8 and attributes modifications. This is an annotation on the still.",
+      "size_pixels": [
+        1600,
+        900
+      ],
+      "publication": "cowboy1"
+    },
+    "marked-fabric": {
+      "name": "marked-fabric.jpg",
+      "url": "https://cowboystatedaily.imgix.net/DB-Cooper-parachute-1-11.24.24.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "final_url": "https://cowboystatedaily.imgix.net/DB-Cooper-parachute-1-11.24.24.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "retrieved_utc": "2026-12-03T15:52:29+00:00",
+      "http_status": 200,
+      "bytes": 144600,
+      "sha256": "6dee41f9f0c44f13236c908b9f2760c407eac953f78f6bd1f20b56c0915ca4ca",
+      "content_type": "image/jpeg",
+      "review": "Light hand lettering including McCoy on fabric held during the discovery footage. The image does not establish the date or component on which the marking originated.",
+      "size_pixels": [
+        1600,
+        899
+      ],
+      "publication": "cowboy2"
+    },
+    "equipment": {
+      "name": "equipment.jpg",
+      "url": "https://cowboystatedaily.imgix.net/DB-Cooper-parachute-2-11.24.24.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "final_url": "https://cowboystatedaily.imgix.net/DB-Cooper-parachute-2-11.24.24.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "retrieved_utc": "2026-12-03T15:52:29+00:00",
+      "http_status": 200,
+      "bytes": 147161,
+      "sha256": "4b328e61dc8762107124cf690966eb26f30eaa2e643d2d24b196b559c26f400e",
+      "content_type": "image/jpeg",
+      "review": "Two people examining equipment. Fabric and cords visible.",
+      "size_pixels": [
+        1600,
+        900
+      ],
+      "publication": "cowboy2"
+    },
+    "worn-2024": {
+      "name": "worn-2024.jpg",
+      "url": "https://cowboystatedaily.imgix.net/DB-Cooper-Laura-Savino-with-rig-11.23.24.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "final_url": "https://cowboystatedaily.imgix.net/DB-Cooper-Laura-Savino-with-rig-11.23.24.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "retrieved_utc": "2026-12-03T15:52:29+00:00",
+      "http_status": 200,
+      "bytes": 159881,
+      "sha256": "ec98fec3bc8ec7a3028286d7e923cc167acde34734b78199802c1086ab6553dd",
+      "content_type": "image/jpeg",
+      "review": "Published photograph captioned as Laura Savino wearing the rig. Visible yellow webbing marks and fittings.",
+      "size_pixels": [
+        1600,
+        900
+      ],
+      "publication": "cowboy2"
+    },
+    "worn-2026": {
+      "name": "worn-2026.jpg",
+      "url": "https://cowboystatedaily.imgix.net/D.B.-Cooper-dan-and-chante-2.22.26.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "final_url": "https://cowboystatedaily.imgix.net/D.B.-Cooper-dan-and-chante-2.22.26.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "retrieved_utc": "2026-12-03T15:52:29+00:00",
+      "http_status": 200,
+      "bytes": 120574,
+      "sha256": "5d8397650a2d6b2f6f17b44c39d2a79716011d62edcf7fc609185f4a9fb81ac8",
+      "content_type": "image/jpeg",
+      "review": "Published photograph captioned as Chanté McCoy wearing the rig at a January 2026 event. Visible webbing and hardware.",
+      "size_pixels": [
+        1600,
+        899
+      ],
+      "publication": "cowboy4"
+    },
+    "stitching": {
+      "name": "stitching.jpg",
+      "url": "https://cowboystatedaily.imgix.net/D.B.-Cooper-Rig-mod-MixCollage-22-Feb-2026-04-40-AM-6122-2.22.26.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "final_url": "https://cowboystatedaily.imgix.net/D.B.-Cooper-Rig-mod-MixCollage-22-Feb-2026-04-40-AM-6122-2.22.26.jpg?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "retrieved_utc": "2026-12-03T15:52:29+00:00",
+      "http_status": 200,
+      "bytes": 250076,
+      "sha256": "2af4c3e3f5c5c1441fb7e93bc454952aa7ebec88074740ae417ffbb35ebd7566",
+      "content_type": "image/jpeg",
+      "review": "Two close-ups published in the February 2026 report. Stitching, webbing, incomplete markings and hardware are visible.",
+      "size_pixels": [
+        1600,
+        900
+      ],
+      "publication": "cowboy4"
+    },
+    "logbook": {
+      "name": "logbook.jpg",
+      "url": "https://cowboystatedaily.imgix.net/DB-Cooper-McCoy-Jump-log-11.23.24.JPG?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "final_url": "https://cowboystatedaily.imgix.net/DB-Cooper-McCoy-Jump-log-11.23.24.JPG?ixlib=js-3.8.0&q=75&auto=format%2Ccompress",
+      "retrieved_utc": "2026-12-03T15:52:29+00:00",
+      "http_status": 200,
+      "bytes": 319510,
+      "sha256": "c5c2575e04b9ca46c94a85ff9c42731d602ca728bfb1735e5b999ae320c87c43",
+      "content_type": "image/jpeg",
+      "review": "Photo caption attributes the logbook to Richard McCoy II. Nine filled rows, row 10 empty, printed main/reserve parachute columns, and remarks beneath them. PC in the main column in rows 8 and 9. Separate lower note appears to read Borrowed PC from Snyder, with PC inserted above the line. The note has no legible jump number or item serial.",
+      "size_pixels": [
+        1600,
+        900
+      ],
+      "remarks_window_xyxy": [
+        53,
+        690,
+        1483,
+        900
+      ],
+      "license_or_signature_column": "A name appears in the signature column; no independent handwriting or ink examination.",
+      "publication": "cowboy2"
+    }
+  },
+  "reading_pages": [
+    {
+      "part": "faa",
+      "page": 1
+    },
+    {
+      "part": "faa",
+      "page": 2
+    },
+    {
+      "part": "faa",
+      "page": 5
+    }
+  ],
+  "context_sources": {
+    "cowboy1": {
+      "url": "https://cowboystatedaily.com/2024/11/23/who-is-d-b-cooper-new-evidence-may-crack-one-of-americas-greatest-mysteries/",
+      "http_status": 200,
+      "final_url": "https://cowboystatedaily.com/2024/11/23/who-is-d-b-cooper-new-evidence-may-crack-one-of-americas-greatest-mysteries/",
+      "content_type": "text/html",
+      "bytes": 213941,
+      "sha256": "2da79d4b651d8603d06452bfc457947c178f76d87eed6fba06619fe70d19bf1e",
+      "retrieved_utc": "2026-12-03T02:33:52.393810+00:00"
+    },
+    "cowboy2": {
+      "url": "https://cowboystatedaily.com/2024/11/24/who-is-d-b-cooper-the-bombshell-discovery-that-could-solve-infamous-hijacking/",
+      "http_status": 200,
+      "final_url": "https://cowboystatedaily.com/2024/11/24/who-is-d-b-cooper-the-bombshell-discovery-that-could-solve-infamous-hijacking/",
+      "content_type": "text/html",
+      "bytes": 199684,
+      "sha256": "0cff03b1127a586ede5aab2db0bc38762a99352542446dfb1969a33237733d94",
+      "retrieved_utc": "2026-12-03T02:33:52.394187+00:00"
+    },
+    "cowboy4": {
+      "url": "https://cowboystatedaily.com/2026/02/22/fbis-one-in-a-billion-parachute-returns-and-revives-d-b-cooper-mystery/",
+      "http_status": 200,
+      "final_url": "https://cowboystatedaily.com/2026/02/22/fbis-one-in-a-billion-parachute-returns-and-revives-d-b-cooper-mystery/",
+      "content_type": "text/html",
+      "bytes": 279222,
+      "sha256": "8f7a57f567f4a042758cfb58e4680fd662bc80e97a88a96be5703aecc4f75063",
+      "retrieved_utc": "2026-12-03T02:33:52.395132+00:00"
+    },
+    "fbi-current": {
+      "url": "https://www.fbi.gov/history/cases-and-criminals/db-cooper-hijacking",
+      "final_url": "https://www.fbi.gov/history/cases-and-criminals/db-cooper-hijacking",
+      "retrieved_utc": "2026-12-03T15:55:41+00:00",
+      "http_status": 200,
+      "bytes": 52030,
+      "sha256": "de7d489d8d5e7fa5a23303ec8dae27c1ad4869931c868eb6505ddbf6f47ee056",
+      "content_type": "text/html;charset=utf-8"
+    },
+    "kiro-current": {
+      "url": "https://mynorthwest.com/jake-and-spike/d-b-cooper-highjacking/4305224",
+      "final_url": "https://mynorthwest.com/jake-and-spike/d-b-cooper-highjacking/4305224",
+      "retrieved_utc": "2026-12-03T15:55:41+00:00",
+      "http_status": 200,
+      "bytes": 112595,
+      "sha256": "0b4b908c64c0ce9cba41d7d8a004dceac91ae754399520c95e6f864975feff30",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    "civil157": {
+      "url": "https://catalog.archives.gov/proxy/records/search?naId_is=7347445&limit=1",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?naId_is=7347445&limit=1",
+      "retrieved_utc": "2026-12-03T15:47:26+00:00",
+      "http_status": 200,
+      "bytes": 24962,
+      "sha256": "cb1764ffeea8375c5556e569dd31e2ac55b9d686b1a6fcc066002368c7529e7d",
+      "content_type": "application/json; charset=utf-8"
+    },
+    "exhibits157": {
+      "url": "https://catalog.archives.gov/proxy/records/search?naId_is=7452086&limit=1",
+      "final_url": "https://catalog.archives.gov/proxy/records/search?naId_is=7452086&limit=1",
+      "retrieved_utc": "2026-12-03T15:47:25+00:00",
+      "http_status": 200,
+      "bytes": 9332,
+      "sha256": "d7c2926459cf6985c8e652a91cf2a70d46dded0f2fa9734c2b6c173fdf706845",
+      "content_type": "application/json; charset=utf-8"
+    }
+  },
+  "coordinate_convention": "Photo and scan windows use pixel edges [left, top, right, bottom] from the unrotated top-left corner of the fetched image; right and bottom are exclusive.",
+  "scope": "Wrapper hashes document individual HTTP responses. The OCR content and each file have separate reproducible locks. Press photographs, newspaper scans and the full newspaper OCR stay in the local replay cache. Only the FAA reading copy and short inventory passages are republished. Descriptions of the photographs are visual readings."
+}

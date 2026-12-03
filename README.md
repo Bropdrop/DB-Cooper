@@ -2,7 +2,11 @@
 
 An independent investigation of the published particle data from D. B. Cooper's tie. The project preserves source evidence, reproduces table-level findings, and develops tests that can distinguish competing material explanations.
 
-**Current milestone — Audit 010 finds a lawsuit over a parachute Patterson said he lent McCoy.**
+**Current milestone — Audit 011 finds a manufacturer for the harness seized at McCoy’s home.**
+
+In April 1972 the *Salt Lake Tribune* named **Security Parachute Co. of San Leandro** as the maker of a **black harness** in the FBI’s Utah home-search inventory. A same-week *Deseret News* scan lists a black harness and a separate blue-and-white parachute. A published logbook photograph also contains a borrowing note that appears to name Snyder. No serial connects the note, Patterson’s claim, the Utah exhibits, the North Carolina find or the missing 1971 equipment. The Utah warrant return, exhibit tags and modern harness label now have a specific maker to check. [Audit 011](docs/AUDIT-011.md) · [Inventory extracts](results/audit-011/record-run/press-inventory.json) · [Source checks and replay](results/audit-011/VALIDATION.md)
+
+**Audit 010 finds a lawsuit over a parachute Patterson said he lent McCoy.**
 
 On May 22, 1973, the *Salt Lake Tribune* reported Larry Patterson’s claim that the FBI damaged a parachute he had lent Richard McCoy. Utah civil case **73-151**, office **2**, was filed May 7 and closed October 17. The court data give no disposition. The complaint, the reported September 1972 administrative claim and the closing order could identify the gear and its last documented custodian. A separate original criminal filing names McCoy in **72-33**. A component shared with the North Carolina find or missing Flight 305 gear remains unverified. [Audit 010 and unsent request](docs/AUDIT-010.md) · [Court extracts](results/audit-010/record-run/court-records.json) · [Verification](results/audit-010/VALIDATION.md)
 
@@ -83,6 +87,8 @@ See [Audit 004](docs/AUDIT-004.md), the [complete candidate dossier](results/aud
 | [`results/audit-009/`](results/audit-009/) | Court data, original docket image, nine source pages, archive search and validation |
 | [`docs/AUDIT-010.md`](docs/AUDIT-010.md) | Patterson’s parachute claim, McCoy’s named criminal filing and the records needed to identify the gear |
 | [`results/audit-010/`](results/audit-010/) | Federal court records, historical field definitions, FBI teletype, press sources and verification |
+| [`docs/AUDIT-011.md`](docs/AUDIT-011.md) | Utah harness manufacturer, photograph of the logbook, component comparisons and unsent records request |
+| [`results/audit-011/`](results/audit-011/) | Newspaper passages, FAA loft directory, photographic sources, search coverage and verification |
 | [`docs/RESEARCH-LOG.md`](docs/RESEARCH-LOG.md) | Completed work and next evidence milestone |
 
 ## Reproduce the analysis
@@ -255,6 +261,17 @@ diff -r results/audit-010/record-run runs/records-010
 ```
 
 The [Audit 010 verification record](results/audit-010/VALIDATION.md) identifies the exact court rows, gives an independent extraction and records the limits of the newspaper OCR.
+
+### Audit 011 harness inventory
+
+Use the Audit 009 PDF dependencies and the repository requirements. A new cache downloads approximately 74 MB of FAA, newspaper and photographic sources. The two public newspaper OCR fields are verified separately from the changing HTML around them.
+
+```bash
+PYTHONPATH=src python research/audit011_harness.py --cache runs/harness-011 --output runs/records-011
+diff -r results/audit-011/record-run runs/records-011
+```
+
+The [verification record](results/audit-011/VALIDATION.md) locates the printed inventory and borrowing note inside their original published images.
 
 ## Interpretation rules
 

@@ -1,0 +1,30 @@
+{
+  "ogden": [
+    {
+      "end_character_exclusive": 8813,
+      "item": "harness",
+      "start_character": 8787,
+      "text": "a Black Parachute harness."
+    }
+  ],
+  "tribune": [
+    {
+      "end_character_exclusive": 11928,
+      "item": "harness",
+      "start_character": 11841,
+      "text": "one Black Parachute harness manufactured by Security Parachute co inc san Leandro Calif"
+    },
+    {
+      "end_character_exclusive": 11971,
+      "item": "parachute",
+      "start_character": 11929,
+      "text": "one Parachute Blue and White some red trim"
+    },
+    {
+      "end_character_exclusive": 12045,
+      "item": "separate bag",
+      "start_character": 11972,
+      "text": "one military Canvas Green bag manufactured by Eastern Canvas products inc"
+    }
+  ]
+}
